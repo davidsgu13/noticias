@@ -1,7 +1,214 @@
 {
-  "last_updated_utc": "2026-12-05T18:39:14.695163+00:00",
+  "last_updated_utc": "2026-12-06T01:30:49.480417+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "719c7860c977616e",
+      "title": "Banco Central de Uruguay apoya que ciudadanos compren acciones de empresas públicas",
+      "link": "https://www.larepublica.co/globoeconomia/banco-central-de-uruguay-apoya-compra-de-acciones-de-ciudadanos-de-empresas-publicas-4541833",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El presidente de la entidad, Guillermo Tolosa, aseguró que las personas deberían \"disfrutar de los beneficios y utilidades de las empresas públicas\"",
+      "published": "2026-12-05T23:45:57+00:00"
+    },
+    {
+      "id": "22f222010d155348",
+      "title": "Lula recibió el primer Premio José Pepe Mujica en el balcón de la Intendencia en Uruguay",
+      "link": "https://www.larepublica.co/globoeconomia/lula-recibio-el-primer-premio-jose-pepe-mujica-en-el-balcon-de-la-intendencia-en-uruguay-4541829",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El mandatario afirmó que el galardón trasciende su figura personal y lo interpretó como un reconocimiento al pueblo brasileño",
+      "published": "2026-12-05T23:38:29+00:00"
+    },
+    {
+      "id": "48d4ef2233798b48",
+      "title": "Fin del subsidio al diésel: Gobierno afirma que no fue su propuesta, sino que fue incluida por el Congreso en la Ley de Rescate Fiscal",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/fin-del-subsidio-al-diesel-gobierno-afirma-que-no-fue-su-propuesta-sino-que-fue-incluida-por-el-congreso-en-la-ley-de-rescate-fiscal-3607301",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "El Ministerio de Transporte convocó a una mesa de diálogo para este miércoles con transportadores para revisar desmonte gradual del subsidio al ACPM.",
+      "published": "2026-12-05T23:03:24+00:00"
+    },
+    {
+      "id": "7c861762a6645846",
+      "title": "Conciertos en Colombia tendrían nuevo impuesto: así subiría el precio de las boletas",
+      "link": "https://www.valoraanalitik.com/conciertos-en-colombia-tendrian-nuevo-impuesto-asi-subiria-el-precio-de-las-boletas/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Los conciertos en Colombia podrían enfrentar cambios que encarecerían la boletería. Voceros del sector entretenimiento expresaron su preocupación.",
+      "published": "2026-12-05T23:00:00+00:00"
+    },
+    {
+      "id": "f592e6fa5fda2356",
+      "title": "Gobierno peruano prepara bonos para agricultores que pierdan sus cultivos por El Niño",
+      "link": "https://www.larepublica.co/globoeconomia/gobierno-peruano-prepara-bonos-para-agricultores-que-pierdan-sus-cultivos-por-el-nino-4541782",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El ministro de Desarrollo Agrario y Riego, Marco Vinelli señaló que la medida se encuentra en etapa de evaluación y diseño",
+      "published": "2026-12-05T22:40:03+00:00"
+    },
+    {
+      "id": "91351dfb94d51540",
+      "title": "Transportadores rechazan posible alza del diésel propuesta por el Gobierno en la tributaria",
+      "link": "https://www.larepublica.co/economia/transportadores-rechazan-posible-alza-del-diesel-propuesta-por-el-gobierno-en-la-tributaria-4541802",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Alfonso Medrano Solano, presidente de la Asociación Colombiana de Camioneros, ACC, criticó la fórmula con la que se calcula el precio del diésel",
+      "published": "2026-12-05T22:36:09+00:00"
+    },
+    {
+      "id": "b3c956440d0012e8",
+      "title": "Cruce entre la ministra Elsa Noguera y senador Juan Caicedo por IVA en el precio del diésel",
+      "link": "https://www.larepublica.co/economia/cruce-entre-la-ministra-elsa-noguera-y-senador-juan-caicedo-por-iva-en-el-precio-del-diesel-4541806",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La ministra de Transporte reconoció la preocupación que la modificación genera entre los transportadores y que se reunirá la próxima semana con transportadores",
+      "published": "2026-12-05T22:23:51+00:00"
+    },
+    {
+      "id": "c112a1bbe16e3465",
+      "title": "Factores geopolíticos que deberán vigilar las empresas colombianas en 2027: oportunidades que tiene el país",
+      "link": "https://www.valoraanalitik.com/factores-geopoliticos-que-deberan-vigilar-las-empresas-colombianas-en-2027-oportunidades-que-tiene-el-pais/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "En 2027, las decisiones comerciales y económicas estarán cada vez más influenciadas por la competencia entre las principales potencias.",
+      "published": "2026-12-05T22:00:00+00:00"
+    },
+    {
+      "id": "1ba45a74230900ba",
+      "title": "Industria de espectáculos alerta por caída de 30% en venta de boletas por IVA",
+      "link": "https://www.larepublica.co/economia/industria-de-espectaculos-alerta-por-caida-de-hasta-30-en-venta-de-boletas-por-nuevo-iva-4541781",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Los principales jugadores del sector estiman que, al subir el IVA al sector a 19%, se afectará una de cada dos entradas de conciertos y festivales",
+      "published": "2026-12-05T21:09:22+00:00"
+    },
+    {
+      "id": "79582ebed74f6667",
+      "title": "Colombia busca abrir mercados de exportación de leche en Venezuela, Centroamérica y Europa",
+      "link": "https://www.eltiempo.com/economia/sectores/colombia-busca-abrir-mercados-de-exportacion-de-leche-en-venezuela-centroamerica-y-europa-3607296",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "MinAgricultura y Cadenalac acuerdan impulsar las ventas al exterior. La organización compra 55 millones de litros al mes.",
+      "published": "2026-12-05T21:00:34+00:00"
+    },
+    {
+      "id": "c111f8f67e1d8f79",
+      "title": "Precio del diésel en Colombia: Gobierno De la Espriella responde a reclamos de camioneros",
+      "link": "https://www.valoraanalitik.com/precio-del-diesel-en-colombia-gobierno-de-la-espriella-responde-a-reclamos-de-camioneros/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El gremio de camioneros rechaza los cambios en el precio del diésel que se discuten en el Congreso y piden al Gobierno de De la Espriella una negociación.",
+      "published": "2026-12-05T20:59:38+00:00"
+    },
+    {
+      "id": "c1a491bbf7246e53",
+      "title": "Iceland abrió abrió un punto es las Islas Malvinas y lanzó una provocación a la Argentina",
+      "link": "https://www.larepublica.co/globoeconomia/iceland-abrio-abrio-un-punto-es-las-islas-malvinas-y-lanzo-una-provocacion-a-la-argentina-4541777",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El presidente ejecutivo, Lord Richard Walker, aprovechó su visita a las islas para reivindicar a la ex primera ministra británica Margaret Thatcher",
+      "published": "2026-12-05T20:56:33+00:00"
+    },
+    {
+      "id": "707fd0445c6e3784",
+      "title": "La gestora de fondos Ashmore amplía presencia en Latinoamérica con oficina en Chile",
+      "link": "https://www.larepublica.co/globoeconomia/la-gestora-de-fondos-ashmore-amplia-presencia-en-latinoamerica-con-oficina-en-chile-4541772",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La oficina de Santiago prestará servicios de asesoría de inversión sobre los mercados de valores de Chile y de América Latina",
+      "published": "2026-12-05T20:32:02+00:00"
+    },
+    {
+      "id": "a26493807ae8bde1",
+      "title": "Ventas de vehículos híbridos y eléctricos en Colombia: concesionarios proponen alternativa para evitar IVA del 19 %",
+      "link": "https://www.valoraanalitik.com/ventas-de-vehiculos-hibridos-y-electricos-en-colombia-concesionarios-proponen-alternativa-para-evitar-iva-del-19/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El mercado de vehículos híbridos y eléctricos vive un auge en Colombia, pero una propuesta del Gobierno elevaría el precio de estos carros.",
+      "published": "2026-12-05T20:30:00+00:00"
+    },
+    {
+      "id": "82042957092bf3e0",
+      "title": "Ecuador asegura que está pagando el barril de diésel importado más caro en 19 años",
+      "link": "https://www.larepublica.co/globoeconomia/ecuador-asegura-que-esta-pagando-el-barril-de-diesel-importado-mas-alto-en-19-anos-4541767",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El precio del diésel importado en Ecuador alcanzó en octubre de 2026 niveles récord, al acercarse a los US$200 por barril, no visto desde 2007",
+      "published": "2026-12-05T20:19:56+00:00"
+    },
+    {
+      "id": "12f93c5f2aa36ab0",
+      "title": "XM advierte que Colombia podría no tener suficiente energía para atender la demanda durante el verano 2026-2027",
+      "link": "https://www.eltiempo.com/economia/sectores/xm-advierte-que-colombia-podria-no-tener-suficiente-energia-para-atender-la-demanda-durante-el-verano-2026-3607293",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Los embalses tienen un nivel de almacenamiento de agua útil de 73,6 por ciento y la generación térmica no alcanza los requerimientos.",
+      "published": "2026-12-05T20:14:53+00:00"
+    },
+    {
+      "id": "273e735a0459a290",
+      "title": "Crecimiento económico de Colombia se moderaría y el BanRep mantendría las tasas inalteradas lo que queda del año",
+      "link": "https://www.valoraanalitik.com/crecimiento-economico-de-colombia-se-moderaria-y-el-banrep-mantendria-las-tasas-inalteradas-lo-que-queda-del-ano/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Las tres principales mediciones del mercado discrepan en la trayectoria de la inflación para 2027 y la velocidad del PIB.",
+      "published": "2026-12-05T20:00:00+00:00"
+    },
+    {
+      "id": "cedb9beffc3d237f",
+      "title": "El millonario desafío de formar a una tenista profesional en Colombia: Emanuela Lares y el costo de llegar a la élite",
+      "link": "https://www.valoraanalitik.com/el-millonario-desafio-de-formar-a-una-tenista-profesional-en-colombia-emanuela-lares-y-el-costo-de-llegar-a-la-elite/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La carrera de Emanuela Lares refleja los desafíos económicos de los jóvenes tenistas colombianos para llegar al profesionalismo.",
+      "published": "2026-12-05T19:30:00+00:00"
+    },
+    {
+      "id": "bfc2876301e410c1",
+      "title": "Lo que no viene en papel de regalo",
+      "link": "https://www.larepublica.co/analisis/ramiro-santa-513971/lo-que-no-viene-en-papel-de-regalo-4541753",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Diciembre es, por excelencia, el mes de los niños: de sus ojos iluminados frente al pesebre o al árbol de Navidad, de la emoción al escribir sus cartas al Niño Dios",
+      "published": "2026-12-05T19:21:04+00:00"
+    },
+    {
+      "id": "e57598182abcb117",
+      "title": "Estados Unidos advierte a migrantes mexicanos que se tomarán medidas más estrictas",
+      "link": "https://www.larepublica.co/globoeconomia/estados-unidos-advierte-a-migrantes-mexicanos-que-se-tomaran-medidas-mas-estrictas-4541747",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Christopher Landau, vicesecretario de Estado, lanzó una advertencia a las caravanas de migrantes que intentan llegar a Estados Unidos",
+      "published": "2026-12-05T19:10:53+00:00"
+    },
+    {
+      "id": "f2965ce4b9fbd3a0",
+      "title": "El FBI advierte que la IA está ayudando a los piratas informáticos a automatizar ataques",
+      "link": "https://www.larepublica.co/globoeconomia/el-fbi-advierte-que-la-ia-esta-ayudando-a-los-piratas-informaticos-a-automatizar-ataques-4541731",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En un anuncio de servicio público difundido el sábado, el FBI informó que estos atacantes estaban utilizando herramientas basadas en inteligencia artificial",
+      "published": "2026-12-05T18:51:29+00:00"
+    },
+    {
+      "id": "2f70567a552aae77",
+      "title": "Panamá prepara un endurecimiento de su política frente a China a partir del año entrante",
+      "link": "https://www.larepublica.co/globoeconomia/panama-prepara-un-endurecimiento-de-su-politica-frente-a-china-a-partir-del-ano-entrante-4541728",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El presidente José Raúl Mulino anunció que su Gobierno adoptará una posición más firme frente a Pekín por problemas con el comercio marítimo",
+      "published": "2026-12-05T18:47:44+00:00"
+    },
+    {
+      "id": "eca644db15a06cb1",
+      "title": "Machado encabeza una caravana en Venezuela para presionar por nuevas elecciones",
+      "link": "https://www.larepublica.co/globoeconomia/machado-encabeza-una-caravana-en-venezuela-para-presionar-por-nuevas-elecciones-4541720",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Machado estuvo acompañado allí por Edmundo González Urrutia, en lo que supuso su primera aparición conjunta desde su regreso al país",
+      "published": "2026-12-05T18:44:09+00:00"
+    },
     {
       "id": "88a869e547994b96",
       "title": "La Guardia Costera de EE.UU. detuvo a seis colombianos, señalados de traficar cocaína",
@@ -19,6 +226,15 @@
       "category": "fuente directa",
       "summary": "La guardia costera china declaró que también emitió advertencias verbales e impuso restricciones de ruta, calificando sus acciones de legales y profesionales",
       "published": "2026-12-05T18:11:39+00:00"
+    },
+    {
+      "id": "744d68d00b7d2720",
+      "title": "Colombia firma acuerdo para facilitar las exportaciones de mipymes a Chile, México y Perú",
+      "link": "https://www.valoraanalitik.com/colombia-firma-acuerdo-para-facilitar-las-exportaciones-de-mipymes-a-chile-mexico-y-peru/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El Gobierno de De la Espriella firmó un acuerdo para facilitar que las mipymes colombianas lleguen a nuevos mercados y amplíen sus exportaciones.",
+      "published": "2026-12-05T18:00:00+00:00"
     },
     {
       "id": "1168cee10bf9f729",
@@ -111,8 +327,8 @@
       "published": "2026-12-05T14:26:11+00:00"
     },
     {
-      "id": "9318db7fc55a76bf",
-      "title": "Afinia, Dispac y Emseroccidente podrían enfrentar cortes de energía",
+      "id": "af5fc7ed374f3caa",
+      "title": "Afinia, Dispac y Emseroccidente podrían enfrentar cortes de energía desde el 14 de diciembre",
       "link": "https://www.larepublica.co/economia/afinia-dispac-y-emseroccidente-podrian-enfrentar-cortes-de-energia-desde-el-14-de-diciembre-4541656",
       "source": "La República",
       "category": "fuente directa",
@@ -183,15 +399,6 @@
       "published": "2026-12-05T10:34:17+00:00"
     },
     {
-      "id": "6f79de53f364de3a",
-      "title": "Conozca los resultados del último sorteo de la Lotería de Santander del viernes 4 de diciembre de 2026",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/conozca-los-resultados-del-ultimo-sorteo-de-la-loteria-de-santander-del-viernes-4-de-diciembre-de-3607213",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Consulte si fue el afortunado en ganar uno de los millonarios premios que se sortean esta noch",
-      "published": "2026-12-05T10:30:49+00:00"
-    },
-    {
       "id": "356ff92a4e6a7ff2",
       "title": "¿Cómo medir el impacto más allá de los resultados financieros?",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU3RtUk5fVmpxZ3JYZWtnelBaOXZ2Ty1LeU05WEtnOERqYVduY2FZY3ZSY2IyeHFuV1RDdUU5amktLV8tY1EzeUtmQjNmUVNxTkQ5SU5XNmVyWHVYTXRtblN6VnN3UlB2Q1Y5U3dPU0txazkxdnl4ZTdaS2Rzbk5taDRhYnhRdVRCUmxDZ3NqQXpJYkt6aVdCM0ItbGIzaDIta3RuMldHcjlTay1XbC1lQnRxTdIBuAFBVV95cUxNbE5EcFNGRGFfbnBjSnB3bTBDMUNScVBfYmRyOE40MUVyOXVRMEJPb0g5dGVGU3JHZjcxbDM0LTM1eTRmSDVhQVZqQXRBSUFtOEVvY3VtRzU3WFp3bktFdjNQTkNFZUpBcDZyYjJrNmtOVE1wc3lJOW5wUkZzNUVvTHBnX20wZ3lwZGtaVXFkbWI1cVFSTnVpR0laQTU1YWRNcTl6bzktNUY3d2Z0YWlPXzI4dXh4ZW1k?oc=5",
@@ -228,8 +435,8 @@
       "published": "2026-12-05T05:03:15+00:00"
     },
     {
-      "id": "90d4de346d39aa9f",
-      "title": "“Radio Berlín está preparando su expansión a Cali y Medellín para el próximo año”",
+      "id": "105685430981f933",
+      "title": "“Radio Berlín está preparando su expansión a Cali y Medellín para 2027”",
       "link": "https://www.larepublica.co/ocio/inside-con-cesar-munoz-fundador-de-radio-berlin-4540097",
       "source": "La República",
       "category": "fuente directa",
@@ -327,220 +534,13 @@
       "published": "2026-12-05T05:01:43+00:00"
     },
     {
-      "id": "e02e2c52089b3dc3",
-      "title": "Gobierno subsidiará renovación de 80.000 hectáreas de cafetales y aliviará deudas de productores",
+      "id": "e0ca15382ee610d3",
+      "title": "Gobierno subsidiará renovación de 80.000 hectáreas de cafetales y aliviará deudas",
       "link": "https://www.larepublica.co/economia/gobierno-subsidiara-renovacion-de-80-000-hectareas-de-cafetales-y-aliviara-deudas-de-productores-4541247",
       "source": "La República",
       "category": "fuente directa",
       "summary": "El presidente De la Espriella dijo que la mitad del área se atendería mediante el Incentivo a la Capitalización Rural y la otra parte, a través del programa de sustitución",
       "published": "2026-12-05T05:01:42+00:00"
-    },
-    {
-      "id": "6a451611e4855111",
-      "title": "El ‘fast fashion’ hizo que Amancio Ortega, fundador de Zara, sea el más rico de Europa",
-      "link": "https://www.larepublica.co/globoeconomia/el-fast-fashion-hizo-del-fundador-de-zara-ortega-el-mas-rico-de-europa-4541163",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El patrimonio neto de Amancio Ortega, de unos US$135.000 millones, lo sitúa en el puesto 12 del mundo, por delante de Arnault, en el listado liderado por estadounidenses",
-      "published": "2026-12-05T05:01:38+00:00"
-    },
-    {
-      "id": "62a59b1bb7989c24",
-      "title": "El pollo asado subió más de 8,54% en lo corrido del año y el promedio ya supera los $45.000",
-      "link": "https://www.larepublica.co/economia/el-pollo-asado-subio-mas-de-8-54-en-lo-corrido-del-ano-y-ya-supera-los-45-000-4540509",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "De acuerdo con el más reciente Índice del Pollo Asado, IPA, el precio del platillo subió $3.551 en lo corrido de 2026, pasando de $41.576 hasta $45.127 en noviembre",
-      "published": "2026-12-05T05:01:35+00:00"
-    },
-    {
-      "id": "ead5edc6c5814588",
-      "title": "Canales no presenciales concentraron 85,8% de las transacciones financieras",
-      "link": "https://www.larepublica.co/finanzas/canales-no-presenciales-concentraron-85-8-de-las-transacciones-financieras-4541351",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Según la Superfinanciera, las operaciones monetarias movilizaron más de $3.417 billones en el tercer trimestre, con internet y las oficinas liderando los montos",
-      "published": "2026-12-05T05:01:34+00:00"
-    },
-    {
-      "id": "01e511b223de4e36",
-      "title": "El verdadero tesoro de la colombianidad",
-      "link": "https://www.larepublica.co/opinion/editorial/el-verdadero-tesoro-de-la-colombianidad-4540101",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La cultura cafetera es uno de los mayores patrimonios que tiene un país que ha hecho del cultivo del grano, no solo su identidad, sino un motor exportador y autopista al desarrollo",
-      "published": "2026-12-05T05:01:29+00:00"
-    },
-    {
-      "id": "23078adf6789f418",
-      "title": "El enemigo de Medellín",
-      "link": "https://www.larepublica.co/analisis/julian-santiago-vasquez-roldan-3127086/el-enemigo-de-medellin-4541504",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Es necesario reconocer que el incremento de precios en bienes que no se pueden sustituir como el alimentarse, el tener un techo o encender la luz conlleva a problemáticas sociales que necesitan la lucidez de los gobernantes",
-      "published": "2026-12-05T05:01:27+00:00"
-    },
-    {
-      "id": "01768ca17bd89f5e",
-      "title": "Buencafé busca aterrizar en India, Australia y Brasil con café liofilizado colombiano",
-      "link": "https://www.larepublica.co/empresas/entrevista-con-mauricio-trujillo-diaz-director-general-de-buencafe-4540511",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Mauricio Trujillo Díaz, director general de la empresa, prevé que facturación crezca 30% este año y que las utilidades suban 20%. La compañía prueba entrada a más mercados",
-      "published": "2026-12-05T05:01:22+00:00"
-    },
-    {
-      "id": "e3587f08e526c9e4",
-      "title": "Mercadeo, Patria Milagro y 2027",
-      "link": "https://www.larepublica.co/analisis/carlos-fernando-villa-gomez-400403/mercadeo-patria-milagro-y-2027-4541523",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Para hacer un plan de mercadeo no hay que confundir lo que debe ser una guía de actividades bien soportadas y planeadas, con un examen o trabajo de grado para que no se convierta en un documento lleno de complejidades",
-      "published": "2026-12-05T05:01:21+00:00"
-    },
-    {
-      "id": "98aeb3f3d9690573",
-      "title": "Los trabajadores que tengan salario desde $4,5 millones empezarían a declarar renta",
-      "link": "https://www.larepublica.co/especiales/asi-va-la-reforma/trabajadores-con-salario-desde-4-5-millones-empezarian-a-declarar-renta-4541413",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Se aprobó en primer debate bajar el umbral a personas naturales, por lo que más asalariados de ingresos medios y medio-altos empezarían a tributar",
-      "published": "2026-12-05T05:01:21+00:00"
-    },
-    {
-      "id": "3da7cec6a796558a",
-      "title": "Ley de Rescate: ¿una oportunidad perdida de equilibrio fiscal?",
-      "link": "https://www.larepublica.co/analisis/edwin-maldonado-3274021/ley-de-rescate-una-oportunidad-perdida-de-equilibrio-fiscal-4541512",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Hubo espacios de diálogo, pero desde la radicación del proyecto era posible buscar un acuerdo más amplio y temprano entre empresarios, trabajadores, partidos y otros sectores",
-      "published": "2026-12-05T05:01:19+00:00"
-    },
-    {
-      "id": "f67eef774e24ac9c",
-      "title": "“La meta que nos estamos planteando es llegar a facturar $100.000 millones en 2027”",
-      "link": "https://www.larepublica.co/empresas/inside-con-nicolas-moreno-y-julian-mora-fundadores-de-lummia-sobre-el-crecimiento-en-ventas-4540099",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Nicolás Moreno y Julián Mora, cofundadores de Lummia, explicaron por qué la marca busca abrir sus locales permanentes en Colombia y fortalecer su operación en Ecuador",
-      "published": "2026-12-05T05:01:18+00:00"
-    },
-    {
-      "id": "e96fc3efb805ceef",
-      "title": "Encuentro empresarial abordó la continuidad y la inversión a largo plazo",
-      "link": "https://www.larepublica.co/ocio/encuentro-empresarial-abordo-la-continuidad-y-la-inversion-a-largo-plazo-4540962",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La conversación abordó los retos de mantener el crecimiento de estas compañías, adaptarse a los cambios del mercado y preservar sus principios a largo plazo",
-      "published": "2026-12-05T05:01:15+00:00"
-    },
-    {
-      "id": "2aad7381daabd2cb",
-      "title": "Sociedad y economía plateada",
-      "link": "https://www.larepublica.co/analisis/piedad-urdinola-3874408/sociedad-y-economia-plateada-4541463",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La economía plateada abre posibilidades de evolución social, crecimiento económico y mejora del bienestar a partir del envejecimiento, además de permitirnos devolver el respeto y gratitud a quienes nos lo dieron",
-      "published": "2026-12-05T05:01:12+00:00"
-    },
-    {
-      "id": "fa2922bfe112bcde",
-      "title": "La exposición que transforma la historia de los árboles en sonidos llega a Bogotá",
-      "link": "https://www.larepublica.co/ocio/la-exposicion-que-transforma-la-historia-de-los-arboles-en-sonidos-llega-a-bogota-4541116",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El artista colombiano Felipe Macía presenta ‘Formas del Tiempo’, una muestra que reúne 13 obras y estará abierta al público hasta febrero de 2027 en Espacio El Dorado",
-      "published": "2026-12-05T05:01:08+00:00"
-    },
-    {
-      "id": "07424ed7edfa653b",
-      "title": "Las tríadas y su relevancia estratégica",
-      "link": "https://www.larepublica.co/analisis/natalia-zuleta-3133531/las-triadas-y-su-relevancia-estrategica-4541506",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Diría que, en asuntos personales, la tríada es un sabio espejo que nos permite ubicarnos en alguna de sus puntas para reconocer desde dónde operamos, cuál es el opuesto y dónde encontramos el equilibrio",
-      "published": "2026-12-05T05:01:06+00:00"
-    },
-    {
-      "id": "0b589bfbd94de932",
-      "title": "Renta empresarial se fija en 35% y se suma una sobretasa de cinco puntos",
-      "link": "https://www.larepublica.co/especiales/asi-va-la-reforma/renta-empresarial-se-fija-en-35-y-se-suma-una-sobretasa-de-cinco-puntos-4541583",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Las empresas con una renta líquida igual o superior a $1.990 millones pagarían una tarifa de 40% entre 2027 y 2030. Los gremios advierten riesgos para la inversión y el empleo",
-      "published": "2026-12-05T05:01:06+00:00"
-    },
-    {
-      "id": "08bb1d632ce59ca8",
-      "title": "El efecto mariposa fiscal",
-      "link": "https://www.larepublica.co/especiales/asi-va-la-reforma/el-efecto-mariposa-fiscal-4541233",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El aumento de la carga tributaria y los costos laborales podría afectar la inversión y el empleo, mientras el gasto público sigue siendo el principal desafío fiscal",
-      "published": "2026-12-05T05:01:05+00:00"
-    },
-    {
-      "id": "abb87bc7258c1160",
-      "title": "Agricultores: ¿quién podrá defenderlos?",
-      "link": "https://www.larepublica.co/analisis/silverio-gomez-carmona-534581/agricultores-quien-podra-defenderlos-4541473",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "No importa que los llamen campesinos o “pequeños empresarios del campo”, pero no es exagerado afirmar como lo reseña El Colombiano, que el agro colombiano vive su peor momento de los últimos 20 años",
-      "published": "2026-12-05T05:01:04+00:00"
-    },
-    {
-      "id": "b36e7b018fe05a2a",
-      "title": "Ocde prevé en sus perspectivas económicas crecimiento de 1,8% en el PIB nacional para 2027",
-      "link": "https://www.larepublica.co/globoeconomia/la-ocde-preve-que-el-pib-nacional-crezca-1-8-el-proximo-ano-4541363",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Las previsiones del organismo reflejan una expectativa de alza del PIB de 1,9% en 2026, 2027 y 2028, y una tasa de desempleo promedio de 5% este año y el próximo",
-      "published": "2026-12-05T05:01:04+00:00"
-    },
-    {
-      "id": "f78a1767336b4e03",
-      "title": "Los 20 nuevos impuestos que debe tener en cuenta con la Ley de Rescate",
-      "link": "https://www.larepublica.co/especiales/asi-va-la-reforma/los-20-nuevos-impuestos-que-debe-tener-en-cuenta-en-la-nueva-reforma-tributaria-4541397",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El articulado aprobado incorpora nuevos impuestos, incrementa tarifas de IVA para diferentes productos y servicios, modifica las obligaciones tributarias de personas y empresas",
-      "published": "2026-12-05T05:01:02+00:00"
-    },
-    {
-      "id": "07110c96f0e88c91",
-      "title": "Indicadores de vanidad",
-      "link": "https://www.larepublica.co/analisis/alejandro-ortiz-3538495/indicadores-de-vanidad-4541515",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Aquel directivo del lunes midió su valor por la bandeja llena. Habría podido medirlo por lo que avanzó sin él, por las decisiones que su equipo tomó y que él habría",
-      "published": "2026-12-05T05:01:01+00:00"
-    },
-    {
-      "id": "e1ded192002fa3ee",
-      "title": "El dinero que se está debiendo a las EPS por faltante de UPC será pagado emitiendo deuda",
-      "link": "https://www.larepublica.co/empresas/plata-que-se-debe-a-las-eps-por-faltante-de-upc-se-pagara-emitiendo-deuda-4541345",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Se calcula que la plata faltante por la atención que las EPS pagaron entre 2021 y 2025 supera $34 billones",
-      "published": "2026-12-05T05:01:01+00:00"
-    },
-    {
-      "id": "50c26464d2e794c2",
-      "title": "Los conciertos de Karol G podrían mover la economía de Bogotá en $172.976 millones",
-      "link": "https://www.larepublica.co/ocio/los-tres-conciertos-de-karol-g-moverian-172-976-millones-en-la-economia-de-bogota-4541093",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Las tres presentaciones de la artista en El Campín reunirían a más de 121.000 asistentes, generarían 4.883 empleos y llevarían la ocupación hotelera de Bogotá a 65%",
-      "published": "2026-12-05T05:01:00+00:00"
-    },
-    {
-      "id": "35fdd7935f2ed17e",
-      "title": "Gobierno se 'desenchufa' de los híbridos y eléctricos",
-      "link": "https://www.eltiempo.com/economia/sectores/gobierno-se-desenchufa-de-los-hibridos-y-electricos-3607211",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Las modificaciones para el sector automotor propuestas en la ley de rescate tendrían un efecto inverso al que se busca.",
-      "published": "2026-12-05T03:34:17+00:00"
     }
   ]
 }
