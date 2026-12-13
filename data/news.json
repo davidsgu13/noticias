@@ -1,7 +1,457 @@
 {
-  "last_updated_utc": "2026-12-12T03:04:03.855910+00:00",
+  "last_updated_utc": "2026-12-13T01:50:41.791934+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "64ccaff1b558227e",
+      "title": "Toyota presenta la nueva Hilux en Argentina: novedades y funcionalidades",
+      "link": "https://www.valoraanalitik.com/toyota-presenta-la-nueva-hilux-en-argentina-novedades-y-funcionalidades/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La novena generación de la Toyota Hilux incorpora cambios en diseño, tecnología, confort y seguridad. Se fabrica en Argentina y se exporta a 22 países.",
+      "published": "2026-12-13T01:00:00+00:00"
+    },
+    {
+      "id": "a6cced9ce160b492",
+      "title": "Pandora presentó su colección de brazaletes y charms para Navidad de este año",
+      "link": "https://www.larepublica.co/ocio/pandora-presento-su-coleccion-de-brazaletes-y-charms-para-navidad-de-este-ano-4545814",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La propuesta de Pandora se basa en la combinación de joyas que pueden modificarse con nuevos elementos y recuerdos",
+      "published": "2026-12-12T23:49:53+00:00"
+    },
+    {
+      "id": "2dbbe50fa5b145cb",
+      "title": "Milei mejora en sondeos para comicios, pero podría perder balotaje con peronismo",
+      "link": "https://www.larepublica.co/globoeconomia/milei-mejora-en-sondeos-para-comicios-pero-podria-perder-balotaje-con-peronismo-4545805",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Pese al estancamiento de la economía, la imagen pública del Gobierno de Milei subió 2 puntos porcentuales al 40% en un sondeo reciente de la firma Trespuntozero",
+      "published": "2026-12-12T23:30:54+00:00"
+    },
+    {
+      "id": "fc48cc33193411e5",
+      "title": "China convoca a GM y fabricantes de automóviles EE.UU. por proyecto ley sobre seguridad",
+      "link": "https://www.larepublica.co/globoeconomia/china-convoca-a-gm-y-fabricantes-de-automoviles-ee-uu-por-proyecto-ley-sobre-seguridad-4545802",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El presidente chino, Xi Jinping, tiene previsto llegar a EE.UU. el domingo para asistir a la cumbre del G20 en Miami",
+      "published": "2026-12-12T23:27:42+00:00"
+    },
+    {
+      "id": "6df28784a5cd8b86",
+      "title": "Donald Trump ofrecerá una cena a Xi Jinping al término de la cumbre del G20",
+      "link": "https://www.larepublica.co/globoeconomia/donald-trump-ofrecera-una-cena-a-xi-jinping-al-termino-de-la-cumbre-del-g20-4545796",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La cena, según el funcionario, tiene como objetivo corresponder a Xi por el almuerzo amistoso que mantuvieron ambos líderes en noviembre",
+      "published": "2026-12-12T23:20:57+00:00"
+    },
+    {
+      "id": "d46ebaee54475d6a",
+      "title": "Lopetegui deja de ser el DT de Qatar tras aplazamiento de la Copa Asiática",
+      "link": "https://www.larepublica.co/ocio/lopetegui-deja-de-ser-el-dt-de-qatar-tras-aplazamiento-de-la-copa-asiatica-4545794",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El torneo continental, que debía celebrarse en Arabia Saudita, se ha aplazado de principios a finales de 2027 debido a los ataques de los hutíes contra el país anfitrión",
+      "published": "2026-12-12T23:16:57+00:00"
+    },
+    {
+      "id": "8f595bd24162a4f9",
+      "title": "León XIV contemplaría visitar Colombia en una próxima gira por Sudamérica",
+      "link": "https://www.larepublica.co/globoeconomia/leon-xiv-contemplaria-visitar-colombia-en-una-proxima-gira-por-sudamerica-4545781",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La eventual llegada del pontífice sería la primera visita de León XIV a Colombia y la primera de un papa al país desde septiembre de 2017",
+      "published": "2026-12-12T22:25:37+00:00"
+    },
+    {
+      "id": "1e9d8fc9167eb026",
+      "title": "La caída de la polémica Nencol 5: la megatérmica que prometió energía barata, pero ahora no se podrá construir",
+      "link": "https://www.eltiempo.com/economia/sectores/la-caida-de-la-polemica-nencol-5-la-megatermica-que-prometio-energia-barata-pero-ahora-no-se-podra-construir-3608849",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La oferta de esta térmica en la subasta de mayo pasado castigó los ingresos futuros de las plantas que sí operan en el país.",
+      "published": "2026-12-12T21:11:51+00:00"
+    },
+    {
+      "id": "ff0727ebbbafb62b",
+      "title": "Alpina llevará su campaña navideña a Sopó y cuatro regiones de Colombia",
+      "link": "https://www.valoraanalitik.com/alpina-llevara-su-campana-navidena-a-sopo-y-cuatro-regiones-de-colombia/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Alpina apuesta por los reencuentros con una villa navideña y jornadas de voluntariado.",
+      "published": "2026-12-12T21:00:00+00:00"
+    },
+    {
+      "id": "80b4ecc56a41b3ae",
+      "title": "Ecuador implementará herramienta digital para detectar brotes y emergencias de salud de forma temprana",
+      "link": "https://www.larepublica.co/globoeconomia/ecuador-implementara-herramienta-digital-para-detectar-brotes-y-emergencias-de-salud-de-forma-temprana-4545756",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La iniciativa, desarrollada con apoyo de la Organización Panamericana de la Salud, OPS, permitirá reportar señales de alerta desde teléfonos móviles y fortalecer la vigilancia epidemiológica",
+      "published": "2026-12-12T20:45:08+00:00"
+    },
+    {
+      "id": "0de46f517283e296",
+      "title": "Cumbre del G20 en Miami: crecimiento económico, energía e innovación marcarán la agenda de 2026",
+      "link": "https://www.valoraanalitik.com/cumbre-del-g20-en-miami-crecimiento-economico-energia-e-innovacion-marcaran-la-agenda-de-2026/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El G20 reúne a economías que representan aproximadamente el 85 % del Producto Interno Bruto (PIB) mundial y dos tercios de la población global.",
+      "published": "2026-12-12T20:40:00+00:00"
+    },
+    {
+      "id": "90fd26f8ffc2e431",
+      "title": "Toyota presentó la nueva Hilux en Latinoamérica y fortalece su apuesta industrial en Argentina",
+      "link": "https://www.larepublica.co/empresas/toyota-presento-la-nueva-hilux-en-latinoamerica-y-fortalece-su-apuesta-industrial-en-argentina-4545754",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Rafael Chang, CEO de Toyota Latinoamérica, destacó que 80% de la producción de la compañía se exporta a más de 42 países",
+      "published": "2026-12-12T20:38:51+00:00"
+    },
+    {
+      "id": "f8b2fc2805f5ff9c",
+      "title": "Vacaciones colectivas en Colombia: lo que su empresa puede hacer y lo que no permite la ley",
+      "link": "https://www.valoraanalitik.com/vacaciones-colectivas-en-colombia-lo-que-su-empresa-puede-hacer-y-lo-que-no-permite-la-ley/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Las vacaciones colectivas de diciembre tienen reglas sobre avisos, pagos y descansos anticipados. Esto deben saber trabajadores y empresas.",
+      "published": "2026-12-12T20:00:00+00:00"
+    },
+    {
+      "id": "ed155fa184fdaa37",
+      "title": "Businú, el primer transporte público fluvial de Colombia, ya entró en funcionamiento: conecta tres embarcaderos del río Sinú",
+      "link": "https://www.eltiempo.com/economia/businu-el-primer-transporte-publico-fluvial-de-colombia-ya-entro-en-funcionamiento-conecta-tres-embarcaderos-del-rio-sinu-3608916",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "El servicio inaugurado en Montería es gratuito, lleva bicicletas a bordo y busca reducir el tiempo de trayectos para habitantes, según la Alcaldía.",
+      "published": "2026-12-12T19:50:32+00:00"
+    },
+    {
+      "id": "4e4c24a60ecbeb71",
+      "title": "Colombia llega al pico de El Niño con cortes de luz en el horizonte y deudas por 4,43 billones de pesos en el mercado de energía",
+      "link": "https://www.eltiempo.com/economia/colombia-llega-al-pico-de-el-nino-con-cortes-de-luz-en-el-horizonte-y-deudas-por-4-43-billones-de-pesos-en-el-mercado-de-energia-3608898",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Afinia y Dispac, con corte previsto para el 14 de diciembre, encabezan una lista de 38 empresas con procedimientos de limitación de suministro.",
+      "published": "2026-12-12T19:25:20+00:00"
+    },
+    {
+      "id": "ad409231c09f56da",
+      "title": "Los apartes de la última carta de José Félix Lafaurie a la Junta Directiva de Fedegán: 'Los días más dolorosos de mi larga vida pública'",
+      "link": "https://www.eltiempo.com/economia/empresas/los-apartes-de-la-ultima-carta-de-jose-felix-lafaurie-a-la-junta-directiva-de-fedegan-se-despidio-de-la-presidencia-y-presento-balance-de-su-gestion-3608886",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Dijo que hubo \"indebidas presiones ejercidas desde el alto Gobierno\" y repasó principales proyectos que impulsó durante su administración.",
+      "published": "2026-12-12T19:19:22+00:00"
+    },
+    {
+      "id": "619c6e2e6e618c64",
+      "title": "No hay estrategia de IA sin estrategia de datos",
+      "link": "https://www.larepublica.co/internet-economy/no-hay-estrategia-de-ia-sin-estrategia-de-datos-4545746",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Esto permite que la inteligencia artificial pueda ofrecer respuestas más contextualizadas, actualizadas y verificables, sin necesidad de entrenar nuevamente el modelo",
+      "published": "2026-12-12T19:09:38+00:00"
+    },
+    {
+      "id": "778028c46951ceff",
+      "title": "Neymar dona una ambulancia para animales junto al magnate que ofreció salvar a 80 hipopótamos de Colombia",
+      "link": "https://www.valoraanalitik.com/neymar-dona-una-ambulancia-para-animales-junto-al-magnate-que-ofrecio-salvar-a-80-hipopotamos-de-colombia/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Neymar se sumó a una iniciativa de conservación animal liderada por el empresario indio que ofreció rescatar a 80 hipopótamos de Colombia.",
+      "published": "2026-12-12T19:00:00+00:00"
+    },
+    {
+      "id": "c5ca65c6c7b3ba43",
+      "title": "Panamá alertó por fuertes vientos y olas de hasta 2,30 metros en el Caribe",
+      "link": "https://www.larepublica.co/globoeconomia/panama-alerto-por-fuertes-vientos-y-olas-de-hasta-2-30-metros-en-el-caribe-4545739",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La entidad pidió extremar las precauciones a residentes de zonas costeras, bañistas, pescadores artesanales y tripulantes de embarcaciones pequeñas",
+      "published": "2026-12-12T18:56:23+00:00"
+    },
+    {
+      "id": "c7fb722cb38d79a6",
+      "title": "¿Cuáles son las cifras económicas de la final del fútbol colombiano entre Santa Fe y Bucaramanga?",
+      "link": "https://www.larepublica.co/ocio/cuales-son-las-cifras-economicas-de-la-final-del-futbol-colombiano-entre-santa-fe-y-bucaramanga-4545733",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El jugador cardenal con mejor valor en el mercado que está activo en el equipo es el argentino Nahuel Busto quien acumula una cifra de US$1 millón",
+      "published": "2026-12-12T18:56:22+00:00"
+    },
+    {
+      "id": "cc02591e1d3863ed",
+      "title": "Venezuela buscará sostener la inflación mensual en un dígito con más uso del bolívar",
+      "link": "https://www.larepublica.co/globoeconomia/venezuela-buscara-sostener-la-inflacion-mensual-en-un-digito-con-mas-uso-del-bolivar-4545734",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El Banco Central y la banca pública y privada acordaron crear productos financieros en moneda nacional y dar más fluidez al mercado privado de divisas",
+      "published": "2026-12-12T18:56:18+00:00"
+    },
+    {
+      "id": "c24e09ad265080bb",
+      "title": "Farmashop colocó US$58 millones y se convirtió en el primer retail en cotizar en bolsa",
+      "link": "https://www.larepublica.co/globoeconomia/farmashop-coloco-us-58-millones-y-se-convirtio-en-el-primer-retail-en-cotizar-en-bolsa-4545716",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Cada acción se vendió a US$0,20, por encima del precio inicial de US$0,18 y la operación representó una capitalización bursatil de US$174 millones",
+      "published": "2026-12-12T18:44:06+00:00"
+    },
+    {
+      "id": "84cfc152654b15c9",
+      "title": "Netflix habría cerrado millonario negocio para transmitir los Mundiales de 2030 y 2034 en Estados Unidos",
+      "link": "https://www.valoraanalitik.com/netflix-habria-cerrado-millonario-negocio-para-transmitir-los-mundiales-de-2030-y-2034-en-estados-unidos/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El acuerdo permitiría a la compañía transmitir ambos torneos en inglés y español, tras imponerse a competidores como Fox Sports y Amazon.",
+      "published": "2026-12-12T18:40:00+00:00"
+    },
+    {
+      "id": "db2174bc4f7f227a",
+      "title": "Ratcliffe, de la CIA, advirtió a Cuba que podría enfrentarse a una operación al estilo de Maduro",
+      "link": "https://www.larepublica.co/globoeconomia/ratcliffe-de-la-cia-advirtio-a-cuba-que-podria-enfrentarse-a-una-operacion-al-estilo-de-maduro-4545718",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El director de la CIA afirmó que las \"mismas personas\" que idearon la operación en Venezuela \"están muy centradas en el problema de Cuba\"",
+      "published": "2026-12-12T18:37:24+00:00"
+    },
+    {
+      "id": "d024a9c78bae5e9f",
+      "title": "Lula incluye a Xi, Canadá y México en la agenda de la cumbre del G20 de Trump",
+      "link": "https://www.larepublica.co/globoeconomia/lula-incluye-a-xi-canada-y-mexico-en-la-agenda-de-la-cumbre-del-g20-de-trump-4545714",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Lula aprovechará la cumbre mundial que Donald Trump organiza en su campo de golf de Miami para reunirse con otros socios clave",
+      "published": "2026-12-12T18:31:31+00:00"
+    },
+    {
+      "id": "ccd5f82ad75fa5b9",
+      "title": "Paraguay trabaja contrarreloj para reparar los destrozos de \"catastrófico\" temporal",
+      "link": "https://www.larepublica.co/globoeconomia/paraguay-trabaja-contrarreloj-para-reparar-los-destrozos-de-catastrofico-temporal-4545707",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Muchos habitantes de las zonas ribereñas de la capital, que ya estaban afectados por la crecida antes del temporal, quedaron con sus casas bajo agua",
+      "published": "2026-12-12T18:24:22+00:00"
+    },
+    {
+      "id": "15065c67850b072e",
+      "title": "México solicita congelar cuentas de gobernadores en el marco de una investigación por corrupción",
+      "link": "https://www.larepublica.co/globoeconomia/mexico-solicita-congelar-cuentas-de-gobernadores-en-el-marco-de-una-investigacion-por-corrupcion-4545705",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El comunicado no reveló los nombres de los gobernadores; solo señaló que uno de ellos está en funciones, mientras que el otro se encuentra con licencia",
+      "published": "2026-12-12T18:23:55+00:00"
+    },
+    {
+      "id": "3ca5209915e973d2",
+      "title": "Banco central de Perú lanzará plataforma para reducir aún más el efectivo en el país",
+      "link": "https://www.larepublica.co/globoeconomia/banco-central-de-peru-lanzara-plataforma-para-reducir-aun-mas-el-efectivo-en-el-pais-4545704",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El sistema, conocido como Tapp, integrará bancos, billeteras digitales y empresas fintech en la misma infraestructura",
+      "published": "2026-12-12T18:20:24+00:00"
+    },
+    {
+      "id": "8cff555ed1612fac",
+      "title": "Tesla trae su sistema de conducción asistida FSD a Latinoamérica: Colombia, Chile, Uruguay y Argentina son los países a donde llegará",
+      "link": "https://www.eltiempo.com/economia/tesla-trae-su-sistema-de-conduccion-asistida-fsd-a-latinoamerica-colombia-chile-uruguay-y-argentina-son-los-paises-a-donde-llegara-3608912",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La marca lo anunció en sus redes sociales y abrió un registro para pruebas de manejo, aunque cada mercado debe aprobar primero el sistema.",
+      "published": "2026-12-12T18:13:12+00:00"
+    },
+    {
+      "id": "c4f25157c37ee58a",
+      "title": "Argentina retira a su embajador en Chile en medio de la disputa marítima por las Islas Malvinas",
+      "link": "https://www.larepublica.co/globoeconomia/argentina-retira-a-su-embajador-en-chile-en-medio-de-la-disputa-maritima-por-las-islas-malvinas-4545701",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Buenos Aires ha negado públicamente tener planes para detener el barco, y los diplomáticos de ambas partes están tratando de evitar que la disputa se agrave",
+      "published": "2026-12-12T18:11:48+00:00"
+    },
+    {
+      "id": "c19eab4137c0247f",
+      "title": "Valora Analitik recibe reconocimiento de Ceipa en encuentro Poder Hacer Empresa",
+      "link": "https://www.valoraanalitik.com/valora-analitik-recibe-reconocimiento-de-ceipa-en-encuentro-poder-hacer-empresa/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Valora Analitik hizo parte de las 10 organizaciones reconocidas por convertir el conocimiento en resultados reales para sus respectivos sectores.",
+      "published": "2026-12-12T18:00:00+00:00"
+    },
+    {
+      "id": "c70a3acd818273dc",
+      "title": "Medellín lidera densidad empresarial en Colombia y alcanza récord de inversión de $1,64 billones",
+      "link": "https://www.valoraanalitik.com/medellin-lidera-densidad-empresarial-en-colombia-y-alcanza-record-de-inversion-de-164-billones/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Este clima de confianza se tradujo en un total de 129.027 empresas activas a noviembre de 2026.",
+      "published": "2026-12-12T17:40:00+00:00"
+    },
+    {
+      "id": "8eee16a31f9bfe78",
+      "title": "Caída en picada de las acciones de los bancos estadounidenses es una señal peligrosa para el mercado",
+      "link": "https://www.larepublica.co/globoeconomia/caida-en-picada-de-las-acciones-de-los-bancos-estadounidenses-es-una-senal-peligrosa-4545689",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Más allá del comercio de IA, también existen riesgos crecientes de que esta tecnología emergente provoque ciberataques contra instituciones financieras",
+      "published": "2026-12-12T17:32:10+00:00"
+    },
+    {
+      "id": "bf09ad045eb7a57e",
+      "title": "Pei finaliza compra del portafolio inmobiliario de Terranum por cerca de $3 billones",
+      "link": "https://www.larepublica.co/empresas/pei-finaliza-la-compra-del-portafolio-inmobiliario-de-terranum-por-cerca-de-3-billones-4545692",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La operación, concretada por aproximadamente $2,2 billones, incorpora cinco activos corporativos y logísticos con 375.053 m² de área arrendable y una ocupación de 93%",
+      "published": "2026-12-12T17:30:21+00:00"
+    },
+    {
+      "id": "642bc3b6ca21ba34",
+      "title": "Fitch Ratings proyecta un 2027 de petróleo a la baja y gas al alza",
+      "link": "https://www.valoraanalitik.com/fitch-ratings-proyecta-un-2027-de-petroleo-a-la-baja-y-gas-al-alza/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Mientras el barril de crudo tenderá a caer por un exceso de producción, el gas europeo atraviesa una lenta recuperación y bajos niveles de almacenamiento.",
+      "published": "2026-12-12T17:00:00+00:00"
+    },
+    {
+      "id": "b0eff40f7e6896b8",
+      "title": "EE.UU. afirma que Mangione merece cadena perpetua por el asesinato del director ejecutivo",
+      "link": "https://www.larepublica.co/globoeconomia/ee-uu-afirma-que-mangione-merece-cadena-perpetua-por-el-asesinato-del-director-ejecutivo-4545680",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Los fiscales utilizaron su memorándum de sentencia para intentar socavar el apoyo que muchos le brindaban a Mangione, quien admitió haber disparado a Thompson",
+      "published": "2026-12-12T16:57:17+00:00"
+    },
+    {
+      "id": "c2916af530e80915",
+      "title": "Sube el número de muertos mientras Serbia investiga causa de la explosión en Baric",
+      "link": "https://www.larepublica.co/globoeconomia/sube-el-numero-de-muertos-mientras-serbia-investiga-causa-de-la-explosion-en-baric-4545679",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La Fiscalía para el Crimen Organizado informó que está investigando las explosiones en una gran fábrica de explosivos cerca de Belgrado",
+      "published": "2026-12-12T16:53:17+00:00"
+    },
+    {
+      "id": "9a377b95c04d3066",
+      "title": "Muere a los 117 años, Ethel Caterham, la mujer con la mayor edad en todo el mundo",
+      "link": "https://www.larepublica.co/globoeconomia/muere-a-los-117-anos-ethel-caterham-la-mujer-con-la-mayor-edad-en-todo-el-mundo-4545676",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Además de ostentar el título de persona de mayor edad del mundo de la que se tiene constancia, era la última persona viva nacida en la década de 1900",
+      "published": "2026-12-12T16:45:38+00:00"
+    },
+    {
+      "id": "259658f5b9c30f03",
+      "title": "Montería pone en funcionamiento Businú, el primer sistema de transporte público fluvial del país",
+      "link": "https://www.larepublica.co/economia/monteria-pone-en-funcionamiento-businu-el-primer-sistema-de-transporte-publico-fluvial-del-pais-4545665",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El sistema, creado por la Alcaldía de Montería, conecta tres embarcaderos del río Sinú, ofrece transporte gratuito y tiene capacidad para movilizar a 36 pasajeros",
+      "published": "2026-12-12T16:12:43+00:00"
+    },
+    {
+      "id": "a24f6209718d813c",
+      "title": "Puigdemont reivindica la \"legalidad\" del 1-O en su retorno al Parlament de Cataluña",
+      "link": "https://www.larepublica.co/globoeconomia/puigdemont-reivindica-la-legalidad-del-1-o-en-su-retorno-al-parlament-de-cataluna-4545658",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El expresidente hizo su primer discurso en Catañula y llamó a reactivar, actualizar y \"mejorar\" la hoja de ruta independentista",
+      "published": "2026-12-12T16:00:20+00:00"
+    },
+    {
+      "id": "47e8249f1c071ad1",
+      "title": "Papa León XIV visitaría Colombia en próxima gira: esto se sabe",
+      "link": "https://www.valoraanalitik.com/papa-leon-xiv-visitaria-colombia-en-proxima-gira-esto-se-sabe/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La posibilidad tomó fuerza luego de que monseñor Walter Heras Segarra, obispo de Loja (Ecuador), revelara detalles de una conversación.",
+      "published": "2026-12-12T16:00:00+00:00"
+    },
+    {
+      "id": "5ee4b96bbec9bab3",
+      "title": "Tesla alista llegada de su sistema de conducción asistida FSD a Colombia y otros tres países de Sudamérica",
+      "link": "https://www.valoraanalitik.com/tesla-alista-llegada-de-su-sistema-de-conduccion-asistida-fsd-a-colombia-y-otros-tres-paises-de-sudamerica/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "En medio de la expectativa, la compañía también habilitó en sus páginas web de los cuatro países una opción de registro.",
+      "published": "2026-12-12T15:20:00+00:00"
+    },
+    {
+      "id": "c858dc7f2b176209",
+      "title": "Juan Carlos Moscote sale de la vicepresidencia de banca corporativa de Banco Santander",
+      "link": "https://www.larepublica.co/finanzas/juan-carlos-moscote-sale-de-la-vicepresidencia-de-banca-corporativa-de-banco-santander-4545652",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Los ingresos del área que dirigía el directivo sumaron $135.000 millones hasta septiembre, con un alza de 58% frente al mismo periodo de 2025",
+      "published": "2026-12-12T15:10:08+00:00"
+    },
+    {
+      "id": "1813ce5d80cb06a4",
+      "title": "¿Qué tanto subió la vivienda usada en Colombia en 2026? Estudio revela alza del metro cuadrado",
+      "link": "https://www.valoraanalitik.com/vivienda-usada-en-colombia-en-2026-precio/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El precio promedio del metro cuadrado de vivienda usada llegó a $5,93 millones y el de arriendo a $41.176 en noviembre de 2026.",
+      "published": "2026-12-12T15:00:00+00:00"
+    },
+    {
+      "id": "64c60da2e656c515",
+      "title": "Consejo de Secretarios de Agricultura en el Chocó anuncia $13.021 millones para reactivar el café de 184 familias de Risaralda",
+      "link": "https://www.eltiempo.com/economia/consejo-de-secretarios-de-agricultura-en-el-choco-anuncia-13-021-millones-para-reactivar-el-cafe-de-184-familias-de-risaralda-3608882",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La reunión, la primera en ese departamento, fijó metas con 23 secretarios y la Agencia de Desarrollo Rural pondrá la mayor parte del dinero.",
+      "published": "2026-12-12T14:51:40+00:00"
+    },
+    {
+      "id": "7387ac134e314fe5",
+      "title": "Defensoría pidió que el ahorro de energía por El Niño no afecte el consumo de hogares",
+      "link": "https://www.larepublica.co/economia/defensoria-pidio-que-el-ahorro-de-energia-por-el-nino-no-afecte-el-consumo-de-hogares-4545643",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Las proyecciones del Ideam dan 81% de probabilidad de que el fenómeno climático se mantenga con intensidad fuerte a muy fuerte hasta el primer trimestre de 2027",
+      "published": "2026-12-12T14:41:09+00:00"
+    },
+    {
+      "id": "3a1241aa181caf31",
+      "title": "Metro de Bogotá: 85,51 % o 44 %, la pelea de cifras que enfrenta a la Alcaldía con la Contraloría",
+      "link": "https://www.valoraanalitik.com/metro-de-bogota-8551-o-44-la-pelea-de-cifras-que-enfrenta-a-la-alcaldia-con-la-contraloria/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El problema, coinciden varios analistas, es que se comunican como si midieran lo mismo.",
+      "published": "2026-12-12T14:00:00+00:00"
+    },
+    {
+      "id": "18f4af2d5f11469f",
+      "title": "El Campín recibirá la mitad de los conciertos previstos para 2027 y dará prioridad al fútbol",
+      "link": "https://www.larepublica.co/empresas/el-campin-recibira-la-mitad-de-los-conciertos-previstos-para-2027-y-dara-prioridad-al-futbol-4545639",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La Contraloría de Bogotá archivó la indagación por el césped del estadio porque no encontró detrimento patrimonial, tras el reemplazo de 7.992 metros cuadrados",
+      "published": "2026-12-12T13:53:13+00:00"
+    },
+    {
+      "id": "a6d86dee83874a2d",
+      "title": "Con reforma tributaria de De la Espriella esto pagarán de más por salud los trabajadores independientes en Colombia que ganen $3 millones",
+      "link": "https://www.valoraanalitik.com/con-reforma-tributaria-de-de-la-espriella-esto-pagaran-de-mas-por-salud-los-trabajadores-independientes-en-colombia-que-ganen-3-millones/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "A los trabajadores independientes en Colombia, propone la reforma tributaria del Gobierno, les tocará pagar más por salud.",
+      "published": "2026-12-12T13:00:00+00:00"
+    },
+    {
+      "id": "1f9ce7815e1853aa",
+      "title": "Propiedad horizontal: dudas sobre zonas comunes, multas y reformas al manual de convivencia",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/propiedad-horizontal-dudas-sobre-zonas-comunes-multas-y-reformas-al-manual-de-convivencia-3608851",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La abogada Nora Pabón Gómez responde dudas e inquietudes de los lectores sobre temas de propiedad horizontal.",
+      "published": "2026-12-12T07:49:00+00:00"
+    },
     {
       "id": "3e39bc37781dda09",
       "title": "Lotería de Risaralda del viernes 11 de diciembre de 2026: resultado, número ganador y premios del sorteo",
@@ -9,7 +459,7 @@
       "source": "El Tiempo - Economía",
       "category": "fuente directa",
       "summary": "Esta noche se conocieron los resultados de las loterías más destacadas del país. Consulte aquí si fue uno de los afortunados del viernes.",
-      "published": "2026-12-12T02:33:25+00:00"
+      "published": "2026-12-12T05:29:42+00:00"
     },
     {
       "id": "ac0e34ac940f28f5",
@@ -18,529 +468,79 @@
       "source": "El Tiempo - Economía",
       "category": "fuente directa",
       "summary": "Consulte si fue el afortunado en ganar uno de los millonarios premios que se sortean esta noche.",
-      "published": "2026-12-12T02:21:41+00:00"
+      "published": "2026-12-12T05:28:25+00:00"
     },
     {
-      "id": "5208cba8abcf527a",
-      "title": "TES lideran opciones de inversión para 2027 si salario mínimo y Ley de Rescate acompañan",
-      "link": "https://www.larepublica.co/finanzas/tes-lideran-opciones-de-inversion-para-2027-si-salario-minimo-y-ley-de-rescate-acompanan-4545195",
+      "id": "4925e3e1d2c0b4e4",
+      "title": "Abu Dabi estrena un gigante del arte",
+      "link": "https://www.larepublica.co/caja-fuerte/abu-dabi-estrena-un-gigante-del-arte-4545604",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "Según VT Markets, el rendimiento de los TES a diez años supera 13%, frente a una tasa de política monetaria ubicada en 12,25%",
-      "published": "2026-12-12T01:56:38+00:00"
+      "summary": "",
+      "published": "2026-12-12T05:10:05+00:00"
     },
     {
-      "id": "0e1e766ab04f0a0f",
-      "title": "Grupo Aval sella nuevas convenciones colectivas en Banco de Occidente y Banco AV Villas",
-      "link": "https://www.larepublica.co/finanzas/grupo-aval-sella-nuevas-convenciones-colectivas-en-banco-de-occidente-y-banco-av-villas-4545384",
+      "id": "0a601f300d2c0998",
+      "title": "La inflación vuelve a poner contra las cuerdas al Banco de la República",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVRmTkVRaTdfZXNxR21oMHZodDdwTXJUSF90UEZjc2JuZGttekpCUWNFYUdsT2ROZGN1T2gyWVE0NUoybzFXOXZkcEVmaHZ3SXlmc3FIU0ZVRFhBV045Znpfd0J6d0lhT0lPTVpQdjBGdlo3NXVwdjg4bzlHMEJxbVhKVndidmJNdDhyV1FrYXoyTnR1MDQzdkM0cWFBNWlHUjgyQVVIU19YRXN2S2tXZGdYLUhaaFdQZk9BRklEcE4xVHNVN3Q0THp5NzVKeW_SAdQBQVVfeXFMTThGVjh6WE00dGJ6U3d0TGdaSXJxUk5BbVNjWHpnaEx6anFjSkFVN0NBV1NOc1BpbUxMenJidUFscHlhVzFPbVlEVDN0SHZQTnZ2c2VoQjV2bFlRbGhqSUVQbHVFSmx1aEw1LUI3bWVuRHRsanc1dGhybk5iZ25OZjhBREU5RnFEV2dPUWUtcTA5ZDVvcDJFZDBZTVJaYlh1SzAzeVpKV29qYURPRmVDNTF4ak4tSFJmY0dnSTZrQU1USE4xa2lsNUFpbjRDUHVSZFVXbmc?oc=5",
+      "source": "Revista Semana",
+      "category": "Banco de la República",
+      "summary": "La inflación vuelve a poner contra las cuerdas al Banco de la República &nbsp;&nbsp; Revista Semana",
+      "published": "2026-12-12T05:03:55+00:00"
+    },
+    {
+      "id": "f5fe0c5fdbad9a88",
+      "title": "Colombia es cuarta de la Ocde en el uso de inteligencia artificial en el trabajo",
+      "link": "https://www.larepublica.co/globoeconomia/colombia-es-cuarta-de-la-ocde-en-el-uso-de-inteligencia-artificial-en-el-trabajo-4545387",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "De acuerdo con el conglomerado financiero, la firma de estos convenios busca consolidar relaciones laborales basadas en la confianza y el respaldo al crecimiento",
-      "published": "2026-12-12T01:50:48+00:00"
+      "summary": "El uso diario de IA en el trabajo ES de 7,46%, el cuarto más alto de la Ocde, por encima de EE.UU. y Reino Unido",
+      "published": "2026-12-12T05:03:52+00:00"
     },
     {
-      "id": "01d73e59f79728fd",
-      "title": "Tesoro ayuda a Venezuela a pagar casi US$3.000 millones de deuda con el BID",
-      "link": "https://www.larepublica.co/globoeconomia/tesoro-ayuda-a-venezuela-a-pagar-casi-us-3-000-millones-de-deuda-con-el-bid-4545061",
+      "id": "51d883507c85206a",
+      "title": "El brent alcanza a tocar mínimos de cuatro meses con la salida de Benjamín Netanyahu",
+      "link": "https://www.larepublica.co/globoeconomia/el-brent-toca-minimos-de-cuatro-meses-con-la-salida-de-benjamin-netanyahu-4545401",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "BID indicó que podría recibir hasta US$6.000 millones en financiación adicional y US$1.200 millones de BID Invest",
-      "published": "2026-12-12T01:31:07+00:00"
+      "summary": "También influyó la política monetaria restrictiva de bancos centrales y la presión en EE.UU. por acabar las hostilidades",
+      "published": "2026-12-12T05:03:45+00:00"
     },
     {
-      "id": "f4a60579f8fa6f75",
-      "title": "Metro de Bogotá busca más de 500 trabajadores: estos son los salarios y requisitos para postularse",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/metro-de-bogota-busca-mas-de-500-trabajadores-estos-son-los-salarios-y-requisitos-para-postularse-3608847",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Adecco abrió vacantes para mamposteros y albañiles. Los salarios parten de los 2.670.000 pesos y pueden superar los 10 millones.",
-      "published": "2026-12-12T01:27:10+00:00"
-    },
-    {
-      "id": "701d1d351daf52d0",
-      "title": "Davibank Comisionista de Bolsa cederá activos, pasivos y contratos a Davivienda Corredores",
-      "link": "https://www.larepublica.co/finanzas/davibank-comisionista-de-bolsa-cedera-activos-pasivos-y-contratos-a-davivienda-corredores-4545150",
+      "id": "b7a84b8307bc8625",
+      "title": "De mercadeo y más, para pensar (1)",
+      "link": "https://www.larepublica.co/analisis/carlos-fernando-villa-gomez-400403/de-mercadeo-y-mas-para-pensar-1-4545463",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "La operación, anunciada este 11 de diciembre de 2026, contempla una contraprestación de $1.429 millones; la integración se dará en enero",
-      "published": "2026-12-12T00:48:43+00:00"
+      "summary": "Al llegar al último mes del año, como siempre, seleccionamos frases que pueden ser de utilidad, y en esta ocasión lo hacemos con algunas que ya hemos publicado pero que vale la pena recordar, y otras.",
+      "published": "2026-12-12T05:01:58+00:00"
     },
     {
-      "id": "24dab21b674614ab",
-      "title": "DIAN aclara cuándo una persona que paga IVA puede quedar exenta de declarar renta en Colombia",
-      "link": "https://www.valoraanalitik.com/dian-aclara-cuando-una-persona-que-paga-iva-puede-quedar-exenta-de-declarar-renta-en-colombia/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La DIAN aclaró en qué condiciones una persona que fue responsable de IVA durante parte del año puede quedar exenta de declarar renta y cuál es la fecha clave.",
-      "published": "2026-12-12T00:40:00+00:00"
-    },
-    {
-      "id": "d33992691d4c29df",
-      "title": "Así será el megaproyecto de 2.505 viviendas VIS y VIP que se construye en el norte de Bogotá",
-      "link": "https://www.valoraanalitik.com/asi-sera-el-megaproyecto-de-2-505-viviendas-vis-y-vip-que-se-construye-en-el-norte-de-bogota/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Un nuevo proyecto de vivienda VIS y VIP comienza a tomar forma en Bogotá y ya tiene sus primeras familias beneficiadas. Estas son sus características.",
-      "published": "2026-12-12T00:00:00+00:00"
-    },
-    {
-      "id": "a1a07e04d14827d6",
-      "title": "Nutresa lidera las alzas locales y los mercados globales oscilan entre IA y tasas",
-      "link": "https://www.larepublica.co/finanzas/nutresa-lidera-las-alzas-locales-y-los-mercados-globales-oscilan-entre-ia-y-tasas-4545185",
+      "id": "601389bc0a2cb69f",
+      "title": "El balance que no sale en el estado de resultados",
+      "link": "https://www.larepublica.co/analisis/sofia-spaggiari-pineda-4453355/el-balance-que-no-sale-en-el-estado-de-resultados-4545355",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "En Estados Unidos, el Nasdaq y el S&amp;P 500 cerraron al alza este viernes con variaciones de 1,09% y 0,28%, respectivamente",
-      "published": "2026-12-11T23:51:18+00:00"
+      "summary": "Diciembre llega a las empresas con un ritual conocido: cierre contable, conciliaciones, revisión de presupuestos, cifras de utilidades e indicadores en verde o en rojo. Los directivos se reúnen para revisar qué se logró, qué quedó pendie...",
+      "published": "2026-12-12T05:01:57+00:00"
     },
     {
-      "id": "59f036ef4e870e22",
-      "title": "La Ley de Rescate es la respuesta al 'mayor desequilibrio fiscal de la historia moderna' que confirma Fitch, afirma el ministerio de Hacienda",
-      "link": "https://www.eltiempo.com/economia/la-ley-de-rescate-es-la-respuesta-al-mayor-desequilibrio-fiscal-de-la-historia-moderna-que-confirma-fitch-afirma-el-ministerio-de-hacienda-3608822",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Sin medidas, el déficit llegaría a 9,4% del PIB en 2027 y la nota BB ya cuenta con la ley, según el ejecutivo.",
-      "published": "2026-12-11T23:36:51+00:00"
-    },
-    {
-      "id": "8ff8fc120664362c",
-      "title": "Natilla, buñuelos y domicilios impulsaron el consumo en la temporada navideña en DiDi",
-      "link": "https://www.larepublica.co/empresas/natilla-bunuelos-y-domicilios-impulsaron-el-consumo-en-la-temporada-navidena-en-didi-4545232",
+      "id": "a05f3f819b8a042b",
+      "title": "En abril, hubo desacuerdo entre el Emisor y Ávila y la nota de Colombia bajó",
+      "link": "https://www.larepublica.co/especiales/resumen-del-ano-2026/en-abril-hubo-desacuerdo-entre-el-emisor-y-avila-y-la-nota-de-colombia-bajo-4545301",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "La plataforma registró aumentos en las solicitudes de transporte, los pedidos de comida y los servicios de entrega durante la temporada de fin de año",
-      "published": "2026-12-11T23:18:01+00:00"
+      "summary": "El ministro de Hacienda, uno de los siete codirectores de la Junta Directiva del Emisor, se retiró de la reunión de tasas",
+      "published": "2026-12-12T05:01:55+00:00"
     },
     {
-      "id": "2ac325753757e355",
-      "title": "Augusto Beltrán es el nuevo presidente de Fedegán, tras la salida de José Félix Laufaurie",
-      "link": "https://www.eltiempo.com/economia/augusto-beltran-es-el-nuevo-presidente-de-fedegan-tras-la-salida-de-jose-felix-laufaurie-3608802",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La junta del gremio eligió al hasta ahora secretario técnico de su fondo de exportaciones y leche.",
-      "published": "2026-12-11T23:06:09+00:00"
-    },
-    {
-      "id": "8e8aec198dcfdbde",
-      "title": "APC y Swisscontact lanzaron programa para certificar a 100 maestros en las zonas del sismo",
-      "link": "https://www.larepublica.co/empresas/apc-y-swisscontact-lanzaron-programa-para-certificar-a-100-maestros-en-las-zonas-del-sismo-4545215",
+      "id": "3d2f5361d780459b",
+      "title": "Del prestigio a la preferencia",
+      "link": "https://www.larepublica.co/analisis/p-harold-castilla-devoz-2912463/del-prestigio-a-la-preferencia-4545440",
       "source": "La República",
       "category": "fuente directa",
-      "summary": "Cinco escuelas en Antioquia, Risaralda y Buenaventura adaptarán metodologías de vivienda segura desarrolladas en Suiza, Perú y Centroamérica",
-      "published": "2026-12-11T23:03:23+00:00"
-    },
-    {
-      "id": "e88ca1f040492041",
-      "title": "Salario mínimo de 2027: informalidad laboral pone otro desafío sobre la mesa de negociación",
-      "link": "https://www.valoraanalitik.com/salario-minimo-de-2027-informalidad-laboral-pone-otro-desafio-sobre-la-mesa-de-negociacion/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El salario mínimo de 2027 enfrenta un desafío que va más allá del aumento: una realidad laboral que afecta a millones de colombianos y complica la negociación.",
-      "published": "2026-12-11T23:00:00+00:00"
-    },
-    {
-      "id": "43ee165d5920b6e4",
-      "title": "Reforma tributaria no para de desinflarse: subsidio al diésel y descuento en Soat abren hueco adicional de hasta $ 19 billones",
-      "link": "https://www.eltiempo.com/economia/sectores/reforma-tributaria-no-para-de-desinflarse-subsidio-al-diesel-y-descuento-en-soat-abren-hueco-adicional-de-hasta-19-billones-3608259",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La tributaria ya había perdido buena parte de su meta inicial y ahora descarta el desmonte del subsidio al diésel y ajustes en el Soat.",
-      "published": "2026-12-11T22:59:19+00:00"
-    },
-    {
-      "id": "94d1da0c0f9274d7",
-      "title": "Terpel comprará su tercera planta solar y ampliará su negocio de energías renovables",
-      "link": "https://www.larepublica.co/empresas/terpel-comprara-su-tercera-planta-solar-y-ampliara-su-negocio-de-energias-renovables-4545080",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La compañía firmó un acuerdo para adquirir la totalidad de Parque Solar Gualanday, que cuenta con una capacidad instalada de 24,93 MWp",
-      "published": "2026-12-11T22:55:20+00:00"
-    },
-    {
-      "id": "2fb541b6a07f5235",
-      "title": "La pelea de las aseguradoras por llegar a más colombianos con tecnología y mayores coberturas",
-      "link": "https://www.eltiempo.com/economia/sector-financiero/la-pelea-de-las-aseguradoras-por-llegar-a-mas-colombianos-con-tecnologia-y-mayores-coberturas-3608806",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Compañías buscan ampliar su alcance con pólizas más económicas, ventas por aplicaciones y coberturas para nuevos riesgos. La transformación avanza.",
-      "published": "2026-12-11T22:32:42+00:00"
-    },
-    {
-      "id": "229734a697974345",
-      "title": "Colombia, el tercer país donde más crecen los emprendedores que utilizan inteligencia artificial: Visa",
-      "link": "https://www.valoraanalitik.com/colombia-el-tercer-pais-donde-mas-crecen-los-emprendedores-que-utilizan-inteligencia-artificial-visa/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El ranking de Visa contempla 74 mercados y ubica a Colombia en la tercera posición, después de Puerto Rico y Egipto.",
-      "published": "2026-12-11T22:30:00+00:00"
-    },
-    {
-      "id": "b73daac614a0685c",
-      "title": "Mintrabajo dice que hay plena disposición para definir el salario mínimo de 2027, pero aún no hay una cifra definida",
-      "link": "https://www.eltiempo.com/economia/sectores/mintrabajo-dice-que-hay-plena-disposicion-para-definir-el-salario-minimo-de-2027-pero-aun-no-hay-una-cifra-definida-3608771",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Gobierno, empresarios y sindicatos avanzaron en reuniones bilaterales. Los diálogos continuarán el lunes.",
-      "published": "2026-12-11T22:19:56+00:00"
-    },
-    {
-      "id": "4936d3f51393451d",
-      "title": "Empresas de turismo piden que el IVA de la Ley de Rescate no se cobre a los viajes de extranjeros ya vendidos para 2027",
-      "link": "https://www.eltiempo.com/economia/empresas-de-turismo-piden-que-el-iva-de-la-ley-de-rescate-no-se-cobre-a-los-viajes-de-extranjeros-ya-vendidos-para-3608784",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Según una consulta de Acotur, 79 % de los negocios con reservas hechas no podría ajustar las tarifas ya pactadas y tendría que asumir el impuesto.",
-      "published": "2026-12-11T22:05:41+00:00"
-    },
-    {
-      "id": "3dcef391ab8daf02",
-      "title": "La próxima semana podría haber mínimo concertado entre sindicatos y gremios",
-      "link": "https://www.larepublica.co/economia/ya-habria-acuerdo-para-definir-el-aumento-del-salario-minimo-para-2027-segun-mintrabajo-4545057",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La ministra Natalia López afirmó que durante las reuniones bilaterales desarrolladas el viernes 11 de diciembre,se dio un paso importante en la negociación, y espera \"dar buenas noticias a los colombianos el lunes\"",
-      "published": "2026-12-11T22:00:37+00:00"
-    },
-    {
-      "id": "e4da345ccea95f29",
-      "title": "Es urgente ahorrar más energía: piden encender alumbrados navideños solo cuatro horas al día para evitar racionamiento",
-      "link": "https://www.eltiempo.com/economia/sectores/es-urgente-ahorrar-mas-energia-piden-encender-alumbrados-navidenos-solo-cuatro-horas-al-dia-para-evitar-racionamiento-3608782",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "El Gobierno Nacional advirtió que el sistema eléctrico está bajo presión porque el consumo de energía crece más de 5 por ciento.",
-      "published": "2026-12-11T21:47:16+00:00"
-    },
-    {
-      "id": "7336d249bc9c2a2c",
-      "title": "Juez autoriza a Cohort Capital a avanzar en la compra de un hotel Hilton en Londres",
-      "link": "https://www.larepublica.co/globoeconomia/juez-autoriza-a-cohort-capital-a-avanzar-en-la-compra-de-un-hotel-hilton-en-londres-4545142",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Cohort Capital es una entidad financiera británica no regulada especializada en préstamos inmobiliarios puente a corto plazo y préstamos a medida para el sector inmobiliario",
-      "published": "2026-12-11T21:33:34+00:00"
-    },
-    {
-      "id": "0ed13d963c30dff5",
-      "title": "Coltefinanciera cambia de presidente: Santiago Peñaranda reemplazará a Gilda Pabón",
-      "link": "https://www.valoraanalitik.com/coltefinanciera-cambia-de-presidente-santiago-penaranda-reemplazara-a-gilda-pabon/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Coltefinanciera anunció un cambio en su dirección tras la renuncia de Gilda Pabón. Su sucesor tiene más de 25 años de experiencia en el sector financiero.",
-      "published": "2026-12-11T21:30:00+00:00"
-    },
-    {
-      "id": "88a9f12c340cfd4f",
-      "title": "Stellantis conservará su planta de Ontario tras la oposición al plan de venta",
-      "link": "https://www.larepublica.co/globoeconomia/stellantis-conservara-su-planta-de-ontario-tras-la-oposicion-al-plan-de-venta-4545132",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Stellantis firmó un acuerdo el mes pasado para vender la planta inactiva a Roshel Inc., pero los gobiernos federal y provincial se opusieron",
-      "published": "2026-12-11T21:26:22+00:00"
-    },
-    {
-      "id": "c5bea2def47fc985",
-      "title": "Relevante | Próximo lunes podría definirse porcentaje de aumento del salario mínimo para 2027",
-      "link": "https://www.valoraanalitik.com/relevante-proximo-lunes-podria-definirse-porcentaje-de-aumento-del-salario-minimo-para-2027/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La negociación del salario mínimo de 2027 dio un giro tras tres años sin consenso. Sindicatos y empresarios acercaron posiciones.",
-      "published": "2026-12-11T21:25:00+00:00"
-    },
-    {
-      "id": "1a5614e1341bf8e2",
-      "title": "Senado de EE.UU. avanza con ley de financiamiento para evitar cierre del Gobierno",
-      "link": "https://www.larepublica.co/globoeconomia/senado-de-ee-uu-avanza-con-ley-de-financiamiento-para-evitar-cierre-del-gobierno-4545120",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El Congreso ha paralizado el gobierno tres veces desde que Trump regresó al cargo en enero de 2025, mientras republicanos y demócratas se peleaban amargamente por su represión migratoria",
-      "published": "2026-12-11T21:21:58+00:00"
-    },
-    {
-      "id": "91a040acb616e289",
-      "title": "Reforma tributaria a contrarreloj: la falta de ponencia frena el inicio del debate en las plenarias del Congreso",
-      "link": "https://www.valoraanalitik.com/reforma-tributaria-a-contrarreloj-la-falta-de-ponencia-frena-el-inicio-del-debate-en-las-plenarias-del-congreso/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Ante la acumulación de miles de proposiciones y los ajustados tiempos legislativos, el Gobierno sopesa mantener el texto aprobado en primer debate.",
-      "published": "2026-12-11T20:52:00+00:00"
-    },
-    {
-      "id": "9ca6cbfd769c2d60",
-      "title": "Alianza entre Ecopetrol y Pdvsa para importar gas de Venezuela y producir en 10 campos",
-      "link": "https://www.larepublica.co/economia/alianza-entre-ecopetrol-y-pdvsa-para-importar-gas-de-venezuela-y-producir-en-10-campos-4545093",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Las estatales petroleras de ambos países firmaron un memorando de entendimiento para estudiar la rehabilitación del gasoducto Antonio Ricaurte",
-      "published": "2026-12-11T20:50:31+00:00"
-    },
-    {
-      "id": "0d097bdafb4298e8",
-      "title": "Relevante | Ecopetrol y PDVSA firman memorando para evaluar importación de gas y producción de hidrocarburos en Venezuela",
-      "link": "https://www.valoraanalitik.com/ecopetrol-pdvsa-memorando-gas-petroleo/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Esta misma semana PDVSA dio a conocer que el tramo venezolano del gasoducto Antonio Ricaurte ya está listo. Ecopetrol revela expetativas de importación.",
-      "published": "2026-12-11T20:46:00+00:00"
-    },
-    {
-      "id": "c16562dd0df2328d",
-      "title": "Entrevista | Así se hizo el negocio inmobiliario más grande de Colombia en 2026; Pei administrará $13 billones",
-      "link": "https://www.valoraanalitik.com/pei-cerro-compra-activos-terranum/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Pei concluyó la compra de Connecta en Bogotá y Cortezza en Medellín, además de parques industriales, entre otros, que pertenecían a Terranum.",
-      "published": "2026-12-11T20:23:00+00:00"
-    },
-    {
-      "id": "03fea7f3dea68b14",
-      "title": "MinVivienda abre nueva convocatoria para viviendas de damnificados por terremoto",
-      "link": "https://www.larepublica.co/economia/minvivienda-abre-nueva-convocatoria-para-viviendas-de-damnificados-por-terremoto-4545060",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El Gobierno busca ampliar la oferta habitacional para los hogares afectados por el sismo del 10 de agosto. Los constructores podrán postular proyectos VIS y VIP que estén próximos a terminarse",
-      "published": "2026-12-11T20:01:26+00:00"
-    },
-    {
-      "id": "3e0ad65c411e0148",
-      "title": "La informalidad laboral se redujo hasta 54,5% entre agosto y octubre, según el Dane",
-      "link": "https://www.larepublica.co/economia/la-informalidad-laboral-se-redujo-hasta-54-5-entre-agosto-y-octubre-segun-el-dane-4545046",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La proporción de ocupados informales bajó 0,9 puntos porcentuales frente a 2025. En las 23 principales ciudades la reducción fue de 2 puntos",
-      "published": "2026-12-11T19:49:25+00:00"
-    },
-    {
-      "id": "c482a184b91ecbc0",
-      "title": "\"Las crisis fiscales no se anuncian y son crueles\", viceministro de Hacienda",
-      "link": "https://www.larepublica.co/economia/las-crisis-fiscales-no-se-anuncian-y-son-crueles-viceministro-de-hacienda-4544996",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En otras apariciones públicas, Betancur ya ha venido destacando la gravedad de la situación fiscal.",
-      "published": "2026-12-11T19:44:30+00:00"
-    },
-    {
-      "id": "0bbb35a91bebf48c",
-      "title": "Colpensiones no podrá negar sustitución pensional a mujeres en estos casos: Corte fijó nuevas reglas",
-      "link": "https://www.valoraanalitik.com/colpensiones-no-podra-negar-sustitucion-pensional-a-mujeres-en-estos-casos-corte-fijo-nuevas-reglas/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La sustitución pensional tendrá nuevas reglas cuando una mujer se haya separado de su pareja por violencia de género. Colpensiones deberá cambiar sus trámites.",
-      "published": "2026-12-11T19:40:00+00:00"
-    },
-    {
-      "id": "6fca8a0e7919c23f",
-      "title": "Más de 540 emprendedores buscan superar los $1.500 millones en ventas durante la temporada navideña en Envigado",
-      "link": "https://www.valoraanalitik.com/mas-de-540-emprendedores-buscan-superar-los-1-500-millones-en-ventas-durante-la-temporada-navidena-en-envigado/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La iniciativa, que se desarrolla entre el 25 de noviembre y el 11 de enero, se ha consolidado como una de las principales vitrinas para el emprendimiento local.",
-      "published": "2026-12-11T19:38:38+00:00"
-    },
-    {
-      "id": "694fd0737b7087bf",
-      "title": "Tras ratificarse nota de Fitch, Gobierno dice que es indispensable la Ley de Rescate",
-      "link": "https://www.larepublica.co/economia/tras-ratificarse-nota-de-fitch-gobierno-dice-que-es-indispensable-la-ley-de-rescate-4545047",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "MinHacienda citó a la firma calificadora y advirtió que sin el ajuste fiscal, la deuda del país llegará a 64,9% del PIB",
-      "published": "2026-12-11T19:33:24+00:00"
-    },
-    {
-      "id": "9b51de753b8c6a31",
-      "title": "Trump afirma que Putin acepta un \"alto el fuego durante las fiestas\" en una llamada telefónica",
-      "link": "https://www.larepublica.co/globoeconomia/trump-afirma-que-putin-acepta-un-alto-el-fuego-durante-las-fiestas-en-una-llamada-telefonica-4545038",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Las declaraciones de Trump se producen en medio de una renovada ofensiva diplomática de Estados Unidos para poner fin a la guerra de Rusia en Ucrania",
-      "published": "2026-12-11T19:03:37+00:00"
-    },
-    {
-      "id": "8f1f3f2b615d8fab",
-      "title": "Coltefinanciera anunció la renuncia de Gilda Pabón Gudiño a la presidencia de la compañía",
-      "link": "https://www.larepublica.co/finanzas/coltefinanciera-anuncio-la-renuncia-de-gilda-pabon-gudino-a-la-presidencia-de-la-compania-4545035",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En su reemplazo, la Junta Directiva designó a Santiago Peñaranda Echeverry, quien actualmente se desempeña como vicepresidente comercial",
-      "published": "2026-12-11T19:01:16+00:00"
-    },
-    {
-      "id": "a60506ad59dbd30f",
-      "title": "Así quedó la reforma tributaria con los cambios del primer debate",
-      "link": "https://www.valoraanalitik.com/asi-quedo-la-reforma-tributaria-con-los-cambios-del-primer-debate/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Estos son los nuevos impuestos aprobados en el primer debate de la ley de rescate económico y los cambios de los últimos días.",
-      "published": "2026-12-11T18:47:00+00:00"
-    },
-    {
-      "id": "8d911a44bf32d1d4",
-      "title": "Dólar en Colombia cae al finalizar la semana y rompe el piso de los $3.500; petróleo llega a mínimos de agosto",
-      "link": "https://www.valoraanalitik.com/dolar-en-colombia-cae-al-finalizar-la-semana-y-rompe-el-piso-de-los-3-500-petroleo-llega-a-minimos-de-agosto/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El dólar abrió a la baja en $3.511,01, escaló en las primeras horas hasta un techo máximo de $3.539,90 y luego tocó un piso de $3.475.",
-      "published": "2026-12-11T18:40:00+00:00"
-    },
-    {
-      "id": "8e43d2d5a9e2339e",
-      "title": "Previsora Seguros ha pagado $223.213 millones a afectados tras el terremoto",
-      "link": "https://www.larepublica.co/finanzas/previsora-seguros-ha-pagado-223-213-millones-a-afectados-por-terremoto-4544982",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El ritmo de atención también aumentó en los últimos meses. Las reclamaciones definidas pasaron de 174 en septiembre a 637 en noviembre",
-      "published": "2026-12-11T18:31:41+00:00"
-    },
-    {
-      "id": "8c2c23220a66b2a5",
-      "title": "Cerca de 5.000 familias damnificadas por el terremoto están en riesgo de quiebra",
-      "link": "https://www.larepublica.co/finanzas/cerca-de-5-000-familias-damnificadas-por-el-terremoto-estan-en-riesgo-de-quiebra-4544981",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "De acuerdo con las estimaciones del estudio, las deudas acumuladas por estos hogares ascenderían a cerca de $600.000 millones",
-      "published": "2026-12-11T18:23:20+00:00"
-    },
-    {
-      "id": "024ffdd16c2bd6ca",
-      "title": "Un club sin dinero en sus cuentas: el millonario desafío que asume Blessd como nuevo dueño del Deportivo Pereira",
-      "link": "https://www.valoraanalitik.com/un-club-sin-dinero-en-sus-cuentas-el-millonario-desafio-que-asume-blessd-como-nuevo-dueno-del-deportivo-pereira/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El cantante colombiano y sus socios deberán conseguir recursos para recuperar la estabilidad financiera del club, que atraviesa un proceso de reorganización.",
-      "published": "2026-12-11T18:00:00+00:00"
-    },
-    {
-      "id": "51df1d3a44cdbc80",
-      "title": "Acciones argentinas se recuperan de caídas y atraen de nuevo a inversionistas",
-      "link": "https://www.larepublica.co/globoeconomia/acciones-argentinas-se-recuperan-de-caidas-y-atraen-de-nuevo-a-inversionistas-4544940",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Morgan Stanley favorece a Vista Energy y ha añadido a Grupo Financiero Galicia a su cartera de valores preferidos",
-      "published": "2026-12-11T17:58:24+00:00"
-    },
-    {
-      "id": "8bd679540a17006c",
-      "title": "Netflix gana los derechos de la Copa Mundial Masculina de la Fifa, superando la oferta de Fox",
-      "link": "https://www.larepublica.co/globoeconomia/netflix-gana-los-derechos-de-la-copa-mundial-masculina-de-la-fifa-superando-la-oferta-de-fox-4544984",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Según el New York Post, que ya había informado sobre el acuerdo, Netflix superó la oferta del siguiente postor por US$700 millones",
-      "published": "2026-12-11T17:55:13+00:00"
-    },
-    {
-      "id": "6986f970fe2419b8",
-      "title": "El ahorro que le permitió a Don Luis hacer crecer su negocio de café y abrir su propio local, con apoyo de la Fundación Grupo Social",
-      "link": "https://www.valoraanalitik.com/el-ahorro-que-le-permitio-a-don-luis-hacer-crecer-su-negocio-de-cafe-y-abrir-su-propio-local-con-apoyo-de-la-fundacion-grupo-social/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El ahorro se convirtió en una pieza fundamental para avanzar hacia sus metas. Sin embargo, también entendieron la importancia de contar con un respaldo.",
-      "published": "2026-12-11T17:51:44+00:00"
-    },
-    {
-      "id": "8f07423cc1567885",
-      "title": "“En Colombia el optimismo es moderado pero la oportunidad muy buena”: fundador y CEO de Folionet",
-      "link": "https://www.valoraanalitik.com/en-colombia-el-optimismo-es-moderado-pero-la-oportunidad-muy-buena-fundador-y-ceo-de-folionet/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Desde su perspectiva, Colombia cuenta con oportunidades de inversión que, en ocasiones, son subestimadas por los propios colombianos.",
-      "published": "2026-12-11T17:37:44+00:00"
-    },
-    {
-      "id": "93e2e73711e4a0b7",
-      "title": "Petro anuncia coalición más grande que el Pacto Histórico para elecciones de 2027",
-      "link": "https://www.valoraanalitik.com/petro-anuncia-coalicion-mas-grande-que-el-pacto-historico-para-elecciones-de-2027/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Así estará conformada la coalición de la oposición en las elecciones regionales del 2027.",
-      "published": "2026-12-11T17:30:00+00:00"
-    },
-    {
-      "id": "99b10c9689880e8d",
-      "title": "Binance destina US$10 millones para impulsar la seguridad poscuántica en la industria blockchain",
-      "link": "https://www.valoraanalitik.com/binance-destina-us10-millones-para-impulsar-la-seguridad-poscuantica-en-la-industria-blockchain/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Binance presenta un enfoque para reforzar seguridad, respaldar proyectos blockchain y financiar esfuerzos de investigación y migración poscuántica.",
-      "published": "2026-12-11T17:29:20+00:00"
-    },
-    {
-      "id": "c1953b2c91a06ef3",
-      "title": "El colombiano Juan Diego Chamorro lanzó la segunda edición de su libro El Triángulo",
-      "link": "https://www.larepublica.co/ocio/el-triangulo-el-modelo-de-juan-diego-chamorro-para-organizar-la-vida-4544978",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La propuesta parte de que el bienestar no depende de acumular uno de estos elementos, sino de encontrar un balance entre ellos",
-      "published": "2026-12-11T17:09:41+00:00"
-    },
-    {
-      "id": "fbf8e4bd67cb71df",
-      "title": "Federación Nacional de Cafeteros y Grupo Argos entregaron una nueva vivienda a familia cafetera en Sevilla, Valle del Cauca",
-      "link": "https://www.valoraanalitik.com/fnc-y-grupo-argos-entregaron-una-nueva-vivienda-en-valle-del-cauca/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Esta entrega hace parte de las 235 viviendas previstas por Adopta un Hogar en el Valle del Cauca.",
-      "published": "2026-12-11T17:08:39+00:00"
-    },
-    {
-      "id": "5c8228e54d02ab57",
-      "title": "Grupo GreenLand recibe reconocimiento nacional por su compromiso con la sostenibilidad",
-      "link": "https://www.valoraanalitik.com/grupo-greenland-recibe-reconocimiento-nacional-por-su-compromiso-con-la-sostenibilidad/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El Grupo fue reconocido por su apuesta por una producción agroindustrial regenerativa y su evolución hacia un modelo de agricultura más sostenible.",
-      "published": "2026-12-11T17:03:46+00:00"
-    },
-    {
-      "id": "c4692657706a5df6",
-      "title": "¿Cómo se puede invertir en bitcoin en medio de la caída del precio del criptoactivo?",
-      "link": "https://www.larepublica.co/finanzas/como-se-puede-invertir-en-bitcoin-en-medio-de-la-caida-del-precio-del-criptoactivo-4544871",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Los inversionistas pueden acceder a la criptomoneda través de plataformas digitales como Binance, Bitso, Lulo X y Wenia, entre otras",
-      "published": "2026-12-11T17:01:00+00:00"
-    },
-    {
-      "id": "339410323cb3ba18",
-      "title": "Relevante | PazdelRío anuncia conversión de acciones y nombramiento de Jorge Mario Velásquez en su Junta Directiva",
-      "link": "https://www.valoraanalitik.com/pazdelrio-conversion-acciones-junta/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La siderúrgica informó que la relación de conversión aprobada por los accionistas y será uno a uno, es decir, un título ordinario por uno preferencial.",
-      "published": "2026-12-11T17:00:00+00:00"
-    },
-    {
-      "id": "f3d73c31bfd9f21b",
-      "title": "Ron Viejo de Caldas y Aguardiente Amarillo superaron los 11 millones de botellas vendidas en Antioquia",
-      "link": "https://www.valoraanalitik.com/ron-viejo-de-caldas-y-aguardiente-amarillo-superaron-los-11-millones-de-botellas-vendidas-en-antioquia/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La Industria Licorera de Caldas reportó un crecimiento del 27 % en su red de tenderos en el departamento, que llegó a 6.400 establecimientos.",
-      "published": "2026-12-11T16:57:07+00:00"
-    },
-    {
-      "id": "211656d9f430b445",
-      "title": "Bia deja de ser solo comercializadora y se convierte en holding con tres negocios",
-      "link": "https://www.larepublica.co/empresas/bia-deja-de-ser-solo-comercializadora-de-energia-y-se-convierte-en-holding-con-tres-negocios-4544922",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La compañía colombiana reorganizó sus operaciones en comercialización, comunidades energéticas y tecnología",
-      "published": "2026-12-11T16:31:07+00:00"
-    },
-    {
-      "id": "9a8aaae8e0b0f611",
-      "title": "Uruguay alcanza hito avícola con primera exportación de corazones de pollo",
-      "link": "https://www.larepublica.co/globoeconomia/uruguay-alcanza-hito-avicola-con-primera-exportacion-de-corazones-de-pollo-4544947",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La carga salió el lunes siete de diciembre y comprendió 1.600 cajas de 15 kilos, equivalentes a 24 toneladas",
-      "published": "2026-12-11T16:26:48+00:00"
-    },
-    {
-      "id": "5d5e92f8762950b4",
-      "title": "Ejército Nacional fortalece la seguridad en el nororiente del Huila: puerta estratégica al sur de Colombia",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOLVIyaVJUSmxZc3dZNjF3Y0RYNW1WLU1xWWhsSmRDWnpTdndGRHZ5ZEx6UmRzZEMwdk04SUtRMzlERlJQaVFyZjUxZU44NkgtenpwYjF2OEpLQ09GaXhSVkJBUGhJaHFrUzltN2kybHJpM0Z6eXgwRlRUcXBHQXNKZjhDNHNBTEJTU0dTVmVjNWdteDdKS29DX28zU2V0U0hZa2IwNnctVEVlY3BENnBVdnNDUDY5U2F3bWpXVTcwTFFEQldnR2Y1S0RfRHlndw?oc=5",
-      "source": "Ejército Nacional de Colombia",
-      "category": "Mercado y bolsa (BVC)",
-      "summary": "Ejército Nacional fortalece la seguridad en el nororiente del Huila: puerta estratégica al sur de Colombia &nbsp;&nbsp; Ejército Nacional de Colombia",
-      "published": "2026-12-11T16:26:13+00:00"
+      "summary": "Hoy el aspirante no empieza por un folleto, sino por una búsqueda. Pregunta en Google, le pide a un asistente de inteligencia artificial que compare programas, revisa redes sociales y visita, si acaso, dos o tres portales",
+      "published": "2026-12-12T05:01:55+00:00"
     }
   ]
 }
