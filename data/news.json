@@ -1,15 +1,528 @@
 {
-  "last_updated_utc": "2026-12-17T16:18:41.400729+00:00",
+  "last_updated_utc": "2026-12-17T23:22:35.378419+00:00",
   "count": 60,
   "items": [
     {
-      "id": "52f6a709a2870262",
-      "title": "KFC lleva el modelo de ‘drive thru’ al pollo en Colombia e invierte más de $ 4.500 millones en su primer Autopollo",
-      "link": "https://www.eltiempo.com/economia/empresas/kfc-lleva-el-modelo-de-drive-thru-al-pollo-en-colombia-e-invierte-mas-de-4-500-millones-en-su-primer-autopollo-3610066",
+      "id": "b51d155b639056ad",
+      "title": "Falabella lanza Calendario de Adviento de descuentos en restaurantes, viajes y compras",
+      "link": "https://www.larepublica.co/finanzas/falabella-lanza-calendario-de-adviento-de-descuentos-en-restaurantes-viajes-y-compras-4549261",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La dinámica permite descubrir una oferta diferente cada día pagando con tarjetas CMR o Débito en los comercios participantes",
+      "published": "2026-12-17T22:57:56+00:00"
+    },
+    {
+      "id": "698434dba618372d",
+      "title": "Nissan renueva su pickup Frontier y presenta la versión PRO-4X a gasolina",
+      "link": "https://www.larepublica.co/especiales/automotores/nissan-renueva-su-pickup-frontier-y-presenta-la-version-pro-4x-a-gasolina-4549334",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Esta versión de vehículo cuenta con un motor de 2,5 litros y cuatro cilindros, capaz de entregar 162 hp y 238 Nm de torque",
+      "published": "2026-12-17T22:49:37+00:00"
+    },
+    {
+      "id": "7524721b88fa8925",
+      "title": "Leapmotor llega a Colombia con vehículos que superan los 900 kilómetros de autonomía",
+      "link": "https://www.larepublica.co/especiales/automotores/leapmotor-llega-a-colombia-con-vehiculos-que-superan-los-900-kilometros-de-autonomia-4549325",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La compañía señaló que fabrica internamente 70% de los componentes de sus vehículos y utiliza tecnologías como Cell-to-Chassis",
+      "published": "2026-12-17T22:42:21+00:00"
+    },
+    {
+      "id": "81820a1ef3342ad6",
+      "title": "Así se repartirán los ocho cupos de Sudamérica para el Mundial de 2030",
+      "link": "https://www.larepublica.co/ocio/fifa-definio-los-cupos-de-sudamerica-para-2030-y-colombia-tendra-dos-vias-de-clasificacion-4549319",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La organización aprobó seis plazas directas para la Conmebol, incluidas las de Argentina, Paraguay y Uruguay como anfitriones",
+      "published": "2026-12-17T22:38:34+00:00"
+    },
+    {
+      "id": "786cd1b8c152bfbf",
+      "title": "Evinka amplía su red de carga para vehículos eléctricos en seis regiones del país",
+      "link": "https://www.larepublica.co/especiales/automotores/evinka-amplia-su-red-de-carga-para-vehiculos-electricos-en-seis-regiones-del-pais-4549314",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La infraestructura está distribuida en Bogotá, la Sabana, Medellín, Cali, Boyacá y el área metropolitana de Barranquilla",
+      "published": "2026-12-17T22:37:07+00:00"
+    },
+    {
+      "id": "9ac7c773ea1755ba",
+      "title": "Gustavo Turquia será el nuevo gerente general de Visa en Colombia desde enero de 2027",
+      "link": "https://www.eltiempo.com/economia/sectores/gustavo-turquia-sera-el-nuevo-gerente-general-de-visa-en-colombia-desde-enero-de-3610204",
       "source": "El Tiempo - Economía",
       "category": "fuente directa",
-      "summary": "La cadena abrirá este viernes en Cali su primer restaurante con atención a clientes sin que estos bajen de sus vehículos. Así avanza la renovación.",
-      "published": "2026-12-17T16:12:47+00:00"
+      "summary": "Llega tras tres años al frente de la operación de la compañía en República Dominicana y tendrá entre sus focos a la generación Z y a pequeñas empresas",
+      "published": "2026-12-17T22:34:49+00:00"
+    },
+    {
+      "id": "ed48772259b7b928",
+      "title": "En vivo | Senado ya aprobó casi el 80 % de la reforma tributaria; Cámara sigue discutiendo impuestos al consumo",
+      "link": "https://www.valoraanalitik.com/congreso-retoma-debate-reforma-tributaria-senado-alista-votacion-camara-arranca-discusion/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La ley de rescate deberá ser aprobada como máximo el próximo 21 de diciembre. Se prevén cambios en el articulado del Gobierno.",
+      "published": "2026-12-17T22:30:00+00:00"
+    },
+    {
+      "id": "65383b7d2aaa0014",
+      "title": "Perú y Corea del Sur firman acuerdos de cooperación industrial, defensa y minerales críticos",
+      "link": "https://www.larepublica.co/globoeconomia/peru-y-corea-del-sur-firman-acuerdos-de-cooperacion-industrial-defensa-y-minerales-criticos-4549308",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Sima, administrada por la armada de Perú, busca mejorar su infraestructura y una transferencia tecnológica para su astillero a un costado del puerto del Callao",
+      "published": "2026-12-17T22:25:36+00:00"
+    },
+    {
+      "id": "4c18d14c1c35572f",
+      "title": "Acuerdo comercial con Estados Unidos: el respiro de los exportadores y las alertas de los productores del campo",
+      "link": "https://www.eltiempo.com/economia/sectores/acuerdo-comercial-con-estados-unidos-el-respiro-de-los-exportadores-y-las-alertas-de-los-productores-del-campo-3610197",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Mientras floricultores, confeccionistas y otros exportadores recuperarán ventajas, productores de arroz, pollo, leche y etanol piden mayor claridad.",
+      "published": "2026-12-17T22:20:21+00:00"
+    },
+    {
+      "id": "1228dfd25aeb7322",
+      "title": "Congreso de EE.UU. vota por anular veto de Trump sobre Epstein, en un acto de rebeldía extraordinario",
+      "link": "https://www.larepublica.co/globoeconomia/congreso-de-ee-uu-vota-por-anular-veto-de-trump-sobre-epstein-en-un-acto-de-rebeldia-extraordinario-4549289",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El fiscal general Todd Blanche señaló que el Departamento de Justicia podría emprender una acción legal una vez que se convierta en leY",
+      "published": "2026-12-17T22:18:28+00:00"
+    },
+    {
+      "id": "13c669d0c9274662",
+      "title": "Moody’s cambió a negativa la perspectiva de Colombia, pero sostiene la nota soberana Baa3",
+      "link": "https://www.larepublica.co/economia/moody-s-cambio-a-negativa-la-perspectiva-de-colombia-pero-sostiene-la-nota-soberana-baa3-4549302",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La calificadora advierte que el ajuste fiscal podría ser insuficiente para frenar la deuda, mientras los costos de financiación elevan los riesgos",
+      "published": "2026-12-17T22:16:25+00:00"
+    },
+    {
+      "id": "0a25a1fdad85ba1b",
+      "title": "Precio del Dólar en Colombia hoy, jueves 17 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRW9iZ0ZmN1NfSHdzYVVLOTBtMk9kaWtkREdpMFlORFhqN2NtcFB3V1pRYzVOZ2piUTVYcUN1d2d0TW1tNzBlRGhzTnotLVdSdFRhUjloN3lBdUR2Q1NiNFZ1Yl9ldmFEaWFILXE1SHYxMDVqdk5sOHpHN0hndXppOTdjaHp2U1V3UHJmVFpCdUNNaExQUVhJVnNReXBad2VpOVlMSXBiZmVvLXFEcTYtNTRtQzJMZ0N1UjdGZk9DSjNfZ0RuZFYzX1lIenRUWVNZMlRKOHdRXzZpb0FVRERPQmEyR3haWGlaZFNvTi1kUVJLX3N0TWc?oc=5",
+      "source": "El Comercio Perú",
+      "category": "Dólar y TRM",
+      "summary": "Precio del Dólar en Colombia hoy, jueves 17 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta &nbsp;&nbsp; El Comercio Perú",
+      "published": "2026-12-17T22:15:00+00:00"
+    },
+    {
+      "id": "87c9aaf34f3718ab",
+      "title": "DKT hará de Colombia su mercado prioritario y venderá anticonceptivos por debajo del precio promedio del mercado",
+      "link": "https://www.eltiempo.com/economia/dkt-hara-de-colombia-su-mercado-prioritario-y-vendera-anticonceptivos-por-debajo-del-precio-promedio-del-mercado-3610192",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La organización sin ánimo de lucro prevé repartir 231.000 productos en zonas vulnerables y formar a 2.000 profesionales de la salud con aliados.",
+      "published": "2026-12-17T22:01:26+00:00"
+    },
+    {
+      "id": "8483a852a592c31d",
+      "title": "Gobierno anuncia inversiones en agua potable, vías y vivienda para Antioquia: estos son los proyectos",
+      "link": "https://www.valoraanalitik.com/gobierno-anuncia-inversiones-en-agua-potable-vias-y-vivienda-para-antioquia-estos-son-los-proyectos/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "De la Espriella anunció que El Sable, el acueducto del Eje Bananero, tiene sus recursos asegurados gracias a las rentas de Hidroituango y del IDEA.",
+      "published": "2026-12-17T22:00:00+00:00"
+    },
+    {
+      "id": "8c6e59207ab285fc",
+      "title": "Los impuestos que le dejaron $8 billones a Colombia y podrían desaparecer",
+      "link": "https://www.valoraanalitik.com/los-impuestos-que-le-dejaron-8-billones-a-colombia-y-podrian-desaparecer/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Los impuestos saludables ya recaudaron $8,17 billones, pero una iniciativa busca eliminarlos. Su futuro también se juega en la Ley de Rescate Económico.",
+      "published": "2026-12-17T22:00:00+00:00"
+    },
+    {
+      "id": "1e6557ff464044a3",
+      "title": "La banca colombiana prevé que las tasas de interés bajen en el segundo semestre de 2027",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUZ0WGQ4SHppOHBJTUdXcnQ5T0pSVmJOb0VIcy1Fb3hka1dwZ0lyZFFPeENyS0F4M2dEby1MTmswZERTNkN5V2tBWklUSS1KTlA0TlVaWUZhZkM3TUJRQURZMVZLWlNPaHNCamZIV1VhQWFoM2NmejNCa0paczVMVUdzdXEyMlZaNkpfdFRFY3Y5c2dtdTd3ZzZReEZqUU80XzhOME9LcE9xVVk4Q2Y1YUxBai01TXZpaFdPQmhPNnBTZVNCRWdLSnQ2Z0dTOUhvWExJdmx3RdIB8gFBVV95cUxPb2tGRmN4elVWMERlbENOOTN6VmVuZFQxMHBKdXF4TjFLVTZDZXlLZVZPdVpBZVFEeGs5VmpwS2NldGFMOEgyb2YxaUFEWEhvcGVpY3hjLWxCSXRYaHZOLURjTXhKeEIxcGhtSGdvclF1eFZyLTY1VVNlVTQ5Qk9MOGJqUUwzVHFuWTFwZ1VOYldnbEsyTWllMC12RG1SRTNlVHJQQm5XbHpnRGpvRVJuZ1ZPVXBSUzh5SktWQ3JRb1VSNmlLMU05VzQyMVRESHFnVXVPY0hRbG1QMDg1NDJXUTlWZ21PVTc5c3N1Ti1scnBWdw?oc=5",
+      "source": "Infobae",
+      "category": "Banco de la República",
+      "summary": "La banca colombiana prevé que las tasas de interés bajen en el segundo semestre de 2027 &nbsp;&nbsp; Infobae",
+      "published": "2026-12-17T21:46:00+00:00"
+    },
+    {
+      "id": "8fd5760be7abbff1",
+      "title": "Rendimientos del sistema financiero a sus clientes cayeron 35 % entre enero y octubre; llegaron a $67 billones",
+      "link": "https://www.valoraanalitik.com/rendimientos-sistema-financiero-clientes-octubre/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "A octubre de 2025, se reportaron utilidades de recursos de terceros por $104,52 billones. Fondos de pensiones, los que más rendimientos logran.",
+      "published": "2026-12-17T21:40:00+00:00"
+    },
+    {
+      "id": "8ab729481d6eead3",
+      "title": "Atención | Moody’s rebajó la perspectiva de Colombia a negativa, pero mantuvo la calificación en grado de inversión",
+      "link": "https://www.valoraanalitik.com/atencion-moodys-rebajo-la-perspectiva-de-colombia-a-negativa-pero-mantuvo-la-calificacion-en-grado-de-inversion/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Advierte que el ajuste fiscal del Gobierno De La Espriella podría quedarse corto para frenar el ritmo de endeudamiento.",
+      "published": "2026-12-17T21:37:00+00:00"
+    },
+    {
+      "id": "0f86281866da5094",
+      "title": "AV Villas modificará horarios de atención durante navidad y año nuevo",
+      "link": "https://www.larepublica.co/finanzas/av-villas-modificara-horarios-de-atencion-durante-navidad-y-ano-nuevo-4549192",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El jueves 24 de diciembre, las oficinas abrirán en su horario habitual y atenderán en jornada continua hasta la 1:00 p. m",
+      "published": "2026-12-17T21:22:20+00:00"
+    },
+    {
+      "id": "a1cfe3d0cbbe7bab",
+      "title": "Gremios cuestionan acuerdo comercial con Estados Unidos y advierten riesgos para arroz, pollo y lácteos",
+      "link": "https://www.valoraanalitik.com/gremios-cuestionan-acuerdo-comercial-con-estados-unidos-y-advierten-riesgos-para-arroz-pollo-y-lacteos/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El ART coexistirá con el Tratado de Libre Comercio (TLC) entre Colombia y Estados Unidos, vigente desde el 15 de mayo de 2012.",
+      "published": "2026-12-17T21:20:00+00:00"
+    },
+    {
+      "id": "0b367a9a60035d25",
+      "title": "Banco de Bogotá anunció horarios de atención de sus oficinas durante navidad y año nuevo",
+      "link": "https://www.larepublica.co/finanzas/banco-de-bogota-anuncio-horarios-de-atencion-de-sus-oficinas-durante-navidad-y-ano-nuevo-4549113",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El 24 de diciembre, las oficinas atenderán en jornada continua hasta la 1:00 p. m., mientras que el 25 de diciembre no habrá servicio",
+      "published": "2026-12-17T21:08:17+00:00"
+    },
+    {
+      "id": "5248a95a4ad71d97",
+      "title": "UE impone multa récord a TikTok de casi US$2.200 millones por diseño adictivo",
+      "link": "https://www.larepublica.co/globoeconomia/ue-impone-multa-record-a-tiktok-de-casi-us-2-200-millones-por-diseno-adictivo-4549258",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Se trata de la sanción más elevada impuesta nunca por Bruselas en el marco de sus leyes de servicios digitales (DSA).",
+      "published": "2026-12-17T21:05:55+00:00"
+    },
+    {
+      "id": "f31da84498532342",
+      "title": "Instituto oncológico amplía su operación en Colombia con nueva sede y tratamientos especializados",
+      "link": "https://www.valoraanalitik.com/instituto-oncologico-amplia-su-operacion-en-colombia-con-nueva-sede-y-tratamientos-especializados/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La nueva sede ofrecerá 12 servicios especializados y tratamientos contra el cáncer. Conozca qué atención estará disponible y cómo funcionará.",
+      "published": "2026-12-17T21:00:00+00:00"
+    },
+    {
+      "id": "953fa2604e8de8b3",
+      "title": "Repsol se alía con Venezuela en acuerdo petrolero de US$7.000 millones al año",
+      "link": "https://www.larepublica.co/globoeconomia/repsol-se-alia-con-venezuela-en-acuerdo-petrolero-de-us-7-000-millones-al-ano-4549120",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Acuerdo consiste en aliarse a socios indios en el proyecto para que aporten recursos financieros y compartan riesgos",
+      "published": "2026-12-17T20:58:23+00:00"
+    },
+    {
+      "id": "f90b554a597ab62c",
+      "title": "Buñuelos mueven el comercio en Navidad: Rappi registró más de 120.000 pedidos en diciembre",
+      "link": "https://www.eltiempo.com/economia/empresas/bunuelos-mueven-el-comercio-en-navidad-rappi-registro-mas-de-120-000-pedidos-en-diciembre-3610162",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "El 7 de diciembre es el día de mayor demanda. Cuatro de cada diez pedidos a panaderías en Rappi incluyen buñuelos.",
+      "published": "2026-12-17T20:52:52+00:00"
+    },
+    {
+      "id": "3401dcc333e67645",
+      "title": "Aseguradoras ya pagaron 2,87 billones de pesos por terremoto de agosto: así avanzan las indemnizaciones",
+      "link": "https://www.eltiempo.com/economia/sectores/aseguradoras-ya-pagaron-2-87-billones-de-pesos-por-terremoto-de-agosto-asi-avanzan-las-indemnizaciones-3610179",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Los desembolsos aumentaron 14,7 por ciento en diciembre. Risaralda y Valle del Cauca concentran la mayoría de los pagos.",
+      "published": "2026-12-17T20:51:28+00:00"
+    },
+    {
+      "id": "53ec89142498857c",
+      "title": "Colombia tiene las pensiones promedio más altas entre 16 países de la región, pero la mayoría de sus adultos mayores no recibe una",
+      "link": "https://www.eltiempo.com/economia/colombia-tiene-las-pensiones-promedio-mas-altas-entre-16-paises-de-la-region-pero-la-mayoria-de-sus-adultos-mayores-no-recibe-una-3610152",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La Cepal muestra de qué viven quienes envejecen sin mesada, cuánto costará el sistema hacia 2060 y por qué las mujeres están más desprotegidas.",
+      "published": "2026-12-17T20:44:02+00:00"
+    },
+    {
+      "id": "82eabdedf604b88e",
+      "title": "Las bolsas de Europa y Asia repuntan impulsadas por el BCE y el sector tecnológico",
+      "link": "https://www.larepublica.co/finanzas/las-bolsas-de-europa-y-asia-repuntan-impulsadas-por-el-bce-y-el-sector-tecnologico-4549211",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En los mercados asiáticos, las bolsas subían el jueves en un momento en que las ganancias de los valores tecnológicos impulsaron los índices de referencia regionales por segundo día consecutivo",
+      "published": "2026-12-17T20:41:34+00:00"
+    },
+    {
+      "id": "c836b33ca5b769bc",
+      "title": "\"Volver a tener competitividad en el acceso al mercado de las flores es buena noticia\"",
+      "link": "https://www.larepublica.co/economia/volver-a-tener-competitividad-en-el-acceso-al-mercado-de-las-flores-es-buena-noticia-4549224",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Para María Claudia Lacouture, presidenta de AmCham Colombia, el beneficio podría concentrarse inicialmente en las flores, las artesanías, los textiles y las confecciones",
+      "published": "2026-12-17T20:40:03+00:00"
+    },
+    {
+      "id": "5c2a7a1fd0f21fd5",
+      "title": "Delta será patrocinador principal de un museo dedicado a las leyendas del deporte",
+      "link": "https://www.larepublica.co/ocio/delta-sera-patrocinador-principal-de-un-museo-dedicado-a-las-leyendas-del-deporte-4549232",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Delta ofrecerá entrada gratuita a los socios de SkyMiles al museo Hall of Excellence, en Las Vegas, dedicado a las leyendas del deporte y el entretenimiento",
+      "published": "2026-12-17T20:37:49+00:00"
+    },
+    {
+      "id": "ed8275379f6b702a",
+      "title": "¿Cómo sube el salario de las personas que ganan más del mínimo? Así se calcularía el aumento en 2027",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/como-sube-el-salario-de-las-personas-que-ganan-mas-del-minimo-asi-se-calcularia-el-aumento-en-3610165",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La inflación puede servir como referencia para los ajustes, pero no todas las empresas están obligadas a aplicarla.",
+      "published": "2026-12-17T20:34:00+00:00"
+    },
+    {
+      "id": "ef42f306c304c8fb",
+      "title": "Gustavo Turquia es el nuevo gerente general de Visa para Colombia; impulsará los pagos digitales",
+      "link": "https://www.valoraanalitik.com/gustavo-turquia-nuevo-gerente-visa-colombia/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Turquia asume este rol después de liderar durante tres años el negocio de Visa en República Dominicana.",
+      "published": "2026-12-17T20:30:00+00:00"
+    },
+    {
+      "id": "e190f34a0d0c8dcd",
+      "title": "Canacol Energy vs. Cerro Matoso: lo que se juega este viernes en decisivo fallo de la Supersociedades por los contratos de gas",
+      "link": "https://www.eltiempo.com/economia/sectores/canacol-energy-vs-cerro-matoso-lo-que-se-juega-este-viernes-en-decisivo-fallo-de-la-supersociedades-por-los-contratos-de-gas-3610172",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La entidad deberá decidir si la empresa canadiense puede terminar de forma anticipada sus contratos de suministro de gas en Colombia.",
+      "published": "2026-12-17T20:28:13+00:00"
+    },
+    {
+      "id": "42622af0b047f888",
+      "title": "¿Por qué no lo llaman a entrevista? Las 3 habilidades que hoy definen su contratación",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/por-que-no-lo-llaman-a-entrevista-las-3-habilidades-que-hoy-definen-su-contratacion-3610155",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Se ha evidenciado un repunte sostenido en la apertura de vacantes en áreas clave como salud (auxiliar de enfermería) y turismo.",
+      "published": "2026-12-17T20:23:52+00:00"
+    },
+    {
+      "id": "5355e40f21fd68bd",
+      "title": "Radiografía del buñuelo en temporada navideña: ¿cuándo y con qué lo piden más los colombianos? Rappi registra más de 120.000 pedidos",
+      "link": "https://www.eltiempo.com/economia/radiografia-del-bunuelo-en-temporada-navidena-cuando-y-con-que-lo-piden-mas-los-colombianos-3610131",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Las fechas de mayor movimiento son el Día de Velitas y la Navidad. Hay franjas horarias donde se incrementan las ventas del clásico insumo navideño.",
+      "published": "2026-12-17T20:13:35+00:00"
+    },
+    {
+      "id": "39d5b30a4fcf1a87",
+      "title": "Auxilio extra y poco conocido para cientos de miles de trabajadores en Colombia también sube en 2027",
+      "link": "https://www.valoraanalitik.com/auxilio-extra-y-poco-conocido-para-cientos-de-miles-de-trabajadores-en-colombia-tambien-sube-en-2027/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Los trabajadores en Colombia, solamente en algunos casos, reciben el pago de un auxilio extra",
+      "published": "2026-12-17T20:00:00+00:00"
+    },
+    {
+      "id": "a10b07e11d737ee0",
+      "title": "Menudo regresa a Colombia en 2027, Bogotá recibirá la gira mundial por sus 50 años de trayectoria",
+      "link": "https://www.larepublica.co/ocio/menudo-regresa-en-2027-bogota-recibira-la-gira-mundial-por-sus-50-anos-de-trayectoria-4549208",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La agrupación se presentará el 24 de abril de 2027 en Bogotá, como parte de su gira mundial ‘Menudo 50 años’",
+      "published": "2026-12-17T19:49:22+00:00"
+    },
+    {
+      "id": "06e53dda48948e70",
+      "title": "Avengers: Doomsday llevó a 510.000 espectadores a cines en su preestreno en Colombia",
+      "link": "https://www.larepublica.co/ocio/avengers-doomsday-llevo-a-510-000-espectadores-a-cines-en-su-preestreno-en-colombia-4549210",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La película de Marvel Studios registró la mayor asistencia en un solo día en la historia de la industria cinematográfica colombiana",
+      "published": "2026-12-17T19:45:41+00:00"
+    },
+    {
+      "id": "0f013292f2fb54a3",
+      "title": "El polémico artículo de la reforma tributaria que facilitaría la captación de dineros del público sin supervisión",
+      "link": "https://www.valoraanalitik.com/reforma-tributaria-captacion-de-dineros/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El artículo 101 permitiría a empresas no vigiladas captar dinero de inversionistas profesionales por fuera de la regulación; advierten riesgos.",
+      "published": "2026-12-17T19:40:00+00:00"
+    },
+    {
+      "id": "975be697e927446c",
+      "title": "Nuevo acuerdo con EE.UU. beneficiaría a las flores y presionaría al arroz y al pollo",
+      "link": "https://www.larepublica.co/economia/nuevo-acuerdo-con-ee-uu-beneficiaria-a-las-flores-y-presionaria-al-arroz-y-al-pollo-4549195",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El balance de este nuevo anuncio con Estados Unidos, según el exministro de Agricultura, Andrés Valencia, deja ganadores y perdedores.",
+      "published": "2026-12-17T19:36:21+00:00"
+    },
+    {
+      "id": "5d592cc0be625821",
+      "title": "Dólar en Colombia baja $29,07 y fija TRM en $3.476,11",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ3k4WWRoeEpwU1ZhYV9YUEprZFBCUVQyZlk0dzF4NjhjTE03dlpCVzQ0eU9PdHotY3NBUk8zcUVZazg3cWw4Zlp2Vm1HeGYyYWN1SXFkandhc1FRZVZhR2NUZlMxbm5rN3lrTUg4ZEZZVFNkSGVpOGh5RmdacnF3enAxVVBmSzhzNndmY244TlFPTkk?oc=5",
+      "source": "ElOriente.com",
+      "category": "Dólar y TRM",
+      "summary": "Dólar en Colombia baja $29,07 y fija TRM en $3.476,11 &nbsp;&nbsp; ElOriente.com",
+      "published": "2026-12-17T19:32:15+00:00"
+    },
+    {
+      "id": "63541a7b62454795",
+      "title": "Salario mínimo de 2027: millones de trabajadores quedarían por fuera del incremento",
+      "link": "https://www.valoraanalitik.com/salario-minimo-de-2027-millones-de-trabajadores-quedarian-por-fuera-del-incremento/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El aumento del 10,1 % elevará el ingreso de quienes reciben el salario mínimo, pero más de la mitad de los ocupados no sentiría ese ajuste. Esta es la razón.",
+      "published": "2026-12-17T19:20:00+00:00"
+    },
+    {
+      "id": "73b6313a3e2bb7d0",
+      "title": "Asobancaria busca rebancarizar a cinco millones de colombianos en el próximo cuatrienio",
+      "link": "https://www.larepublica.co/finanzas/asobancaria-busca-rebancarizar-a-cinco-millones-de-colombianos-en-el-proximo-cuatrienio-4549133",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La estrategia constará de cuatro etapas que contemplan, entre otras cosas, acercamiento con los bancos, reconocimiento simbólico de las deudas castigadas, acompañamiento mediante educación financiera",
+      "published": "2026-12-17T19:20:00+00:00"
+    },
+    {
+      "id": "f1a54d63efe33b47",
+      "title": "Congreso avanza en la aprobación del articulado completo de la Ley de Rescate Económico",
+      "link": "https://www.larepublica.co/economia/congreso-avanza-en-la-aprobacion-del-articulado-completo-de-la-ley-de-rescate-economico-4549176",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En la sesión del miércoles se avanzó con poco más de 20% del articulado con la aprobación de las facultades especiales para el Presidente entre las principales",
+      "published": "2026-12-17T19:15:54+00:00"
+    },
+    {
+      "id": "4d37d285a29d6272",
+      "title": "Wenia habilitó PSE para comprar activos digitales desde su aplicación",
+      "link": "https://www.larepublica.co/finanzas/wenia-habilito-pse-para-comprar-activos-digitales-desde-su-aplicacion-4549040",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La nueva funcionalidad permite comprar pesos digitales desde cualquier entidad financiera del país que tenga habilitado PSE",
+      "published": "2026-12-17T19:08:04+00:00"
+    },
+    {
+      "id": "9b486c2779ebf33d",
+      "title": "Dólar en Colombia cierra a la baja en $3.458 mientras el petróleo repunta",
+      "link": "https://www.valoraanalitik.com/dolar-en-colombia-cierra-a-la-baja-en-3-458-mientras-el-petroleo-repunta/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La divisa abrió a la baja en $3.440, nivel que coincidió con el piso intradiario, y posteriormente escaló hasta marcar un techo máximo de $3.474,44.",
+      "published": "2026-12-17T19:00:00+00:00"
+    },
+    {
+      "id": "0a4027e7f3744f2a",
+      "title": "Analistas esperan que el Banco de la República mantenga las tasas de interés en 12,25 % en diciembre",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeU15Rmd5SWZ3aDVKZTB6eDZ4UkUwTmJmdVRzanI1UXNRZ1BlbkYtSzBCeklVbmVlWUNNaUdUZzdBcXN6d19jMW9fQlQ2bzFfb3l2YUdnQi11cnZlRmRrcFFYRC1fWVZ5TlpFcjM3aURUVjVLTi1Md0RZVERtaTltSVBLYVo2RUFndUQtNUNDNVItQldBYXdjYUxiLUVoN1Yw?oc=5",
+      "source": "La FM",
+      "category": "Banco de la República",
+      "summary": "Analistas esperan que el Banco de la República mantenga las tasas de interés en 12,25 % en diciembre &nbsp;&nbsp; La FM",
+      "published": "2026-12-17T18:50:29+00:00"
+    },
+    {
+      "id": "b4a20d87c3e1def0",
+      "title": "Proyección del Banco de la República para IPC 2026 en Colombia: análisis y expectativas de expertos",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckFHb2NmS3FEcVB1Z05ROFMwcTNUMHVlVVp2dExsWjBTVnNQRGcyUEpqRjc4N21BUktuSTNTZGRlWkxVNUlfeER6UEtUdjRVZ3hIWlJkSy1ENGNlLThGU09fdHFtTk9ub2pkRW94N3RwUHlLRlpMOUxrLUp5TEVIQk00TnJqVnh1U0VnTkt0TjA1R2VQb1VrLXdKb3lmZUgtUDJxSm5sNFU2MVk3Z0Noa2VfVUk0Rkt6dHYxOE5BM0hsZjFfVDJFX3FVVW5Sd9IB4gFBVV95cUxNRFNOOHpNMnZ6OUYzaTIwWTBDR3hiajdGdDFYTlVrYW8xWUhPb1IzcEZ3UmxxcjlIVFhQN0NGS19fcjRmZ1hoNW9tNm8yUXU2NG03TUMxLURYclJLZ1NMTmJ4QTZxRktia0Z5cnhyaHdLNm5EUVZOQVZ3Mm81WUZnNkRGckUwcmp4Vl85c1VFOFBwV1I0cXB2VFpVelg1MXl0VnJON1VEODdoTUdKOEFUTEJNdm5zb053c3Y5cjlRakl4Vm5fWEh6VFZRdTV2T01xTU1OWmdkQXF0TUVYV09sTkV3?oc=5",
+      "source": "Caracol Radio",
+      "category": "Banco de la República",
+      "summary": "Proyección del Banco de la República para IPC 2026 en Colombia: análisis y expectativas de expertos &nbsp;&nbsp; Caracol Radio",
+      "published": "2026-12-17T18:45:46+00:00"
+    },
+    {
+      "id": "64961d328b8a37ad",
+      "title": "Buñuelos superan 120.000 pedidos en diciembre y mueven el consumo navideño en Rappi",
+      "link": "https://www.larepublica.co/empresas/bunuelos-superan-120-000-pedidos-en-diciembre-y-mueven-el-consumo-navideno-en-rappi-4549151",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Cuatro de cada 10 pedidos a panaderías incluyen este producto. El Día de las Velitas concentra la mayor demanda, mientras que la mezcla para prepararlos en casa también gana terreno",
+      "published": "2026-12-17T18:41:04+00:00"
+    },
+    {
+      "id": "6d340854997fc360",
+      "title": "Ciudades capitales avanzan en flexibilizar uso de recursos del Fonpet para financiar obras",
+      "link": "https://www.valoraanalitik.com/ciudades-capitales-avanzan-en-flexibilizar-uso-de-recursos-del-fonpet-para-financiar-obras/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Santamaría también anunció el desarrollo de un ecosistema de inteligencia artificial para integrar información de las 32 ciudades capitales.",
+      "published": "2026-12-17T18:00:00+00:00"
+    },
+    {
+      "id": "847c2f4f1b7fd276",
+      "title": "\"Yo creo que al final de esta jornada vamos a tener una Ley de Rescate Fiscal\"",
+      "link": "https://www.larepublica.co/economia/yo-creo-que-al-final-de-esta-tercera-jornada-vamos-a-tener-una-ley-de-rescate-4549137",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Miguel Gómez, ministro de Hacienda destacó el trabajo que se ha hecho junto con los congresistas para sacar adelante el proyecto",
+      "published": "2026-12-17T17:51:26+00:00"
+    },
+    {
+      "id": "3912e6e597eb4454",
+      "title": "Ingeomega incorpora drones y tecnología RTK en proyecto eléctrico de Antioquia",
+      "link": "https://www.valoraanalitik.com/ingeomega-incorpora-drones-y-tecnologia-rtk-en-proyecto-electrico-de-antioquia/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El proyecto contempla 72 torres de soporte, tecnología de precisión y la participación de cerca de 180 trabajadores en su ejecución.",
+      "published": "2026-12-17T17:12:42+00:00"
+    },
+    {
+      "id": "2845eb7893d5ff0e",
+      "title": "Relevante | Vanessa Palacio asume la gerencia de Valora Sports, la primera gran plataforma en Colombia de economía del deporte",
+      "link": "https://www.valoraanalitik.com/vanessa-palacio-asume-la-gerencia-de-valora-sports-la-primera-gran-plataforma-en-colombia-de-economia-del-deporte/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Vanessa Palacio llega a Valora Sports tras más de 20 años de trayectoria en el periodismo deportivo y la dirección de medios de comunicación.",
+      "published": "2026-12-17T17:00:00+00:00"
+    },
+    {
+      "id": "7f9fdaec914b54e9",
+      "title": "MinHacienda ve posible aprobar hoy la reforma tributaria; no descarta ajuste presupuestal en 2027 por menor recaudo",
+      "link": "https://www.valoraanalitik.com/minhacienda-ve-posible-aprobar-hoy-la-reforma-tributaria-no-descarta-ajuste-presupuestal-en-2027-por-menor-recaudo/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El ministro de Hacienda habló de sus expectativas frente al debate de la reforma tributaria que se reanuda este 17 de diciembre.",
+      "published": "2026-12-17T16:40:00+00:00"
+    },
+    {
+      "id": "a50a536e829fe70a",
+      "title": "Iván Cepeda aseguró que Gobierno de Abelardo de la Espriella habría ‘reactivado’ el programa Pegasus para ‘espiar’ a la oposición: “Acciones sistemáticas de persecución”",
+      "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQVlNRTFU1QUtXUFd4RFFzc0kxQVFQVWNTQjFNTl9PY215YTRNVGJZeS1Da1ZUQWJvMm9EOE9abFFRSzRBUEd6ZGZYU1NTY3lLSld1Q1NyczRBUjVRenNUMHEwMnlfcTlPMnVKOU04S3VZam9RS1A4cVJhcWFDUEwtLWFVSldlbm5aMzFLV3U0Q3JUNTJhS1BMVGRRZUNlYml5a016MHd3eDFfbno1Zzh0VEhjS052OGRzeFNoSUpwaDlMUWFnemVwLXQyQnhNVl9wWTZ0QlI5MWN1ZEd3SHgwUG16NjBqbDdBbHlMSzViNk9vWEM3dEpWYnlkSTFheGJMUUp3aFp1QnNuQUJGTWViOHBGQnk4c2hQNEtNTnBQT184UWtyUFJQVkplQktJM1RM0gHLAkFVX3lxTE9WdGJLdnlfR0FYaXJVUnk5TlhJWWRRMkFwT016RWpFTUQxOXMwUENUYkFSckdqRVlaa0UwUVZvdzZWZjIzYjFfR2F5SC1rdGRQTWFXWVlLLUg2c1NIamFyS3VSUFZROUxSa3N2WjZMNS1qamNUek9ia09TeEx2OVVXY0NNelBjTE5IWWltUEx2ZWRvd1ZDZ0dGVF9EYXppZm1Ndi1HLTZCMUppYTV2cXNvMzFucnVPamFvWmdrRXdvQWFXSlR1UjMyXzNmdGx5Z2tZSW1VeFFyS3lqWXZIRmlIdGsxVFZqbEtmcDFmdmZ3M2xidExHRUtrR3d1MkFyUGdVOURpOUpSc1VYbzVHUmNNVzBtTHI4NTdPbmp1eUU4TFZMalg1WHpYX3U3S21LWVBiODdZVGpiQTd6LVBETEI4OXg4NXpqcGJpem8?oc=5",
+      "source": "Infobae",
+      "category": "Mercado y bolsa (BVC)",
+      "summary": "Iván Cepeda aseguró que Gobierno de Abelardo de la Espriella habría ‘reactivado’ el programa Pegasus para ‘espiar’ a la oposición: “Acciones sistemáticas de persecución” &nbsp;&nbsp; Infobae",
+      "published": "2026-12-17T16:31:00+00:00"
+    },
+    {
+      "id": "ecece41818fc2b60",
+      "title": "Emisión TIV V-19 de Titularizadora Colombiana atrae demanda por $231.500 millones",
+      "link": "https://www.valoraanalitik.com/emision-tiv-v-19-de-titularizadora-colombiana-atrae-demanda-por-231-500-millones/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La operación adjudicó $175.370 millones en títulos sénior, con un bid to cover de 1,73 veces el monto inicialmente ofrecido al mercado.",
+      "published": "2026-12-17T16:22:47+00:00"
+    },
+    {
+      "id": "c14e70280e704321",
+      "title": "Subsidio Colombia Mayor: 2,8 millones de adultos mayores recibirán pago doble antes de Navidad",
+      "link": "https://www.valoraanalitik.com/subsidio-colombia-mayor-28-millones-de-adultos-mayores-recibiran-pago-doble-antes-de-navidad/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El Gobierno anunció recursos adicionales para Colombia Mayor y un giro extraordinario antes de Navidad. Hay dos cambios que los beneficiarios deben conocer",
+      "published": "2026-12-17T16:20:00+00:00"
+    },
+    {
+      "id": "5db7f7d5b52b6f94",
+      "title": "Protección invirtió en espacios recreativos y culturales para niños afectados por el terremoto",
+      "link": "https://www.valoraanalitik.com/proteccion-invirtio-en-espacios-recreativos-y-culturales-para-ninos-afectados-por-el-terremoto/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La iniciativa busca ofrecer a los menores afectados por el terremoto espacios para el juego, el arte y la lectura.",
+      "published": "2026-12-17T16:18:59+00:00"
     },
     {
       "id": "c8a6cd8be7b55d58",
@@ -28,519 +541,6 @@
       "category": "fuente directa",
       "summary": "Según datos de Asobancaria, más de 8,5 millones de personas llegaron a un reporte en centrales de riesgo.",
       "published": "2026-12-17T15:50:00+00:00"
-    },
-    {
-      "id": "55e50be040cdab10",
-      "title": "Santa Fe conquistó su estrella 11 con la quinta plantilla más valiosa del FPC y 17 partidos más que Bucaramanga",
-      "link": "https://www.valoraanalitik.com/santa-fe-conquisto-su-estrella-11-con-la-quinta-plantilla-mas-valiosa-del-fpc-y-17-partidos-mas-que-bucaramanga/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Santa Fe cerró una exigente temporada de 68 partidos con dos títulos, ingresos millonarios y una nueva clasificación a la Copa Libertadores.",
-      "published": "2026-12-17T15:47:00+00:00"
-    },
-    {
-      "id": "473b07c64e012edd",
-      "title": "Subsidios de vivienda suben en 2027 tras salario mínimo de $1.927.746: estos son los montos y topes actualizados",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/subsidios-de-vivienda-suben-en-2027-tras-salario-minimo-de-1-927-746-estos-son-los-montos-y-topes-actualizados-3610054",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Las cajas de compensación entregan hasta $57.832.380 a los trabajadores que cumplan con los requisitos.",
-      "published": "2026-12-17T15:40:59+00:00"
-    },
-    {
-      "id": "8e73b22cff963e7c",
-      "title": "BCE ajusta la tasa de interés al nivel más restrictivo en casi dos años a 2,75%",
-      "link": "https://www.larepublica.co/globoeconomia/bce-ajusta-la-tasa-de-interes-al-nivel-mas-restrictivo-en-casi-dos-anos-a-2-75-4549116",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Institución presidida por Lagarde vuelve a subir a tasa para combatir la inflación provocada por el shock energético de la guerra de Oriente Próximo",
-      "published": "2026-12-17T15:36:46+00:00"
-    },
-    {
-      "id": "ccdb1e47f44c94a6",
-      "title": "Dólar en Colombia se mantiene por debajo de $3.500 mientras mercados siguen atentos a ley de rescate",
-      "link": "https://www.valoraanalitik.com/precio-del-dolar-en-colombia-jueves-17-de-diciembre-de-2026/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La divisa abrió en $3.440, veinte pesos por debajo del cierre anterior, mientras los inversionistas siguen de cerca la discusión fiscal.",
-      "published": "2026-12-17T15:20:01+00:00"
-    },
-    {
-      "id": "cb79e393ae886183",
-      "title": "Venezuela plantea que fintech recauden impuestos y respondan por obligaciones tributarias de sus clientes",
-      "link": "https://www.valoraanalitik.com/venezuela-plantea-que-fintech-recauden-impuestos-y-respondan-por-obligaciones-tributarias-de-sus-clientes/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Sonar analizó las propuestas con las que Venezuela plantea que fintech recauden impuestos.",
-      "published": "2026-12-17T15:20:00+00:00"
-    },
-    {
-      "id": "29990dff5c4a3e92",
-      "title": "Así va la aprobación de artículos de la reforma tributaria en Senado y Cámara: ¿qué está ya listo y qué falta?",
-      "link": "https://www.valoraanalitik.com/asi-va-aprobacion-articulos-reforma-tributaria-senado-camara-que-esta-listo-y-que-falta/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Los congresistas retomarán este jueves la discusión del proyecto a partir de las 10 a.m.",
-      "published": "2026-12-17T15:00:00+00:00"
-    },
-    {
-      "id": "9c347faa62fcbc05",
-      "title": "Tugó estudia tres aperturas para 2027 tras proyectar ventas récord por $225.000 millones",
-      "link": "https://www.larepublica.co/empresas/tugo-estudia-tres-aperturas-para-2027-tras-proyectar-ventas-record-por-225-000-millones-4549095",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Cartagena, Cali y Bogotá están entre las ciudades que la cadena de muebles y decoración analiza para sus próximos locales, tras su llegada a Manizales",
-      "published": "2026-12-17T14:58:45+00:00"
-    },
-    {
-      "id": "0a25a1fdad85ba1b",
-      "title": "Precio del Dólar en Colombia hoy, jueves 17 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRW9iZ0ZmN1NfSHdzYVVLOTBtMk9kaWtkREdpMFlORFhqN2NtcFB3V1pRYzVOZ2piUTVYcUN1d2d0TW1tNzBlRGhzTnotLVdSdFRhUjloN3lBdUR2Q1NiNFZ1Yl9ldmFEaWFILXE1SHYxMDVqdk5sOHpHN0hndXppOTdjaHp2U1V3UHJmVFpCdUNNaExQUVhJVnNReXBad2VpOVlMSXBiZmVvLXFEcTYtNTRtQzJMZ0N1UjdGZk9DSjNfZ0RuZFYzX1lIenRUWVNZMlRKOHdRXzZpb0FVRERPQmEyR3haWGlaZFNvTi1kUVJLX3N0TWc?oc=5",
-      "source": "El Comercio Perú",
-      "category": "Dólar y TRM",
-      "summary": "Precio del Dólar en Colombia hoy, jueves 17 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta &nbsp;&nbsp; El Comercio Perú",
-      "published": "2026-12-17T14:46:32+00:00"
-    },
-    {
-      "id": "21803439848e67a7",
-      "title": "Precio del dólar HOY, 17 de diciembre 2026 en Colombia: La divisa cayó levemente",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbUVhRFVIMVBWa2xudTFabDBvS0xoWXQ5OWtDdTNjdGE1SS11V3pnQmxiVGtVVU12ajRPUzJRUTdvcHJqYWNWUTIwS3VJby1iWTZXRGVOWkNEVXN0aUxuTUR4MktKRnd6ZTZzYXZLYWRJV2FpaEtxR09XOE5XUzM0b1BPamRwMk9ENVd4bnpvSjV1ZkpCV1lUTGdHR3U1N1dveUdta3NiSUZnRjlSaERmRktrY9IBxwFBVV95cUxPTW4wdUN0Q3VaWG1mVmxnYWxKZnUtNXB5Qk52bDRvU0Y3MWcxU1dEei11dUFaeGRTUkNaTmJidEpzWm0zX1BoQm5LOGtkM0VWbV92R0hBamtpbXVhUEl1OW5JYmNtVEg5RHFfZ3NuYVBsYlREX0R3Ylc4MUF0Z2pVaHBHZVBlREY5Q0NLVUZsWDdCbmV6emZ0RnBxOFR3bHRGWDIwQUhXQTBrSHVqTzk1UU91dU90b05vcTl3Q25VWlIzV25HZ05R?oc=5",
-      "source": "Caracol Radio",
-      "category": "Dólar y TRM",
-      "summary": "Precio del dólar HOY, 17 de diciembre 2026 en Colombia: La divisa cayó levemente &nbsp;&nbsp; Caracol Radio",
-      "published": "2026-12-17T14:44:18+00:00"
-    },
-    {
-      "id": "1651bc0e3582c125",
-      "title": "Falta de gas natural en Cerro Matoso le cuesta $ 230.000 millones al país y más de US$ 90 millones a la compañía",
-      "link": "https://www.eltiempo.com/economia/sectores/falta-de-gas-natural-en-cerro-matoso-le-cuesta-230-000-millones-al-pais-y-mas-de-us-90-millones-a-la-compania-3610025",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La compañía completa cinco meses de operación irregular por la falta de gas de Canacol Energy, con impacto sobre 600 trabajadores.",
-      "published": "2026-12-17T14:33:28+00:00"
-    },
-    {
-      "id": "bba463fc4e288e30",
-      "title": "Banco de la República frenaría las alzas en la tasa de interés, pero los alivios no llegarían pronto: esta es la razón",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNkR5aUN2cTJ5VmlZMFY4ZkxIRWFDR01XNXk1STJrSWdJMDNqSWNYVUZaa2lVTEFDam1RUGRtZkZIQmZVRTEySU5NeHltNktBc2laeVQzTDZaQWlkYkpfdnkwMjNQYTFxSndza2F2N2pTQ0R3eWdrLV9vY0pYcHlRSXNyNXJ0M0VUNFFKdTlHQ2stWEUwOUFtenhnRV85Q0JNeFdXcndvY3I0a2p6WXZhTkV2V1VBUTZoUy1JdnJBTEZja29MV1ZLaUltc0lnbVVzZ2l3MHFGbGtjZHhER0tUSlVUS2xhNVRjRjBDQlVVNWE0RFXSAY4CQVVfeXFMTWdCX1IxdjFwdldnbDM3TmNxdnJMNXE3YVV4UVVjcy1SVmtRSmI0THBfSHRHb29MTUJWSkRQc1VuV1UtdmJTY25xeHFteXdrenhqdFNmMlNEX2stb2FEQUlFN2ZkT3ZzdmtBNnd0cDRNQlN5dFhxSWJYME9JVjNNVlg5VU8xQUF4eHhPUkxrS0RxaG1QdVBfal9vS1ZvaHBvbjFNRHppX05FTnc5bWFnM2EwS3JvWVY1ZHhlODM3U3Q4WjZsV2JFQU5JRWE5amhUWjNqcE1OYjlNdGVPT0o2RG5HQnB4R05DRlRjMFZuX183SUVhaFA5R2N2cndrcHJ1a1NzNWJYVlZ3OUh3LUZB?oc=5",
-      "source": "Infobae",
-      "category": "Banco de la República",
-      "summary": "Banco de la República frenaría las alzas en la tasa de interés, pero los alivios no llegarían pronto: esta es la razón &nbsp;&nbsp; Infobae",
-      "published": "2026-12-17T14:27:00+00:00"
-    },
-    {
-      "id": "f03a7f19f933dbbe",
-      "title": "Facultades extraordinarias a De la Espriella desatan críticas y anuncian demandas contra la Ley de Rescate",
-      "link": "https://www.valoraanalitik.com/facultades-extraordinarias-a-de-la-espriella-desatan-criticas-y-anuncian-demandas-contra-la-ley-de-rescate/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Las facultades extraordinarias le permiten al presidente: suprimir, fusionar y escindir entidades.",
-      "published": "2026-12-17T14:20:00+00:00"
-    },
-    {
-      "id": "4d28160c2fd807f4",
-      "title": "Las aseguradoras han pagado más de $2,87 billones tras el terremoto de agosto",
-      "link": "https://www.larepublica.co/finanzas/las-aseguradoras-han-pagado-2-87-billones-tras-el-terremoto-del-10-de-agosto-4548995",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Risaralda, con $1,21 billones, y Valle del Cauca, con $982.000 millones, concentran los mayores recursos recibidos",
-      "published": "2026-12-17T14:19:50+00:00"
-    },
-    {
-      "id": "ce9f269e265e90b6",
-      "title": "Inflación en Colombia subiría más por aumento mayor al esperado del salario mínimo del 2027",
-      "link": "https://www.valoraanalitik.com/inflacion-en-colombia-subiria-mas-por-aumento-mayor-al-esperado-del-salario-minimo-del-2027/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La inflación en Colombia depende, en muchos aspectos, del aumento del salario mínimo definido para 2027",
-      "published": "2026-12-17T14:00:00+00:00"
-    },
-    {
-      "id": "dc312131ec45a5c1",
-      "title": "Resumen de agosto",
-      "link": "https://www.larepublica.co/especiales/resumen-del-ano-2026/resumen-de-agosto-4549009",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "",
-      "published": "2026-12-17T13:59:15+00:00"
-    },
-    {
-      "id": "1736f4680ea05b06",
-      "title": "La Cámara de Comercio de Medellín fortaleció el tejido empresarial de la región con más de 98.000 servicios en 2026",
-      "link": "https://www.valoraanalitik.com/camara-de-comercio-de-medellin-fortalecio-a-las-empresas-con-mas-de-98-000-servicios/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "En este periodo, la entidad atendió a 41.000 empresas y entidades sin ánimo de lucro, registradas y no formalizadas.",
-      "published": "2026-12-17T13:55:42+00:00"
-    },
-    {
-      "id": "a7119823dbec1622",
-      "title": "Prodesa entregó seis apartamentos a familias afectadas por el sismo en Cali",
-      "link": "https://www.larepublica.co/empresas/prodesa-entrego-seis-apartamentos-a-familias-afectadas-por-el-terremoto-en-cali-4549019",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La entrega se materializó em diciembre, luego de que en septiembre la compañía realizara un acto simbólico en le que entregó las llaves del inmueble",
-      "published": "2026-12-17T13:54:39+00:00"
-    },
-    {
-      "id": "216f0123305a05c7",
-      "title": "EE.UU. conserva arancel de 15% con la UE y asiáticos como Japón y Corea",
-      "link": "https://www.larepublica.co/economia/ee-uu-conserva-arancel-de-15-con-la-ue-y-asiaticos-como-japon-y-corea-4548955",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Países de la UE y del bloque Ocde y otros socios comerciales de Asia y América Latina también asumen aranceles",
-      "published": "2026-12-17T13:34:03+00:00"
-    },
-    {
-      "id": "1187a3c808bc0567",
-      "title": "Ecopetrol invertirá hasta US$13.000 millones anuales para impulsar su crecimiento",
-      "link": "https://www.larepublica.co/economia/ecopetrol-invertira-hasta-us-13-000-millones-anuales-para-impulsar-su-crecimiento-4548999",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La iniciativa, aprobada por la Junta Directiva, plantea como meta alcanzar una producción de entre 900.000 y un millón de barriles de petróleo equivalente por día en 2030",
-      "published": "2026-12-17T13:32:38+00:00"
-    },
-    {
-      "id": "16e92c673c290f8e",
-      "title": "Más de 78% del articulado de la tributaria queda por debatirse a contrarreloj",
-      "link": "https://www.larepublica.co/economia/mas-de-78-del-articulado-queda-por-debatirse-con-el-reloj-en-contra-4548949",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Después de aprobarse un bloque de 35 artículos en Cámara, quedan otros 126 a la espera de debate y decisión",
-      "published": "2026-12-17T13:22:44+00:00"
-    },
-    {
-      "id": "5cf5967db54658ba",
-      "title": "El poder de los centros comerciales: por qué comprar vivienda a menos de un kilómetro es un buen negocio",
-      "link": "https://www.eltiempo.com/economia/sectores/el-poder-de-los-centros-comerciales-por-que-comprar-vivienda-a-menos-de-un-kilometro-es-un-buen-negocio-3609993",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Un estudio revela que los inmuebles cercanos a estos complejos se valorizan más que el promedio del mercado en diez años.",
-      "published": "2026-12-17T13:20:25+00:00"
-    },
-    {
-      "id": "0e54b5a2035a092d",
-      "title": "El precio del dólar cotiza $25 por debajo de la TRM del día, a un valor promedio de $3.450",
-      "link": "https://www.larepublica.co/finanzas/precio-del-dolar-y-petroleo-hoy-17-de-diciembre-4548937",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Los futuros del Brent LCOc1 ganaron US$1,39, o 1,6%, a US$87,57 dólares, mientras que los del West Texas Intermediate en Estados Unidos CLc1 avanzaron US$1,37",
-      "published": "2026-12-17T13:04:09+00:00"
-    },
-    {
-      "id": "38ea798c6ed68ccf",
-      "title": "La SIC aclara cuándo se puede calibrar medidores de agua en lugar de hacer ensayos",
-      "link": "https://www.larepublica.co/empresas/la-sic-aclara-cuando-se-puede-calibrar-medidores-de-agua-en-lugar-de-hacer-ensayos-4548964",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La Circular Externa 005 de 2026 establece dos escenarios para utilizar esta alternativa cuando no haya disponibilidad de laboratorios acreditados en Colombia",
-      "published": "2026-12-17T13:03:57+00:00"
-    },
-    {
-      "id": "66bd5cfd6a75a4b4",
-      "title": "Índice MSCI Colcap cae 1,14 % al cierre de la jornada",
-      "link": "https://www.valoraanalitik.com/indice-msci-colcap-cae-114-al-cierre-de-la-jornada/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El índice MSCI Colcap mantiene una tendencia bajista diaria.",
-      "published": "2026-12-17T13:00:40+00:00"
-    },
-    {
-      "id": "b5a2180c64186033",
-      "title": "Tasas de interés en Colombia podrían bajar hasta el 11 % el próximo año",
-      "link": "https://www.valoraanalitik.com/tasas-de-interes-en-colombia-podrian-bajar-hasta-el-11-el-proximo-ano/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El gerente del Banco de la República, Leonardo Villar, dijo que el movimiento de las tasas de interés en Colombia va a depender de lo que pase con la inflación",
-      "published": "2026-12-17T13:00:00+00:00"
-    },
-    {
-      "id": "e4a3b311e9bb6ea5",
-      "title": "SIC reportó multas por más de $37.532 millones a Claro, Tigo y Movistar durante este año",
-      "link": "https://www.larepublica.co/empresas/sic-reporto-multas-por-mas-de-37-532-millones-a-claro-tigo-y-movistar-durante-este-ano-4548922",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "De este total, la SIC señaló que $34.772 millones corresponden a sanciones relacionadas con irregularidades en la protección al consumidor",
-      "published": "2026-12-17T12:57:24+00:00"
-    },
-    {
-      "id": "9a2c9779d27b26fa",
-      "title": "Estos son los artículos de la Ley de Rescate que se cayeron tras los debates en plenarias",
-      "link": "https://www.larepublica.co/economia/los-articulos-de-la-ley-de-rescate-que-se-cayeron-tras-los-debates-en-plenarias-4548905",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En una sola votación sin conteo, el Senado sacó 13 artículos del proyecto, entre ellos el desmonte del subsidio a la gasolina y el Acpm",
-      "published": "2026-12-17T12:56:39+00:00"
-    },
-    {
-      "id": "7721d3ce1a366dbd",
-      "title": "Brent en senda alcista cotiza arriba de US$88 por tensiones en Medio Oriente",
-      "link": "https://www.larepublica.co/globoeconomia/brent-en-senda-alcista-cotiza-arriba-de-us-88-por-tensiones-en-medio-oriente-4548946",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Ambos índices referenciales sumaron cerca de 3% el miércoles, recuperándose de los mínimos de cuatro meses",
-      "published": "2026-12-17T12:46:58+00:00"
-    },
-    {
-      "id": "ae6d64450990b1c9",
-      "title": "\"No solo se va a firmar un acuerdo con EE.UU., sino con El Salvador\"",
-      "link": "https://www.larepublica.co/economia/no-solamente-se-va-a-firmar-nuevo-acuerdo-con-ee-uu-sino-tambien-con-el-salvador-4548925",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Mauricio Gómez Amín, ministro de Comercio Industria y Turismo, habló sobre el nuevo acuerdo comercial de corte arancelario para algunos productos",
-      "published": "2026-12-17T12:34:48+00:00"
-    },
-    {
-      "id": "3cebf823c5795b99",
-      "title": "Estos son los compromisos que asumirá Colombia en el acuerdo",
-      "link": "https://www.larepublica.co/economia/estos-son-los-compromisos-que-asumira-colombia-en-el-acuerdo-comercial-con-ee-uu-4548898",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El acuerdo contempla compromisos agrícolas, industriales, laborales y digitales, mientras que la floricultura sería uno de los sectores más beneficiados por las exenciones arancelarias",
-      "published": "2026-12-17T12:31:21+00:00"
-    },
-    {
-      "id": "02fda81ec1f5ec53",
-      "title": "Ecopetrol invertirá hasta $ 25 billones en 2027: primer pozo con fracking en Colombia y meta de 730.000 barriles diarios",
-      "link": "https://www.eltiempo.com/economia/empresas/ecopetrol-invertira-hasta-25-billones-en-2027-primer-pozo-con-fracking-en-colombia-y-meta-de-730-000-barriles-diarios-3609977",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La empresa estima invertir hasta 100 millones de dólares, según la evolución de su primer pozo con fracking en el cuarto trimestre de 2027.",
-      "published": "2026-12-17T12:29:19+00:00"
-    },
-    {
-      "id": "4116f2a3bd6a14d5",
-      "title": "ABC del acuerdo comercial con Estados Unidos que reducirá aranceles a productos nacionales",
-      "link": "https://www.larepublica.co/economia/abc-del-acuerdo-con-ee-uu-que-reducira-aranceles-a-productos-nacionales-4548899",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La negociación contempla eliminar el arancel adicional de 12,5% para varios productos nacionales, entre ellos flores, textiles, confecciones y aceite de palma",
-      "published": "2026-12-17T12:28:12+00:00"
-    },
-    {
-      "id": "b58f52bec20688b7",
-      "title": "Las reacciones frente al acuerdo de arancel cero para algunos productos nacionales",
-      "link": "https://www.larepublica.co/economia/las-reacciones-frente-al-acuerdo-de-arancel-cero-para-algunos-productos-nacionales-4548917",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La medida aplica para las exportaciones de flores, confecciones, aceite de palma, esmeraldas y artesanías, los cuales dejarán de pagar el arancel de 12,5%",
-      "published": "2026-12-17T12:22:35+00:00"
-    },
-    {
-      "id": "837ecc42a15201d0",
-      "title": "Estos son los compromisos que asumió Colombia con Estados Unidos para reducir aranceles a sus exportaciones",
-      "link": "https://www.valoraanalitik.com/estos-son-los-compromisos-que-asumio-colombia-con-estados-unidos-para-reducir-aranceles-a-sus-exportaciones/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Colombia cederá en barreras agrícolas, comercio digital y normas laborales para lograr acuerdo con EE. UU.",
-      "published": "2026-12-17T12:20:00+00:00"
-    },
-    {
-      "id": "d13523ef368c4375",
-      "title": "Plenarias de Cámara y Senado retomarán el debate de la reforma a las 9 a.m.",
-      "link": "https://www.larepublica.co/economia/las-plenarias-de-la-camara-y-del-senado-retomaran-el-debate-de-la-reforma-a-las-9-a-m-4548897",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En una jornada que duró hasta medianoche, el Congreso aprobó ayer 33 artículos y eliminó 13 en medio del plazo que va hasta el 21 de diciembre",
-      "published": "2026-12-17T12:12:42+00:00"
-    },
-    {
-      "id": "0536dcd1a1c73969",
-      "title": "Cerro Matoso acumula pérdidas por más de US$90 millones por falta de gas natural",
-      "link": "https://www.larepublica.co/empresas/cerro-matoso-acumula-perdidas-por-mas-de-us-90-millones-por-falta-de-gas-natural-4548902",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La compañía lleva cinco meses operando a 50% de su capacidad. La reducción de la producción representaría pérdidas de $230.000 millones para el país hasta diciembre",
-      "published": "2026-12-17T11:56:36+00:00"
-    },
-    {
-      "id": "3a59ec180a923319",
-      "title": "Ecopetrol traza su hoja de ruta para 2027: invertirá hasta $25 billones y retomará fuerza en exploración",
-      "link": "https://www.valoraanalitik.com/ecopetrol-traza-su-hoja-de-ruta-para-2027-invertira-hasta-25-billones-y-retomara-fuerza-en-exploracion/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Al negocio de exploración y producción, Ecopetrol destinará cerca de US$4.000 millones.",
-      "published": "2026-12-17T11:53:00+00:00"
-    },
-    {
-      "id": "973361cb2e021413",
-      "title": "Confirman que se restableció el paso en vía Bogotá-Villavicencio tras accidente",
-      "link": "https://www.larepublica.co/economia/confirman-que-se-restablecio-el-paso-en-via-bogota-villavicencio-tras-accidente-4548904",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "A primera hora de la mañana se había informado que un incendio en un vehículo de carga obligó a las autoridades a decretar el cierre total",
-      "published": "2026-12-17T11:52:22+00:00"
-    },
-    {
-      "id": "10dc71e3ce23986f",
-      "title": "Falta de gas tiene a Cerro Matoso operando al 50%: pérdidas para Colombia ya rondan los $230.000 millones",
-      "link": "https://www.valoraanalitik.com/falta-de-gas-tiene-a-cerro-matoso-operando-al-50-perdidas-para-colombia-ya-rondan-los-230-000-millones/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La falta de suministro de gas mantiene en riesgo la operación de Cerro Matoso y más de 2.000 empleos.",
-      "published": "2026-12-17T11:40:00+00:00"
-    },
-    {
-      "id": "f4e73472caa228dc",
-      "title": "Oro sube mientras repunte del dólar se estanca y la atención se centra en la FED",
-      "link": "https://www.larepublica.co/finanzas/oro-sube-mientras-repunte-del-dolar-se-estanca-y-la-atencion-se-centra-en-la-fed-4548895",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El oro subió hasta 0,8%, superando los US$3.686 la onza y reduciendo las pérdidas del miércoles; el metal subió en medio de un optimismo de los mercados",
-      "published": "2026-12-17T11:34:58+00:00"
-    },
-    {
-      "id": "ea898e007285efbf",
-      "title": "Premercado | Bolsas suben tras rally tecnológico de Wall Street y pendientes a decisión de bancos en Europa",
-      "link": "https://www.valoraanalitik.com/premercado-bolsas-suben-tras-rally-tecnologico-de-wall-street-y-pendientes-a-decision-de-bancos-en-europa/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Se espera ampliamente que tanto el Banco Central Europeo como el Banco de Inglaterra suban los tipos de interés en 25 puntos básicos.",
-      "published": "2026-12-17T11:15:48+00:00"
-    },
-    {
-      "id": "f2d5f08232ebeb67",
-      "title": "Dos métodos de ahorro para 2027: así puede reunir hasta $6,6 millones ahorrando diario",
-      "link": "https://www.larepublica.co/finanzas-personales/dos-metodos-de-ahorro-para-2027-asi-puede-reunir-hasta-6-6-millones-ahorrando-diario-4548177",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El sistema de monto fijo permite acumular $3,6 millones durante el año, mientras que el progresivo puede alcanzar $6.679.500",
-      "published": "2026-12-17T09:59:44+00:00"
-    },
-    {
-      "id": "b43f78fadfe4abdd",
-      "title": "Luz verde de la Cámara a artículos de la tributaria sobre la reducción del gasto",
-      "link": "https://www.larepublica.co/economia/luz-verde-de-la-camara-a-articulos-de-la-tributaria-sobre-la-reduccion-del-gasto-4548735",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Desde mayores medidas para limitar el gasto estatal hasta modificaciones al Carf, la plenaria de la Cámara aprobó casi todos los artículos de la ley de rescate",
-      "published": "2026-12-17T09:57:21+00:00"
-    },
-    {
-      "id": "3ad0b145bb026f79",
-      "title": "El crédito seguiría costoso otros seis meses pese al posible fin de las alzas de tasas de interés del Emisor; ¿por qué?",
-      "link": "https://www.eltiempo.com/economia/sector-financiero/el-credito-seguiria-costoso-otros-seis-meses-pese-al-posible-fin-de-las-alzas-de-tasas-de-interes-del-emisor-por-que-3609885",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La mayoría de los analistas espera que el Emisor deje su tasa en 12,25 % este viernes. El aumento salarial y la inflación marcarán el rumbo del 2027.",
-      "published": "2026-12-17T09:05:00+00:00"
-    },
-    {
-      "id": "f6ea861d05ac1b5f",
-      "title": "Baloto y Baloto Revancha: conozca aquí los resultados del último sorteo del miércoles 16 de diciembre de 2026",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/baloto-y-baloto-revancha-conozca-aqui-los-resultados-del-ultimo-sorteo-del-miercoles-16-de-diciembre-de-3609939",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Usted podría ser uno de los felices ganadores de la noche. Consulte abajo los números premiados.",
-      "published": "2026-12-17T06:19:38+00:00"
-    },
-    {
-      "id": "540ffed858e5fe4f",
-      "title": "Lotería del Valle del miércoles 16 de diciembre de 2026: resultado, número ganador y premios del sorteo",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/loteria-del-valle-del-miercoles-16-de-diciembre-de-2026-resultado-numero-ganador-y-premios-del-sorteo-3609931",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Esta noche se conocieron los resultados de las loterías más destacadas del país. Consulte aquí si fue uno de los afortunados del miércoles.",
-      "published": "2026-12-17T06:16:25+00:00"
-    },
-    {
-      "id": "1a6825fda89f02a2",
-      "title": "Lotería de Manizales del miércoles 16 de diciembre de 2026: resultado, número ganador y premios del sorteo",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/loteria-de-manizales-del-miercoles-16-de-diciembre-de-2026-resultado-numero-ganador-y-premios-del-sorteo-3609933",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Esta noche se conocieron los resultados de las loterías más destacadas del país. Consulte aquí si fue uno de los afortunados del miércoles.",
-      "published": "2026-12-17T06:07:02+00:00"
-    },
-    {
-      "id": "23175f3a9084864d",
-      "title": "El equilibrio que Colombia necesita",
-      "link": "https://www.larepublica.co/analisis/carlos-meisel-vergara-4514340/el-equilibrio-que-colombia-necesita-4548567",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Dentro de todas las dificultades, otro tropiezo fueron algunas contradicciones del Gobierno. Los mensajes del comienzo fueron muy distintos a como terminamos",
-      "published": "2026-12-17T05:05:14+00:00"
-    },
-    {
-      "id": "0accdd1ed775b2e2",
-      "title": "¿Y si se hace un pacto contra la inflación?",
-      "link": "https://www.larepublica.co/opinion/editorial/y-si-se-hace-un-pacto-contra-la-inflacion-4548035",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En su orden los tres problemas más importantes de la economía son: el alto costo de vida, el déficit en la balanza comercial, el déficit fiscal, cada uno dependiente del otro; debe haber decisiones audaces",
-      "published": "2026-12-17T05:02:49+00:00"
-    },
-    {
-      "id": "3c7c362d0710741f",
-      "title": "Desde el próximo año contratar un empleado va a costar $3,17 millones mensuales",
-      "link": "https://www.larepublica.co/economia/contratar-un-empleado-costara-3-17-millones-al-mes-desde-el-proximo-ano-4548745",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Al salario base se suma el auxilio de transporte de $294.254; aporte a las primas de $185.092; intereses de las cesantías de $22.200; vacaciones por $80.387; y cesantías de $185.092",
-      "published": "2026-12-17T05:02:37+00:00"
-    },
-    {
-      "id": "52431f64041e2a0e",
-      "title": "“Buscamos movilizar US$10.000 millones en los próximos cinco años”",
-      "link": "https://www.larepublica.co/finanzas/entrevista-con-carolina-cardenas-representante-de-ifc-en-colombia-4548750",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Carolina Cárdenas, representante de IFC en el país, dijo que buscan ampliar el financiamiento para las pymes e impulsar proyectos de infraestructura",
-      "published": "2026-12-17T05:02:12+00:00"
-    },
-    {
-      "id": "306352fa30220234",
-      "title": "Educar también es enseñar a agradecer",
-      "link": "https://www.larepublica.co/analisis/sofia-spaggiari-pineda-4453355/educar-tambien-es-ensenar-a-agradecer-4548542",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Hoy podemos aprender casi cualquier cosa en segundos. Sin embargo, formar personas capaces de vivir con valores, sensibilidad y propósito sigue siendo uno de los mayores desafíos de nuestra sociedad",
-      "published": "2026-12-17T05:01:50+00:00"
-    },
-    {
-      "id": "5b2b8c6ebd8202e9",
-      "title": "Pichincha y Banco de Bogotá lideran las tasas de los CDT en la temporada de fin de año",
-      "link": "https://www.larepublica.co/finanzas/pichincha-y-banco-de-bogota-lideran-las-tasas-de-los-cdt-en-la-temporada-de-fin-de-ano-4548037",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Según las últimas cifras de la Superfinanciera, las tasas promedio más altas a 360 días se ubican en 13,50% y 13,37% E.A. KOA también ofrece esta última rentabilidad",
-      "published": "2026-12-17T05:01:50+00:00"
-    },
-    {
-      "id": "c81dd4fabea8846d",
-      "title": "Humo blanco en la mesa de concertación salarial 2027",
-      "link": "https://www.larepublica.co/analisis/anif-3478852/humo-blanco-en-la-mesa-de-concertacion-salarial-2027-4548679",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Por actividad, el deterioro se observa en el aumento de la proporción de ocupados que ganan menos del mínimo, en casos como la construcción y agricultura (3,3 pp), actividades inmobiliarias (2,7 pp) y alojamiento y servicios de comida (2...",
-      "published": "2026-12-17T05:01:47+00:00"
-    },
-    {
-      "id": "2834aefe29c22a73",
-      "title": "Colombia y EE.UU. sellan un acuerdo para impulsar exportaciones sin arancel",
-      "link": "https://www.larepublica.co/globoeconomia/colombia-y-ee-uu-sellan-acuerdo-arancelario-para-impulsar-exportaciones-nacionales-4548737",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Bienes como las flores, confecciones, aceite de palma, esmeraldas y artesanías dejarán de asumir un arancel de 12% mientras que productos asumirán una tarifa de 10%",
-      "published": "2026-12-17T05:01:46+00:00"
-    },
-    {
-      "id": "8e1b8924fc1a6b7e",
-      "title": "Dos reyes y un peón sacrificado",
-      "link": "https://www.larepublica.co/analisis/juan-pablo-pineda-4518245/dos-reyes-y-un-peon-sacrificado-4548554",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En política, la jubilación llega cuando dejan de contar con uno",
-      "published": "2026-12-17T05:01:44+00:00"
-    },
-    {
-      "id": "02067d3f4e94412d",
-      "title": "La corrupción también se combate desde la SIC",
-      "link": "https://www.larepublica.co/analisis/sergio-estarita-jimenez-4542870/la-corrupcion-tambien-se-combate-desde-la-sic-4548556",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Una de las formas más graves de corrupción ocurre cuando un contrato estatal tiene dueño antes de que se inicie el proceso de selección",
-      "published": "2026-12-17T05:01:44+00:00"
     }
   ]
 }
