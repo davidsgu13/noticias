@@ -1,10 +1,244 @@
 {
-  "last_updated_utc": "2026-12-20T15:34:34.372741+00:00",
+  "last_updated_utc": "2026-12-20T23:08:35.910125+00:00",
   "count": 60,
   "items": [
     {
-      "id": "560ced73b47c0e5a",
-      "title": "Senado rechazó nominación de Nate Morris como embajador en Colombia",
+      "id": "9233979f18b3a524",
+      "title": "Sandvik acuerda compra de empresa peruana de software minero y reforzará su operación",
+      "link": "https://www.larepublica.co/globoeconomia/sandvik-acuerda-compra-de-empresa-peruana-de-software-minero-y-reforzara-su-operacion-4551051",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "MS4M, con sede en Lima y 170 trabajadores, pasará a la división digital minera del grupo sueco Sandvik. ¿Cuándo se cerrará la operación?",
+      "published": "2026-12-20T22:40:23+00:00"
+    },
+    {
+      "id": "414d5268c5484e52",
+      "title": "Las capitales españolas que tienen más inmuebles con rebajas en su precio de venta",
+      "link": "https://www.larepublica.co/globoeconomia/las-capitales-espanolas-que-tienen-mas-pisos-en-los-que-se-rebaja-el-precio-4551041",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "A pesar de la tensión en el inmobiliario, 11% de las viviendas anunciadas recogen reducciones de precios. En Cádiz capital llega a 19% los inmuebles que han registrado alguna rebaja",
+      "published": "2026-12-20T22:29:57+00:00"
+    },
+    {
+      "id": "728f101c9c91af01",
+      "title": "Anglo American acató orden de detener mina chilena de cobre Los Bronces",
+      "link": "https://www.larepublica.co/globoeconomia/anglo-american-acato-orden-de-detener-mina-chilena-de-cobre-los-bronces-4551030",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En un comunicado emitido el sábado, Anglo American señaló que acataría la orden de inmediato, añadiendo que resolver el incidente ambiental es su máxima prioridad",
+      "published": "2026-12-20T22:15:32+00:00"
+    },
+    {
+      "id": "f75cfb8ff8e0e843",
+      "title": "Ucrania asegura US$3.150 millones de Canadá para el presupuesto de 2027",
+      "link": "https://www.larepublica.co/globoeconomia/ucrania-asegura-us-3-150-millones-de-canada-para-el-presupuesto-de-2027-dice-zelenski-4551016",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En octubre, Canadá se comprometió a aportar US$533,25 millones al préstamo de apoyo a Ucrania de la Unión Europea",
+      "published": "2026-12-20T22:08:45+00:00"
+    },
+    {
+      "id": "f3536f11cc6e7ee4",
+      "title": "Senado de EE.UU. aprueba ley de control de exportaciones ante temor sobre Nvidia",
+      "link": "https://www.larepublica.co/globoeconomia/senado-de-ee-uu-aprueba-ley-de-control-de-exportaciones-ante-preocupaciones-sobre-nvidia-4551008",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El proyecto de ley aprobado por el Senado otorgaría al Congreso competencias sobre las exportaciones de chips avanzados",
+      "published": "2026-12-20T22:02:53+00:00"
+    },
+    {
+      "id": "50473dccdc17b9be",
+      "title": "Visa será nuevo patrocinador de Rawayana para su regreso a Venezuela en 2027",
+      "link": "https://www.valoraanalitik.com/visa-sera-nuevo-patrocinador-de-rawayana-para-su-regreso-a-venezuela-en-2027/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La alianza hace parte de la estrategia de Visa para fortalecer su presencia en Venezuela y vincularse con experiencias culturales y de entretenimiento.",
+      "published": "2026-12-20T22:00:00+00:00"
+    },
+    {
+      "id": "a3d72f103c6e9ee4",
+      "title": "Caputo aclara que el swap de Argentina con EE.UU. no se usará para recompras de deuda",
+      "link": "https://www.larepublica.co/globoeconomia/caputo-aclara-que-el-swap-de-argentina-con-ee-uu-no-se-usara-para-recompras-de-deuda-4551000",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Caputo había señalado el martes por la noche que conversó con el secretario del Tesoro de EE.UU., Scott Bessent, sobre una recompra de bonos durante una reunión en la cumbre del Grupo de los 20 en Florida",
+      "published": "2026-12-20T21:47:56+00:00"
+    },
+    {
+      "id": "2598b6a3216250c4",
+      "title": "Andi pide que en conciliación de Ley de Rescate se elimine el impuesto a patrimonio",
+      "link": "https://www.larepublica.co/economia/impuesto-al-patrimonio-4550991",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La presidenta de la Asociación Nacional de Empresarios de Colombia, Luz Stella Murgas, espera que se acoja el el texto del Senado",
+      "published": "2026-12-20T21:34:22+00:00"
+    },
+    {
+      "id": "4d0c8e882eb27e08",
+      "title": "Vacantes de empleo para trabajar con el Metro de Bogotá: hay salarios de hasta $10 millones",
+      "link": "https://www.valoraanalitik.com/vacantes-de-empleo-para-trabajar-con-el-metro-de-bogota-hay-salarios-de-hasta-10-millones/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Las vacantes de empleo para trabajar con el Metro de Bogotá tienen requisitos específicos y beneficios atractivos.",
+      "published": "2026-12-20T21:00:00+00:00"
+    },
+    {
+      "id": "583f10ef4bd0ee64",
+      "title": "Anuncian suspensión del Pico y Placa en Medellín del 23 de diciembre al 11 de enero",
+      "link": "https://www.larepublica.co/economia/anuncian-suspension-del-pico-y-placa-en-medellin-del-23-de-diciembre-al-11-de-enero-4550981",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Federico Gutiérrez, alcalde de Medellín, anunció que la medida de Pico y Placa se suspenderá en la capital antioqueña por temporada de fin de año",
+      "published": "2026-12-20T20:47:19+00:00"
+    },
+    {
+      "id": "cab2a26234aeb1ba",
+      "title": "La temperatura más alta en diciembre fue de 42,2 °C registrada en Anichique en el Tolima",
+      "link": "https://www.larepublica.co/economia/temperaturas-maximas-diciembre-de-2026-4550984",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Entre el 1 y el 18 de diciembre de 2026 se registraron temperaturas máximas significativamente superiores a los valores históricos en diferentes regiones del país",
+      "published": "2026-12-20T20:39:42+00:00"
+    },
+    {
+      "id": "635acafc6ab0705a",
+      "title": "Ahorros de los CDT se benefician con la nueva tasa de interés del Banco de la República: cómo queda la rentabilidad ante el aumento del salario mínimo",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNZzYzekNuM0g1ZmVWLXA2LWxuNmlTNUg5YXdxaGM5WjBOTFBwc0dNY256Zmo3VEhHZ1BXTGFvakdSdk5oWVd2OFQ5VVpCSzlfYnkzYnp0UFM5dnBpU0FqeWZzOGdvYk1oWG94cTc5cTRnVjhoazlfNVdHZThrdi1RU0hWOEN3cmNSa0dBcmZMSHp1Q29aXzZ2c2ZfZkZzTUF3U2RkS1JxdXR3aVlhRC1ZVVA4UHQyUHdNYTAtbUN5ck1RWjQyM3g5azlZRlExcFl3Sktfc1lwQmx2eDZrNmZFX1BqckYtN3pNY0tvcE5JaFB1eUF2M29CMmRkdjFZS2FObV9Ca2RyYXJ0UDFtX2d6U1NOWHVOaVNfMHhRcWRFWdIBugJBVV95cUxPcnpMQllnaUxYQ2JNWXljUU9sQks2WUZXRXRQYW1PcGZ4dU90eGxvQXluRE9pU0N3UWhtdzBIT2Y5dGRXRHBWR1UxdUhuYTFxd1dRMW5fUF8xRWZJTDF4SkE0T0dJd1NzZDJQZzEwU2cyZkZlYWdXMUg5R0czTi1paTlOWEFOT0p2a2xiRjBvUTFFTHB6VnRWd2ZoODY1azhpaDRFWm1SOE1UNnFfU1JKd1B6S1ZZemo4NVE2Z29iUkhvbTFvV2t2eXpSbVlROGtQdTZIZ2NQYUNEWjFxYzRYeXJnZ3p4eHZhSkVFdnJKckdEcnRYNUNLRUpEYzh4MkxQcmh3UlZEMVR4RlA5QU5QZFBWTXhaSVFTODhQY091VGJDRERMSk5tZG1jM0EyaGlhS1JRYURjdEF4dw?oc=5",
+      "source": "Infobae",
+      "category": "Banco de la República",
+      "summary": "Ahorros de los CDT se benefician con la nueva tasa de interés del Banco de la República: cómo queda la rentabilidad ante el aumento del salario mínimo &nbsp;&nbsp; Infobae",
+      "published": "2026-12-20T20:25:00+00:00"
+    },
+    {
+      "id": "b0e9afb8b35268ea",
+      "title": "La empresa brasileña que destronó a Dior y Armani en la venta de perfumes en minoristas",
+      "link": "https://www.larepublica.co/globoeconomia/la-empresa-brasilena-que-destrono-a-dior-y-armani-en-perfumes-4550977",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Es de una cadena de cosméticos controlada por una familia que lleva medio siglo fabricando perfumes en Brasil. Malbec, una colección de fragancias masculinas inspiradas en el vino y añejadas en barricas de roble francés",
+      "published": "2026-12-20T20:18:33+00:00"
+    },
+    {
+      "id": "c50db1bcef9920b2",
+      "title": "James Rodríguez amplía su negocio en la moda colombiana con una apuesta que va más allá de la ropa deportiva",
+      "link": "https://www.valoraanalitik.com/james-rodriguez-amplia-su-negocio-en-la-moda-colombiana-con-una-apuesta-que-va-mas-alla-de-la-ropa-deportiva/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "James Rodríguez protagoniza el lanzamiento de Quest Lab, una colección de ropa funcional que amplía su alianza con la marca colombiana.",
+      "published": "2026-12-20T20:00:00+00:00"
+    },
+    {
+      "id": "6f22ec1c3cdf21cb",
+      "title": "Medellín suspende temporalmente el pico y placa por festividades de fin de año: conozca fechas, horarios y detalles de la medida",
+      "link": "https://www.valoraanalitik.com/medellin-suspende-temporalmente-el-pico-y-placa-por-festividades-de-fin-de-ano-conozca-fechas-horarios-y-detalles-de-la-medida/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Un análisis técnico de la Secretaría de Movilidad evidenció una reducción del 21 % en el tránsito vehicular de los principales corredores.",
+      "published": "2026-12-20T19:42:39+00:00"
+    },
+    {
+      "id": "bfe46172c3111eb3",
+      "title": "Ecuador deportó a colombiano señalado de tener vínculos con Comandos de la Frontera",
+      "link": "https://www.larepublica.co/globoeconomia/ecuador-deporto-a-colombiano-senalado-de-tener-vinculos-con-los-comandos-de-la-frontera-4550974",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La Subsecretaría de Migración informó que Amilkar V. V. fue deportado desde Tena por sus presuntos nexos con actividades relacionadas con terrorismo y concierto para delinquir",
+      "published": "2026-12-20T19:31:46+00:00"
+    },
+    {
+      "id": "aa6d33b260fcbea5",
+      "title": "Esta es la reforma tributaria que aprobó la Cámara de Representantes; 36 artículos deberán ser conciliados con Senado",
+      "link": "https://www.valoraanalitik.com/esta-es-la-reforma-tributaria-que-aprobo-la-camara-de-representantes-36-articulos-deberan-ser-conciliados-con-senado/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Al comparar el documento con el texto final de Senado es posible concluir que se aprobaron 101 artículos exactamente como venían en la ponencia.",
+      "published": "2026-12-20T19:00:00+00:00"
+    },
+    {
+      "id": "d57176892cd9c60b",
+      "title": "¿En qué va la Ley de Rescate? Lo aprobado, lo que se cayó y se definirá en última sesión",
+      "link": "https://www.larepublica.co/economia/en-que-va-la-ley-de-rescate-lo-que-se-aprobo-se-cayo-y-se-definira-en-la-ultima-sesion-4550954",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El lunes 21 de diciembre se hará la última votación de la Ley de Rescate con el documento final luego de que Cámara y Senado concilien sus diferencias",
+      "published": "2026-12-20T18:32:58+00:00"
+    },
+    {
+      "id": "338fd8ec0765e994",
+      "title": "Denuncian que auge del tequila en México contamina ríos y arroyos con desechos industriales",
+      "link": "https://www.larepublica.co/globoeconomia/auge-del-tequila-en-mexico-contamina-rios-y-arroyos-con-desechos-industriales-4550963",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Ciudadanos han presentado más de 65 denuncias en la última década alegando vertidos ilegales de residuos por parte de empresas tequileras e instalaciones de tratamiento de terceros",
+      "published": "2026-12-20T18:22:17+00:00"
+    },
+    {
+      "id": "fb81450c80743226",
+      "title": "Eventos, conectividad y nuevos clientes: la estrategia de Hilton Bogotá para crecer",
+      "link": "https://www.valoraanalitik.com/la-estrategia-de-hilton-bogota-para-crecer/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Tras la pandemia, el hotel fortaleció su oferta para grupos y eventos, un segmento que hoy alcanza cifras históricas en su operación.",
+      "published": "2026-12-20T18:00:00+00:00"
+    },
+    {
+      "id": "a1ea08e9f6408b14",
+      "title": "Entradas de 'Avengers: Doomsday' rompieron récord en fin de semana de estreno",
+      "link": "https://www.larepublica.co/ocio/venta-de-entradas-para-avengers-doomsday-rompio-record-en-fin-de-semana-de-estreno-4550960",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La última entrega de la franquicia de Marvel Studios, Avengers: Doomsday, superó las malas críticas y se convirtió en la película más taquillera del mundo",
+      "published": "2026-12-20T17:43:51+00:00"
+    },
+    {
+      "id": "3d4538f08af759ae",
+      "title": "Entrevista | Assist Card alista su salto a Asia y apunta a crecer a doble dígito en 2027",
+      "link": "https://www.valoraanalitik.com/entrevista-assist-card-apuesta-asia-planes-2026/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Assist Card cerró 2026 con un crecimiento de 10 % en ventas en Colombia, uno de sus cinco mercados más relevantes en Latinoamérica.",
+      "published": "2026-12-20T17:00:00+00:00"
+    },
+    {
+      "id": "9a7d5f12c52cc809",
+      "title": "De Pimco a BlackRock, las apuestas en los mercados emergentes para 2027",
+      "link": "https://www.larepublica.co/globoeconomia/de-pimco-a-blackrock-las-mejores-apuestas-en-los-mercados-emergentes-para-2027-4550938",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Esta vez, el ánimo es más moderado, ante el giro de la FED hacia nuevos aumentos de las tasas de interés para controlar finalmente el repunte de la inflación",
+      "published": "2026-12-20T16:07:41+00:00"
+    },
+    {
+      "id": "83e1ae3776d96463",
+      "title": "La curiosa historia que conecta al papa León XIV con la nueva Toyota Hilux",
+      "link": "https://www.valoraanalitik.com/la-curiosa-historia-que-conecta-al-papa-leon-xiv-con-la-nueva-toyota-hilux/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La novena generación de la Toyota Hilux tuvo una aparición especial antes de su presentación oficial para América Latina y el Caribe.",
+      "published": "2026-12-20T16:00:00+00:00"
+    },
+    {
+      "id": "5571c56fd48061ff",
+      "title": "China aprueba detenciones en la investigación sobre carne de cerdo contaminada",
+      "link": "https://www.larepublica.co/globoeconomia/china-aprueba-detenciones-en-la-investigacion-sobre-carne-de-cerdo-contaminada-4550929",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La policía impuso medidas coercitivas criminales a 60 personas, mientras que el organismo disciplinario provincial abrió una investigación aparte y detuvo a cinco",
+      "published": "2026-12-20T15:56:57+00:00"
+    },
+    {
+      "id": "e75db0bb83d0cbff",
+      "title": "Senado de EE. UU. rechaza la nominación de Nathaniel Morris como embajador en Colombia",
+      "link": "https://www.valoraanalitik.com/senado-de-ee-uu-rechaza-la-nominacion-de-nathaniel-morris-como-embajador-en-colombia/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Corresponderá al presidente Donald Trump decidir si vuelve a nominar a Morris o si selecciona a un candidato distinto.",
+      "published": "2026-12-20T15:37:00+00:00"
+    },
+    {
+      "id": "f7ae546c7c3c315a",
+      "title": "Senado rechazó nominación de Nathaniel Morris como embajador en Colombia",
       "link": "https://www.larepublica.co/globoeconomia/senado-rechazo-nominacion-de-nate-morris-como-embajador-en-colombia-4550919",
       "source": "La República",
       "category": "fuente directa",
@@ -39,12 +273,12 @@
       "published": "2026-12-20T14:34:00+00:00"
     },
     {
-      "id": "422e104a3f2bc701",
-      "title": "Petro arremete contra el Banco de la República por decisión de elevar al 12,5% la tasa de interés en Colombia",
+      "id": "bdbabc907b00a4a9",
+      "title": "Petro arremete contra el Banco de la República por decisión de elevar al 12,50% la tasa de interés en Colombia",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPb0ZqaXdfZmxwRVNzNXBWeUpreDgwSzdiTG1iQlRBejFOUEVTRF92QkRXdjh3aHk5Z2dPS0JJYThmc3JrRi1YRHJNZnRpeW51eElpQ19tMW5YekJjcno2bzNPc1A0dEpQUWhjLUU3Q1B6M1ZTRWEtbm9lYXk1dHlqejU0LWROYlpFQU9FUWJiQUpGSzVYeU9aSDl4UmtBOVVZb0NJZ0ZuV2dlZi1GeVI3a243aXpqWGRraFRoS1NGZlF1YXNRZ2J0NjRXSGRiUnNMTzBpQ0N2eDhXYnRYWGJULUFvVExqYXNqWi1kUmRoYURoR3J20gH6AUFVX3lxTE0yRFQzN2dtMi1GbE1lbmNfb19VT1czODI2SEtFZ2ZHazQtU19WTktJczV0VXNFMXJDczhqNl9zQVJXaV8wOGFha05meWVTOUcxRkV3aFRlbkVaMy1wZlhZVEU0WVFvbThFdHoyUFhCWm13WmVvQl94QlVHek9VaWFuT2tmanhPZzNaSlRZdE94TVF1RXBhZkxfa19QNkpKNkpNMmtJaHQwTGJrdUNoSzZwWnMzS0hjbmNBQlhJWGcxR1N1YWdXLVNqbzI0aTNjYmV3dkxBWWtTSjRHTDB3ZW44UEo2bVZPMmtMOXZPb0Z3akNCdVp3TkJUX0E?oc=5",
       "source": "Portafolio.co",
       "category": "Banco de la República",
-      "summary": "Petro arremete contra el Banco de la República por decisión de elevar al 12,5% la tasa de interés en Colombia &nbsp;&nbsp; Portafolio.co",
+      "summary": "Petro arremete contra el Banco de la República por decisión de elevar al 12,50% la tasa de interés en Colombia &nbsp;&nbsp; Portafolio.co",
       "published": "2026-12-20T14:30:28+00:00"
     },
     {
@@ -75,6 +309,15 @@
       "published": "2026-12-20T13:00:00+00:00"
     },
     {
+      "id": "4efc8bb629443110",
+      "title": "El banco de la República eleva la tasa de interés hasta el 12,50 %",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSjM0Si0xZ2VhTFBIOFlDQzB5MXZ1QVRYUllLYW0xYmZ5a1VsTGJ4TmtFTzZfd1dsRVpEMVk0cE1ubGh0aWRjZzhRVTJ0M0g5NEc4bFlVTS1mNEtRMHFmTEd6WlNoMjB4RXktVWVLMGlhaFlTNlRHSFNLUWtVZEZXUVVwQmJzOXJLYVRVVWczQmVTQWsyRGE5UklJeTFxMDRodU81Vw?oc=5",
+      "source": "Boyacá 7 Días",
+      "category": "Banco de la República",
+      "summary": "El banco de la República eleva la tasa de interés hasta el 12,50 % &nbsp;&nbsp; Boyacá 7 Días",
+      "published": "2026-12-20T12:34:29+00:00"
+    },
+    {
       "id": "4e31bb6e264eab69",
       "title": "Baloto y Baloto Revancha: conozca aquí los resultados del último sorteo del sábado 19 de diciembre",
       "link": "https://www.eltiempo.com/economia/finanzas-personales/baloto-y-baloto-revancha-conozca-aqui-los-resultados-del-ultimo-sorteo-del-sabado-19-de-diciembre-3610701",
@@ -102,8 +345,8 @@
       "published": "2026-12-20T05:03:48+00:00"
     },
     {
-      "id": "86e06fc985583a6e",
-      "title": "¿Qué países tendrán más destivos en 2027? Así queda el calendario mundial",
+      "id": "b5fda5e36c7d539a",
+      "title": "¿Qué países tendrán más festivos en 2027? Así queda el calendario mundial del próximo año",
       "link": "https://www.larepublica.co/globoeconomia/que-paises-tendran-mas-dias-festivos-en-2027-asi-queda-el-calendario-mundial-4550784",
       "source": "La República",
       "category": "fuente directa",
@@ -120,8 +363,8 @@
       "published": "2026-12-20T05:01:54+00:00"
     },
     {
-      "id": "4fc336ff2efb4124",
-      "title": "Elon Musk, Sam Altman, Dario Amodei y Jensen Huang, los líderes tecnológicos de cara a 2027",
+      "id": "ac29ccc8869fec6e",
+      "title": "Musk, Altman, Amodei y Huang, los líderes tecnológicos de cara a 2027",
       "link": "https://www.larepublica.co/globoeconomia/musk-altman-amodei-y-huang-los-lideres-tecnologicos-de-cara-a-2027-4550807",
       "source": "La República",
       "category": "fuente directa",
@@ -156,21 +399,21 @@
       "published": "2026-12-20T05:01:34+00:00"
     },
     {
-      "id": "ea263be59f4f0cb8",
-      "title": "Mundo se transforma con menos nacimientos y ciudades grandes",
-      "link": "https://www.larepublica.co/globoeconomia/el-mundo-se-transforma-con-menos-nacimientos-ciudades-grandes-y-cambios-economicos-4550757",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La caída de la fecundidad, el envejecimiento de la población y el crecimiento urbano marcarán las próximas décadas",
-      "published": "2026-12-20T05:01:25+00:00"
-    },
-    {
       "id": "f80bd0474ef26937",
       "title": "Tendencias y predicciones de viaje para 2027 según Booking.com",
       "link": "https://www.larepublica.co/ocio/tendencias-y-predicciones-de-viaje-para-el-proximo-ano-segun-booking-com-4550827",
       "source": "La República",
       "category": "fuente directa",
       "summary": "La 11.ª edición de las Predicciones de Viaje de Booking.com revela cómo los colombianos buscan romper con lo convencional y descubrir nuevas formas de experimentar el mundo",
+      "published": "2026-12-20T05:01:25+00:00"
+    },
+    {
+      "id": "ea263be59f4f0cb8",
+      "title": "Mundo se transforma con menos nacimientos y ciudades grandes",
+      "link": "https://www.larepublica.co/globoeconomia/el-mundo-se-transforma-con-menos-nacimientos-ciudades-grandes-y-cambios-economicos-4550757",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La caída de la fecundidad, el envejecimiento de la población y el crecimiento urbano marcarán las próximas décadas",
       "published": "2026-12-20T05:01:25+00:00"
     },
     {
@@ -208,15 +451,6 @@
       "category": "fuente directa",
       "summary": "El año que termina acabó siendo mucho peor de lo que se esperaba en materia de crecimiento e inflación, tanto en el mundo como en Colombia.",
       "published": "2026-12-20T03:01:00+00:00"
-    },
-    {
-      "id": "54534606a0985cd6",
-      "title": "Gustavo Petro critica aumento de la tasa de interés por el Banco de la República",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaF9sYlRSdW1EYXNrSlN2ZzBqWHFEZjdFejJhWlR3SjlZNXRqNF9VNFFNbjA0V2poRzFhVWZ3N0JCdGJhR0dLYU1ESWg4bFhhZzR1WUVsYlQzMU5XdU85STVJUnpYajBDV2E2a3RWUWNzV0RFazI2eWpoZ0VmREZVbFVEVGZnUE55cGhrejdUTzloY2ZnNEtuOFI0VTdXamtnN01iQkV6a0RTQ2Npb3JPeXdUNXBrMXhjRGc?oc=5",
-      "source": "Diario Versión Final",
-      "category": "Banco de la República",
-      "summary": "Gustavo Petro critica aumento de la tasa de interés por el Banco de la República &nbsp;&nbsp; Diario Versión Final",
-      "published": "2026-12-20T02:34:04+00:00"
     },
     {
       "id": "754f99ebfc7e380b",
@@ -307,240 +541,6 @@
       "category": "fuente directa",
       "summary": "El contrato de licencia tendrá una vigencia de 30 años. Actualmente, el lote registra una producción promedio de 750 barriles diarios de petróleo",
       "published": "2026-12-19T21:33:29+00:00"
-    },
-    {
-      "id": "45bb75ff04df1a47",
-      "title": "Banco de España mantiene sin cambios sus previsiones económicas para 2026 y 2027",
-      "link": "https://www.larepublica.co/globoeconomia/el-banco-de-espana-mantiene-sin-cambios-sus-previsiones-economicas-para-2026-y-2027-4550797",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "España, uno de los países más visitados del mundo, ha tenido un mejor desempeño que otros países europeos, gracias al turismo, consumo interno y la inmigración",
-      "published": "2026-12-19T21:15:27+00:00"
-    },
-    {
-      "id": "ff96f33320d53ce0",
-      "title": "Confianza del consumidor paraguayo se desploma a mínimos de cinco años",
-      "link": "https://www.larepublica.co/globoeconomia/confianza-del-consumidor-paraguayo-se-desploma-a-minimos-de-cinco-anos-4550790",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Hasta octubre, paraguayos mantenían optimismo sobre el futuro. Esa percepción cambió drásticamente en noviembre.",
-      "published": "2026-12-19T20:59:38+00:00"
-    },
-    {
-      "id": "fda725a89c6f2bce",
-      "title": "En noviembre, la demanda de energía aumentó 5,54 % frente a el mismo mes de 2025",
-      "link": "https://www.larepublica.co/economia/demanda-de-energia-noviembre-2026-4550791",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Para el caso del mercado no regulado, la actividad comercial Construcción fue la que presentó mayor crecimiento de demanda de energía eléctrica durante con una variación de 8,12%",
-      "published": "2026-12-19T20:51:42+00:00"
-    },
-    {
-      "id": "3e98b6f7adf99709",
-      "title": "Petro calificó de “estúpida” la decisión del Banco de la República de incrementar la tasa de interés al 12,5%: “Verán decrecer su propio país”",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQTEhpTDdVYUZjVjN2YnA3b21SaEM4WHB6SkZaNGRTeFBlMEhDZVB5bnY0WWR6Uk03LVZLaUhmV3NueTgyaS1fQzZEZlY0aGlqQkhleG5WeXZGbWtNUE8tel9ISDU3czRlSHNHX2pDRmpMRVRKME5aT1M1VkUyMWstVUR6YzVmVEstRXV5NFRNMlFJdld3eDVBekhyMmFvNFBvM3p3ZDMzOFV2TXhBZndVSWdjN2dkbmV2REJ6ZHZCMEg1bi1GMFFnYUhReG9zWmdqMzhmRmt5YlZzV1NjZU1hUEZFaFk2bXF3VjRTR1NmRmFQRF9kUFh2dGxiNk92WHN5MjllcDNxS2tFUnd60gGnAkFVX3lxTE9od0Z1bU44eWROMV8xRXp3Wjdvd3dIa1FWMUhDLWJCMmIteTRwT2p2ZERPb2tTQTBwRmtGeXVXamxZQnU5YldQZHNpTHpVYmdqcTVEbEFvZ3NqN0FMSDVfZ1JnTmhqdVVLeWE1OElWNkZpRWlkcW1lVGJKYzd4Nmh2RF8xSlNZYVdQRERlTHI2NWFDSUJQSXROVjJqaDBMVGVYTzlENGtPX3BnSVRNV09NeVZnNnBIVmJoZXpqSWxZNXJET3VGc3BxMFE2Vy1hZWNxWmdOdVVRR0tUUGIxZzNiRTZYOFVqeU04enlmamRSZTFnSUFZemlHYTNERW1zaFByNF94UU9XTlp0bDFFV0dwdHV5OWJtTHZjVGtXWXVfNVZhWVFWQms?oc=5",
-      "source": "Infobae",
-      "category": "Banco de la República",
-      "summary": "Petro calificó de “estúpida” la decisión del Banco de la República de incrementar la tasa de interés al 12,5%: “Verán decrecer su propio país” &nbsp;&nbsp; Infobae",
-      "published": "2026-12-19T20:48:00+00:00"
-    },
-    {
-      "id": "f6fd99c3b855148a",
-      "title": "Policía detiene a cientos de personas tras ola de protestas contra el gobierno francés",
-      "link": "https://www.larepublica.co/globoeconomia/policia-detiene-a-cientos-de-personas-tras-estallido-de-protestas-contra-el-gobierno-en-francia-4550761",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Se calcula que unas 73.000 personas salieron a la calle, incluidas 5.500 en París, informó el Ministerio del Interior, que había anunciado previamente el despliegue de 70.000 agentes de policía",
-      "published": "2026-12-19T20:29:54+00:00"
-    },
-    {
-      "id": "6bfe28c5eb87e864",
-      "title": "Mario Hernández y Disney cierran su alianza con las raíces del Pacífico",
-      "link": "https://www.larepublica.co/ocio/mario-hernandez-y-disney-cierran-su-alianza-con-las-raices-del-pacifico-4550758",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Es una edición que despide el año con la euforia de quien sabe que el ciclo, en realidad, nunca termina",
-      "published": "2026-12-19T20:23:48+00:00"
-    },
-    {
-      "id": "61c724ee131eb6d9",
-      "title": "Así quedaría el impuesto de renta para personas y empresas tras la aprobación de la reforma tributaria",
-      "link": "https://www.valoraanalitik.com/asi-quedaria-el-impuesto-de-renta-para-personas-y-empresas-tras-la-aprobacion-de-la-reforma-tributaria/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Las plenarias del Congreso avalaron ajustes que calculan nuevas escalas tarifarias, modifican algunas reglas y establecen sobretasas.",
-      "published": "2026-12-19T20:20:00+00:00"
-    },
-    {
-      "id": "11aca698c9b60031",
-      "title": "Aplazan hasta julio de 2027 el nuevo marco tarifario del servicio de aseo: estas son las razones",
-      "link": "https://www.eltiempo.com/economia/sectores/aplazan-hasta-julio-de-2027-el-nuevo-marco-tarifario-del-servicio-de-aseo-estas-son-las-razones-3610659",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La CRA aplazó seis meses la aplicación de la metodología mientras el Consejo de Estado estudia las demandas contra la norma.",
-      "published": "2026-12-19T20:13:40+00:00"
-    },
-    {
-      "id": "546ec605a6e3a142",
-      "title": "La ANI proyecta que más de 9,5 millones de pasajeros se movilicen por 14 aeropuertos",
-      "link": "https://www.larepublica.co/economia/la-ani-proyecta-que-mas-de-9-5-millones-de-pasajeros-se-movilicen-por-14-aeropuertos-4550751",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La ANI proyecta que por el Aeropuerto Internacional El Dorado ingresen 1,27 millones de pasajeros y salgan 1,19 millones hacia destinos internacionales",
-      "published": "2026-12-19T20:07:41+00:00"
-    },
-    {
-      "id": "2a629ba8c1db2956",
-      "title": "Seis planes en la Florida más allá de los parques temáticos",
-      "link": "https://www.valoraanalitik.com/planes-florida-mas-alla-parques-tematicos/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Caimanes, cohetes, cabalgatas y una subasta con 4.500 autos: ideas para los colombianos que viajan a Florida en diciembre y enero.",
-      "published": "2026-12-19T20:00:00+00:00"
-    },
-    {
-      "id": "52b26e947630511e",
-      "title": "Colombia tendrá una nueva moneda: Banco de la República confirma innovador diseño y composición de la denominación",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOaUxib29WMFdtUi0zdkYxQkw5TEVOaTBqVXp6ZTdmcHRRclRVa1FaXzhFYUxzOUV4NnVOZEdZVGFXajBtY3c5NUhKVHpIOFd5bGFWeGg1MVhLUXZBa3BUcVltcWszZDFVeDNYV1hhbmQxVGQ0SzBmWUhhbk1TZkFLZW5ETmJfOE9hQnYtNU4tSGhfT0ZNa1JXTUZPbmJIV1J6a1NOM25Td0IwbkM4azJCT3ZyZW9RRzBRekxzQlFpb1c3ZVNkUkVIalpVaTdxSTRfSGxpZ1FWY3ExMzRad2tSd1p6X2NqSE5oMUJaR2Q0Njc3alJ2V0E?oc=5",
-      "source": "RED+ Noticias",
-      "category": "Banco de la República",
-      "summary": "Colombia tendrá una nueva moneda: Banco de la República confirma innovador diseño y composición de la denominación &nbsp;&nbsp; RED+ Noticias",
-      "published": "2026-12-19T19:02:54+00:00"
-    },
-    {
-      "id": "6cd1d0578d997089",
-      "title": "Las lluvias en Ecuador dejan más de 74 fallecidos y cerca de 142.000 damnificados",
-      "link": "https://www.larepublica.co/globoeconomia/las-lluvias-en-ecuador-dejan-mas-de-74-fallecidos-y-cerca-de-142-000-damnificados-4550722",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El balance de la Secretaría Nacional de Gestión de Riesgos también reportó 83 heridos entre el 29 de agosto y el 18 de diciembr",
-      "published": "2026-12-19T19:00:54+00:00"
-    },
-    {
-      "id": "35e74387952f4173",
-      "title": "Diáspora, dólar barato, seguridad e impuestos: razones de caída de ingresos de hotelería en Colombia",
-      "link": "https://www.valoraanalitik.com/diaspora-dolar-barato-seguridad-e-impuestos-razones-de-caida-de-ingresos-de-hoteleria-en-colombia/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Los ingresos reales de los hoteles caerían 8,5 % en 2026 y el empleo 5,7 %, según Cotelco.",
-      "published": "2026-12-19T19:00:00+00:00"
-    },
-    {
-      "id": "2b69a5da03132dfa",
-      "title": "Ordenan a Anglo cerrar una mina en Chile durante 10 días tras un nuevo derrame",
-      "link": "https://www.larepublica.co/globoeconomia/ordenan-a-anglo-cerrar-una-mina-en-chile-durante-10-dias-tras-un-nuevo-derrame-4550716",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La suspensión ordenada por el regulador ambiental de Chile se suma a la preocupación mundial por el suministro de cobre tras varios contratiempos en la producción en Chile",
-      "published": "2026-12-19T18:57:40+00:00"
-    },
-    {
-      "id": "e87d0f7f95c0baff",
-      "title": "El Ministerio TIC impuso sanciones a operadores móviles por más de $9.450 millones",
-      "link": "https://www.larepublica.co/economia/multas-a-operadores-moviles-4550725",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Desde el 7 de agosto la entidad ha puesto estas multas por fallas en los servicios he indagaciones preliminares sobre las interrupciones que han afectado a los usuarios",
-      "published": "2026-12-19T18:54:29+00:00"
-    },
-    {
-      "id": "703d99c745e2b2f5",
-      "title": "Trump presiona a Corea del Sur sobre brecha comercial y costos de tropas",
-      "link": "https://www.larepublica.co/globoeconomia/trump-presiono-a-corea-sobre-brecha-comercial-y-costos-de-tropas-en-el-g20-4550718",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Durante las conversaciones, Estados Unidos \"hizo especial énfasis\" en el creciente desequilibrio comercial",
-      "published": "2026-12-19T18:34:48+00:00"
-    },
-    {
-      "id": "489f4c225d307111",
-      "title": "Bbva apunta a financiar al menos 35% de los planos de infraestructura de México",
-      "link": "https://www.larepublica.co/globoeconomia/bbva-apunta-a-financiar-un-tercio-de-los-planos-de-infraestructura-de-mexico-4550704",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Aunque el monto total de las inversiones aún está por definirse conforme el gobierno licita los proyectos, el banco español está preparado para financiar alrededor de 35% de las iniciativas en los próximos año",
-      "published": "2026-12-19T18:24:32+00:00"
-    },
-    {
-      "id": "86fa25f95d21ded5",
-      "title": "Alcaldía anunció la habilitación de los grupos tres, cuatro y cinco de Transmilenio de la Av.68",
-      "link": "https://www.larepublica.co/economia/alcaldia-anuncio-la-habilitacion-de-los-grupos-tres-cuatro-y-cinco-de-trasnmilenio-de-la-av-68-4550688",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Los beneficiados serían los usuarios que se movilizan desde la avenida Ciudad de Cali o la avenida de Las Américas hacia la calle 26",
-      "published": "2026-12-19T18:17:13+00:00"
-    },
-    {
-      "id": "2f384e67feef634d",
-      "title": "CRA aplazó hasta julio de 2027 la entrada en vigencia del nuevo marco tarifario de aseo",
-      "link": "https://www.larepublica.co/economia/cra-aplazo-hasta-julio-de-2027-la-entrada-en-vigencia-del-nuevo-marco-tarifario-de-aseo-4550674",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Andesco respaldó la decisión mientras el Consejo de Estado resuelve las demandas de nulidad contra la regulación",
-      "published": "2026-12-19T18:00:10+00:00"
-    },
-    {
-      "id": "3e8ec837c7922732",
-      "title": "Rival de Zelensky renuncia de cara a su candidatura a presidencia de Ucrania",
-      "link": "https://www.larepublica.co/globoeconomia/rival-de-zelensky-renuncia-de-cara-a-su-candidatura-a-presidencia-de-ucrania-4550690",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Esta decisión supondría desafío para Zelenskyy, quien enfrenta presión del presidente Trump para celebrar elecciones",
-      "published": "2026-12-19T17:57:10+00:00"
-    },
-    {
-      "id": "250975ca93236dbc",
-      "title": "Mangione recibe 35 años de prisión por el asesinato del director de UnitedHealth",
-      "link": "https://www.larepublica.co/globoeconomia/mangione-recibe-35-anos-de-prision-por-el-asesinato-del-director-ejecutivo-de-unitedhealth-4550679",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En el caso estatal, un juez de Nueva York dictaminó la semana pasada que Mangione aún debe enfrentar un juicio por asesinato, programado para comenzar el 9 de febrero.",
-      "published": "2026-12-19T17:29:33+00:00"
-    },
-    {
-      "id": "704d5d52a670ada7",
-      "title": "¿Es buen momento para invertir en CDT? Análisis para 2027 tras subida de tasas Banco de la República",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdWtkMFhTZU5DYkhDY2xEYU9aRDF4bDRBQ0MwM014TEU2cTJRWlc0TWlFOUJYYkRUWVU5T0hKSDYtTGtTckkxZmV2NkpLMnhXUzU0eElZNUdfNmhjcEs2aUNjeGlJeVhnSXQteWlablJQTEM1T3NrWFAyeGdRNzNtb0VFc0RaTlBXbzJZY2NrX3g1NzgyZUQycjVxOEtVZm5sN2kyRGJ6VWlCMXMwV0VSeUtfVnN2RFI4ckJ0clRNNHF0aVFIWGFGSUpwSWVBQdIB4gFBVV95cUxOTmlFTHlaR2tQdTlPMnNMYzNnZElJTkJmcWNJTlpVSk9LcklrUGdUa0otTHc3dzVsTjJLTDFJSFBvdTNjcnRFUWhwTDBDQ2I3a1hfdGNia0ptbHgxQnBMTmkyaHQ5cHlZYWZpQXFYSEFYUUFDeEhxY3VodUV6amFPVlRrNGZwOEZzRVJ1bkN1bG1oTURnUnlVVTJKb0hfZU1rdUZJTmpiNVp3MnVNekxnME1kb2syblNDNmo2LWotU0J3SjRHVmR3SHB0b0ZrR2ZvZzFYc0lkYTVLeEhTRzQzcEx3?oc=5",
-      "source": "Caracol Radio",
-      "category": "Banco de la República",
-      "summary": "¿Es buen momento para invertir en CDT? Análisis para 2027 tras subida de tasas Banco de la República &nbsp;&nbsp; Caracol Radio",
-      "published": "2026-12-19T17:27:28+00:00"
-    },
-    {
-      "id": "e897b08b3b37d9c2",
-      "title": "Auditoría forense investiga presuntas inconsistencias en la millonaria compra de Brava Energy por Ecopetrol",
-      "link": "https://www.valoraanalitik.com/auditoria-forense-investiga-presuntas-inconsistencias-en-la-millonaria-compra-de-brava-energy-por-ecopetrol/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La investigación interna lleva al menos dos meses en desarrollo y se enfoca en verificar la precisión de los datos técnicos y financieros entregados.",
-      "published": "2026-12-19T17:21:33+00:00"
-    },
-    {
-      "id": "2345d0b46d1a3852",
-      "title": "Banco de la República evaluaría subir 0,25 % la tasa de interés por inflación",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVlZaNTEyQkFPeE1NTmlpc0haQmd6eVRJVG9fV2pPQVJwNk5fanVwM0l4R1padGxsUHpnSUFmTFVMQVVxWmdKb0VnMGZzdlRiRmtpdE0yVkh6Tjlhdy1tYmhqcWFub01iSFpfeXc1Q3MwNTRCbmhlWE1GcmlhWC00SVJn?oc=5",
-      "source": "Emisora Nueva Época",
-      "category": "Banco de la República",
-      "summary": "Banco de la República evaluaría subir 0,25 % la tasa de interés por inflación &nbsp;&nbsp; Emisora Nueva Época",
-      "published": "2026-12-19T17:16:29+00:00"
-    },
-    {
-      "id": "e86dee2bfe1e3ab9",
-      "title": "El Cybertruck de Tesla tiene un nuevo y potente modo, ser un auto coleccionable",
-      "link": "https://www.larepublica.co/globoeconomia/el-cybertruck-de-tesla-tiene-un-nuevo-y-potente-modo-coleccionable-4550673",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Esta camioneta se ha convertido en un objeto de deseo, un auténtico tesoro automovilístico, revirtiendo la implacable depreciación que afecta a casi todos los coches",
-      "published": "2026-12-19T17:00:22+00:00"
-    },
-    {
-      "id": "c12562abb2247f2b",
-      "title": "¿Cuánto tiempo tarda una fintech en lograr US$100 millones en ingresos? Así le fue a Nubank, Revout y Pomelo",
-      "link": "https://www.valoraanalitik.com/fintech-us100-millones-nubank-revout-pomelo/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Estas fintech, con presencia relevante en Colombia, tomaron menos de cinco años en lograr una base de ingresos anual recurrente.",
-      "published": "2026-12-19T17:00:00+00:00"
     }
   ]
 }
