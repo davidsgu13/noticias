@@ -1,7 +1,196 @@
 {
-  "last_updated_utc": "2026-12-25T17:05:55.101312+00:00",
+  "last_updated_utc": "2026-12-25T23:44:06.748657+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "d05e6f23e316c219",
+      "title": "XM busca con urgencia más energía para evitar un racionamiento durante la etapa crítica de El Niño",
+      "link": "https://www.eltiempo.com/economia/sectores/xm-lanza-llamado-urgente-para-sumar-mas-energia-y-evitar-un-racionamiento-durante-etapa-critica-de-el-nino-3611932",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La entidad aseguró que cada megavatio que entra al sistema eléctrico cuenta para fortalecer la seguridad energética del país.",
+      "published": "2026-12-25T22:13:13+00:00"
+    },
+    {
+      "id": "04a81675d0c0db8c",
+      "title": "Nuevos impuestos comenzarán a regir desde enero de 2027 y este será su calendario",
+      "link": "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La Ley 2646 de 2026 fue sancionada el 24 de diciembre y establece fechas distintas para la entrada en vigor de sus medidas",
+      "published": "2026-12-25T22:10:37+00:00"
+    },
+    {
+      "id": "34cf4977e15e6713",
+      "title": "Scania invierte más de $20.000 millones en Colombia con entrega de 12 buses doble piso a Coomotor",
+      "link": "https://www.valoraanalitik.com/scania-invierte-mas-de-20-000-millones-en-colombia-con-entrega-de-12-buses-doble-piso-a-coomotor/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La integración técnica del proyecto se realizó con los equipos de ingeniería de Scania y Marcopolo en Brasil.",
+      "published": "2026-12-25T22:00:00+00:00"
+    },
+    {
+      "id": "3c140564643fc2c6",
+      "title": "Banco Caja Social y Colmena fueron víctimas de ciberataque: 'El incidente incluyó acceso no autorizado a bases que contenían algunos datos'",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/banco-caja-social-y-colmena-fueron-victimas-de-ciberataque-el-incidente-incluyo-acceso-no-autorizado-a-bases-que-contenian-algunos-datos-3611911",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La entidad aclaró que ni la operación, credenciales ni claves de los usuarios resultaron comprometidos.",
+      "published": "2026-12-25T21:03:15+00:00"
+    },
+    {
+      "id": "36429163ee898ad7",
+      "title": "CAF y Findeter firman crédito por US$ 50 millones para impulsar proyectos estratégicos en las regiones de Colombia",
+      "link": "https://www.eltiempo.com/economia/sectores/caf-y-findeter-firman-credito-por-us-50-millones-para-impulsar-proyectos-estrategicos-en-las-regiones-de-colombia-3611917",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Los recursos se destinarán a iniciativas de acción climática y sectores como salud, energía, educación y vivienda de interés social.",
+      "published": "2026-12-25T21:03:13+00:00"
+    },
+    {
+      "id": "fdbe8bf75cde60ce",
+      "title": "Ikea alerta por filtración de datos de clientes tras ciberataque a proveedor externo",
+      "link": "https://www.larepublica.co/globoeconomia/ikea-alerta-por-filtracion-de-datos-de-clientes-tras-ciberataque-a-proveedor-externo-4554614",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La información comprometida podría incluir nombres, correos electrónicos y detalles de compras realizadas en 2024 o años anteriores",
+      "published": "2026-12-25T21:01:07+00:00"
+    },
+    {
+      "id": "76b9d87b84733a78",
+      "title": "Luis Díaz fortalece su proyecto social en La Guajira con una cancha que beneficiará a más de 2.000 personas",
+      "link": "https://www.valoraanalitik.com/luis-diaz-fortalece-su-proyecto-social-en-la-guajira-con-una-cancha-que-beneficiara-a-mas-de-2-000-personas/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "PepsiCo entregó oficialmente una cancha de fútbol a la Fundación Luis Díaz en Barrancas, como parte de su programa Estadios del Barrio.",
+      "published": "2026-12-25T21:00:00+00:00"
+    },
+    {
+      "id": "d84cf8d674b16faf",
+      "title": "Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027",
+      "link": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Los conflictos internacionales, la volatilidad energética y los efectos del fenómeno de El Niño también figuran entre las principales amenazas",
+      "published": "2026-12-25T20:18:09+00:00"
+    },
+    {
+      "id": "6991d57e93bb2af5",
+      "title": "Cuba activa preparativos militares en Guantánamo por aumento de tensión con EE.UU.",
+      "link": "https://www.larepublica.co/globoeconomia/cuba-activa-preparativos-militares-en-guantanamo-por-aumento-de-tension-con-ee-uu-4554613",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La incertidumbre se ha intensificado tras los recientes anuncios de Estados Unidos sobre el envío de infantes de marina a la base de Guantánamo",
+      "published": "2026-12-25T20:13:51+00:00"
+    },
+    {
+      "id": "d69c0c9e6bd978e8",
+      "title": "Empresa colombiana de casi 90 años llegó a una de las pasarelas más importantes de París: así será su plan de expansión para 2027",
+      "link": "https://www.valoraanalitik.com/empresa-colombiana-de-casi-90-anos-llego-a-una-de-las-pasarelas-mas-importantes-de-paris-plan-de-expansion-para-2027/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La tradicional empresa de calzado prepara nuevos movimientos para crecer en Colombia, generar empleo y llevar su experiencia a otros escenarios.",
+      "published": "2026-12-25T20:00:00+00:00"
+    },
+    {
+      "id": "b38a5528fa72ea80",
+      "title": "Perú aprueba medidas económicas para enfrentar El Niño hasta diciembre de 2027",
+      "link": "https://www.larepublica.co/globoeconomia/peru-aprueba-medidas-economicas-para-enfrentar-el-nino-hasta-diciembre-de-2027-4554608",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El Decreto autoriza el despliegue de equipos del Ejército, bonos de alquiler para damnificados y medidas excepcionales para los servicios de agua",
+      "published": "2026-12-25T19:33:59+00:00"
+    },
+    {
+      "id": "496419e48375133f",
+      "title": "Incendio forestal en Sopó está casi controlado; gobernador de Cundinamarca declara calamidad pública por El Niño",
+      "link": "https://www.valoraanalitik.com/incendio-forestal-en-sopo-esta-casi-controlado-gobernador-de-cundinamarca-declara-calamidad-publica-por-el-nino/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "En lo corrido de 2026 van 962 incendios forestales en 93 municipios, con más de 3.500 hectáreas afectadas.",
+      "published": "2026-12-25T19:30:00+00:00"
+    },
+    {
+      "id": "6bb49ec52db96ce2",
+      "title": "Gobierno destinará $295.202 millones para mejorar afectaciones por el terremoto",
+      "link": "https://www.larepublica.co/economia/gobierno-destinara-295-202-millones-para-mejorar-viviendas-afectadas-por-el-terremoto-de-agosto-4554607",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "A través de la Resolución 1075 del 24 de diciembre de 2026, el Fondo Nacional de Vivienda, Fonvivienda, estableció los recursos disponibles",
+      "published": "2026-12-25T19:23:32+00:00"
+    },
+    {
+      "id": "b4788ae508c6d823",
+      "title": "El río Paraguay alcanza nivel histórico en Asunción e intensas lluvias dejan 28 fallecidos",
+      "link": "https://www.larepublica.co/globoeconomia/el-rio-paraguay-alcanza-nivel-historico-en-asuncion-e-intensas-lluvias-dejan-28-fallecidos-4554595",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "",
+      "published": "2026-12-25T19:13:54+00:00"
+    },
+    {
+      "id": "758011b6e38b374d",
+      "title": "Nivel de los embalses de Chingaza cayó más de seis puntos porcentuales en 15 días",
+      "link": "https://www.larepublica.co/economia/nivel-de-los-embalses-de-chingaza-cayo-mas-de-seis-puntos-porcentuales-en-15-dias-4554569",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Siete de los ocho embalses monitoreados por la CAR registraron una tendencia descendente. Tominé y Chuza presentan los menores niveles de almacenamiento, con 56,12% y 59,85%, respectivamente",
+      "published": "2026-12-25T19:07:16+00:00"
+    },
+    {
+      "id": "7dfaeaff563261b3",
+      "title": "Bogotá se vuelve más exigente para aprobar construcción de edificios de gran altura",
+      "link": "https://www.valoraanalitik.com/bogota-se-vuelve-mas-exigente-para-aprobar-construccion-de-edificios-de-gran-altura/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La Secretaría Distrital de Planeación actualizó un anexo del Plan de Ordenamiento Territorial (POT) en pro de una mejor integración arquitectónica.",
+      "published": "2026-12-25T19:00:00+00:00"
+    },
+    {
+      "id": "ced256f32bba80cb",
+      "title": "Assist Card negocia alianzas con el sector financiero y el retail para acelerar expansión",
+      "link": "https://www.larepublica.co/globoeconomia/assist-card-negocia-alianzas-con-el-sector-financiero-y-el-retail-para-acelerar-expansion-4554581",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La compañía, que prevé cerrar 2026 con un crecimiento en torno a 20% respecto del ejercicio anterior y asegura concentrar 60% del mercado local",
+      "published": "2026-12-25T18:51:35+00:00"
+    },
+    {
+      "id": "e981a7357d452802",
+      "title": "Exministro de Bolsonaro enfrenta acusación por presunto fraude con criptomonedas",
+      "link": "https://www.larepublica.co/globoeconomia/exministro-de-bolsonaro-enfrenta-acusacion-por-presunto-fraude-con-criptomonedas-4554576",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La Policía Federal dijo en un comunicado el miércoles que había acusado formalmente a 15 personas de ofrecer valores de manera irregular",
+      "published": "2026-12-25T18:23:11+00:00"
+    },
+    {
+      "id": "2411819ebc6f50b8",
+      "title": "Tras hackeo, Banco Caja Social y Colmena Seguros revelan acciones para proteger información de clientes",
+      "link": "https://www.valoraanalitik.com/tras-hackeo-banco-caja-social-y-colmena-seguros-revelan-acciones-para-proteger-informacion-de-clientes/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Un acceso no autorizado a bases de datos de clientes activó los protocolos de seguridad y contingencia de las entidades.",
+      "published": "2026-12-25T18:04:43+00:00"
+    },
+    {
+      "id": "439fca50b16ad40c",
+      "title": "Banco Caja Social y Colmena Seguros reportaron un incidente de ciberseguridad",
+      "link": "https://www.larepublica.co/finanzas/banco-caja-social-y-colmena-seguros-reportaron-un-incidente-de-ciberseguridad-4554549",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "A pesar de la situación, la organización confirmó que las claves, credenciales de los usuarios y la operación habitual de las entidades no sufrieron alteraciones",
+      "published": "2026-12-25T17:57:07+00:00"
+    },
+    {
+      "id": "aa305c71df85ae7a",
+      "title": "GEB destacó que tribunal reconoció incumplimientos de Guatemala pese a fallo adverso",
+      "link": "https://www.larepublica.co/empresas/geb-destaco-que-tribunal-reconocio-incumplimientos-de-guatemala-pese-a-fallo-adverso-4554558",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Grupo Energía Bogotá y su filial Trecsa evalúan las acciones legales que podrían emprender tras conocer el fallo del tribunal internacional de arbitraje",
+      "published": "2026-12-25T17:11:28+00:00"
+    },
     {
       "id": "cd72b5234cbf30cd",
       "title": "Cacharrería Mundial busca llegar a 12.000 ferreterías en Colombia para 2028",
@@ -30,6 +219,15 @@
       "published": "2026-12-25T16:19:31+00:00"
     },
     {
+      "id": "17c17c21b651b2d1",
+      "title": "La tasa de interés baja pero el crédito empresarial puede seguir costoso",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlNNDkzOUIxakl1NXU0a3RZdk1ZTlg5NzZqQnBaU0pJY3RGM091Wk1vOHZiek1iN2FnYnpYMWVMYnQ3LUJCakc3dW5OR1JMN3VSTUtNOE4zazNpYlI4YU9BSzM5a29BVXJydzc3X2hUVkxTVmNHTTJFbk4yTXdoR2lUWjd4ZWdmSHhxdUxUNWF5NmgtQVdsZ2ZaM1Y5NnRCTGlr?oc=5",
+      "source": "BusinessCol.com",
+      "category": "Banco de la República",
+      "summary": "La tasa de interés baja pero el crédito empresarial puede seguir costoso &nbsp;&nbsp; BusinessCol.com",
+      "published": "2026-12-25T16:16:04+00:00"
+    },
+    {
       "id": "6de382f02fb1f912",
       "title": "Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyectado en noviembre",
       "link": "https://www.valoraanalitik.com/inflacion-en-colombia-cerraria-2026-en-686-por-encima-de-lo-proyectado-en-noviembre/",
@@ -46,15 +244,6 @@
       "category": "fuente directa",
       "summary": "La transacción forma parte de la estrategia de la entidad para diversificar sus fuentes de financiación y canalizar recursos del mercado de capitales",
       "published": "2026-12-25T15:09:09+00:00"
-    },
-    {
-      "id": "17c17c21b651b2d1",
-      "title": "La tasa de interés baja pero el crédito empresarial puede seguir costoso",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlNNDkzOUIxakl1NXU0a3RZdk1ZTlg5NzZqQnBaU0pJY3RGM091Wk1vOHZiek1iN2FnYnpYMWVMYnQ3LUJCakc3dW5OR1JMN3VSTUtNOE4zazNpYlI4YU9BSzM5a29BVXJydzc3X2hUVkxTVmNHTTJFbk4yTXdoR2lUWjd4ZWdmSHhxdUxUNWF5NmgtQVdsZ2ZaM1Y5NnRCTGlr?oc=5",
-      "source": "BusinessCol.com",
-      "category": "Banco de la República",
-      "summary": "La tasa de interés baja pero el crédito empresarial puede seguir costoso &nbsp;&nbsp; BusinessCol.com",
-      "published": "2026-12-25T15:04:28+00:00"
     },
     {
       "id": "ed287bc949453674",
@@ -255,8 +444,8 @@
       "published": "2026-12-25T04:57:16+00:00"
     },
     {
-      "id": "d0bc4ae6074a6112",
-      "title": "De la Espriella sancionó la Ley de Rescate Económico con cambios en renta, IVA y consumo",
+      "id": "7345368f75f1416e",
+      "title": "De la Espriella sancionó la Ley de Rescate Económico que incluye recorte de gasto",
       "link": "https://www.larepublica.co/economia/de-la-espriella-sanciono-la-ley-de-rescate-economico-que-incluye-recorte-de-gasto-4554498",
       "source": "La República",
       "category": "fuente directa",
@@ -352,195 +541,6 @@
       "category": "fuente directa",
       "summary": "Las reglas de esta remuneración están definidas en el artículo 14 de la ley 2466 del 25 de junio de 2025.",
       "published": "2026-12-24T22:38:32+00:00"
-    },
-    {
-      "id": "e517d10be68532da",
-      "title": "Cerveza Sol y Tajín se unen en Colombia con nuevo kit para impulsar ventas durante la temporada de fin de año",
-      "link": "https://www.valoraanalitik.com/cerveza-sol-y-tajin-se-unen-en-colombia-con-nuevo-kit-para-impulsar-ventas-durante-la-temporada-de-fin-de-ano/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La compañía busca impulsar nuevas ocasiones de consumo y agregar valor a sus marcas mediante productos complementarios.",
-      "published": "2026-12-24T22:00:00+00:00"
-    },
-    {
-      "id": "1f543a035988ba85",
-      "title": "St DOM reunirá 14 marcas brasileñas en Cartagena encofadas en moda y diseño",
-      "link": "https://www.larepublica.co/ocio/st-dom-reunira-14-marcas-brasilenas-en-cartagena-con-una-apuesta-por-la-moda-y-el-diseno-4554378",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La iniciativa, que se realizará el 28 de diciembre en el centro histórico de la ciudad, cuenta con el respaldo de Grupo Facex",
-      "published": "2026-12-24T21:51:34+00:00"
-    },
-    {
-      "id": "ece6183eacac3df5",
-      "title": "S&P 500 inició el rally navideño con ganancias; se espera repunte en 2027",
-      "link": "https://www.larepublica.co/finanzas/s-p-500-comenzo-el-rally-navideno-con-ganancias-el-mercado-espera-un-repunte-en-2027-4554377",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El comportamiento histórico de esta temporada y las proyecciones de Morgan Stanley para 2027 alimentan las expectativas de los inversionistas",
-      "published": "2026-12-24T21:50:58+00:00"
-    },
-    {
-      "id": "ad3479a4ebc5b4b6",
-      "title": "Bienes & Bienes Constructores inauguró el proyecto Clínica Buonavitta ubicada en Medellín",
-      "link": "https://www.larepublica.co/empresas/apertura-de-la-clinica-buonavitta-en-medellin-4554370",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Consiste en un ecosistema integral que reúne atención hospitalaria de alta complejidad, consultorios especializados y espacios comerciales en un mismo complejo",
-      "published": "2026-12-24T21:40:37+00:00"
-    },
-    {
-      "id": "5154c85df8a3de1e",
-      "title": "El Rey de España alerta sobre pérdida de poder adquisitivo y crisis de vivienda en su mensaje",
-      "link": "https://www.larepublica.co/globoeconomia/el-rey-alerta-de-la-perdida-de-poder-adquisitivo-y-la-crisis-de-vivienda-4554352",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En su tradicional mensaje de Navidad, Felipe VI advirtió sobre el deterioro de los servicios públicos, las dificultades de acceso a la vivienda y la pérdida de poder adquisitivo, y llamó a recuperar la concordia política",
-      "published": "2026-12-24T21:14:17+00:00"
-    },
-    {
-      "id": "5e1fceffdc83b58a",
-      "title": "Vuelos de Alegría 2026 llevó regalos y oportunidades a más de 2.300 niños de Mitú",
-      "link": "https://www.valoraanalitik.com/vuelos-de-alegria-2026-llevo-regalos-y-oportunidades-a-mas-de-2-300-ninos-de-mitu/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La nueva edición de Vuelos de Alegría, organizada por la Fundación AerCaribe, entregó 2.500 regalos a niños y niñas entre los 0 y 12 años.",
-      "published": "2026-12-24T21:00:00+00:00"
-    },
-    {
-      "id": "06bfb5c77965959b",
-      "title": "Superfinanciera invertirá $300 millones en un plan contra la extorsión digital",
-      "link": "https://www.larepublica.co/finanzas/superfinanciera-invertira-300-millones-en-un-plan-contra-la-extorsion-digital-en-2027-4554268",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La entidad desarrollará entre enero y diciembre de 2027 un plan en dos etapas para entender los riesgos de las víctimas y crear medidas de prevención",
-      "published": "2026-12-24T20:59:14+00:00"
-    },
-    {
-      "id": "a0859ebef0c4c27e",
-      "title": "Uruguay eleva la tasa de interés clave a 6,25% en medio de una inflación superior a la prevista",
-      "link": "https://www.larepublica.co/globoeconomia/uruguay-eleva-la-tasa-de-interes-clave-a-6-25-en-medio-de-una-inflacion-superior-a-la-prevista-4554232",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Tras desacelerarse hasta un mínimo de 70 años de 2,9% en marzo, la inflación se aceleró hasta 5% en noviembre, impulsada por el aumento de precios de la carne y los servicios relacionados con el turismo",
-      "published": "2026-12-24T20:57:03+00:00"
-    },
-    {
-      "id": "5fe9f8622116375e",
-      "title": "Se reporta un gran incendio forestal detrás de la Cabaña Alpina en Sopó, Cundinamarca",
-      "link": "https://www.larepublica.co/economia/se-reporta-un-gran-incendio-forestal-detras-de-la-cabana-alpina-en-sopo-4554338",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Aunque la cercanía con el complejo industrial generó preocupación, no se han confirmado daños en la planta y quedaron pendientes por determinar el área afectada y el origen de las llamas",
-      "published": "2026-12-24T20:56:08+00:00"
-    },
-    {
-      "id": "dac1386ab5c9944e",
-      "title": "Trump evaluará en las próximas semanas si ordena una intervención militar en Cuba",
-      "link": "https://www.larepublica.co/globoeconomia/trump-evaluara-en-las-proximas-semanas-si-ordena-una-intervencion-militar-en-cuba-4554312",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El presidente de EE.UU. afirmó que su Gobierno todavía no ha tomado una decisión, mientras aumenta la presión sobre La Habana con movimientos militares",
-      "published": "2026-12-24T20:21:15+00:00"
-    },
-    {
-      "id": "939682f3e0f7e5e9",
-      "title": "Sindicatos mexicanos negociarán en contratos colectivos el impacto de la IA ante vacío legal",
-      "link": "https://www.larepublica.co/globoeconomia/sindicatos-mexicanos-negociaran-en-contratos-colectivos-el-impacto-de-la-ia-ante-vacio-legal-4554319",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Ante la falta de regulación de la IA en los centros de trabajo, el Observatorio para la Igualdad Sustantiva en los Sindicatos propone negociar su uso mediante la contratación colectiva y el diálogo social",
-      "published": "2026-12-24T20:02:16+00:00"
-    },
-    {
-      "id": "402972997679daf1",
-      "title": "El Boxing Day pasó de ser un día libre a un negocio millonario para el fútbol inglés",
-      "link": "https://www.valoraanalitik.com/el-boxing-day-paso-de-ser-un-dia-libre-a-un-negocio-millonario-para-el-futbol-ingles/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El Boxing Day nació como una tradición británica del siglo XIX y se convirtió en una de las fechas más atractivas para el negocio del fútbol inglés.",
-      "published": "2026-12-24T20:00:00+00:00"
-    },
-    {
-      "id": "7df3489f4242dd84",
-      "title": "Gobierno reglamenta medidas extraordinarias para acelerar la reconstrucción de viviendas afectadas por el terremoto",
-      "link": "https://www.eltiempo.com/economia/sectores/gobierno-reglamenta-medidas-extraordinarias-para-acelerar-la-reconstruccion-de-viviendas-afectadas-por-el-terremoto-3611818",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "El decreto reglamenta la edificabilidad adicional para reconstrucción y agiliza la instalación de viviendas prefabricadas.",
-      "published": "2026-12-24T19:34:28+00:00"
-    },
-    {
-      "id": "d5cf70fad1122a30",
-      "title": "Grupo Sura lideró en Nochebuena, mientras Europa y Wall Street cerraron al alza",
-      "link": "https://www.larepublica.co/finanzas/grupo-sura-lidero-en-nochebuena-mientras-europa-y-wall-street-cerraron-al-alza-4554234",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Wall Street cerró al alza el jueves, con los principales índices registrando ganancias semanales tras una sesión reducida en Nochebuena",
-      "published": "2026-12-24T19:32:20+00:00"
-    },
-    {
-      "id": "09d1327b52d62bb4",
-      "title": "Precio del Dólar en Colombia hoy, jueves 24 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
-      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPRW5zMDZKV2lnS0pRcERhbUQtc3R0U0xOWDg4OFpzdUFjOGtrS2p3SkRpVHdMM3FpaUxWSmJDR0dJMWxQT3BDUDBsRkxsUTR5X21zeHpRdjc5UGVOSWg3V0NFbmlaR2tla2hVZ2NUSWZBVlpLVHU4My11UkctS0tFNmJwejh3cGxVUEYzQkV1TlVacTNpUGdtYTJnOVpWdzNzQjQ3NW53aHJXRDJDVnZ3S2RlaGp0dU1EY1dXRVZ2OWxBN21Yd0Zmc3hKZV9vUHNoSm04SVlqdlA5Y0NGYnNkNmdsZFhDSjBrVWNEcmdqcVNpNjZrVnc?oc=5",
-      "source": "El Comercio Perú",
-      "category": "Dólar y TRM",
-      "summary": "Precio del Dólar en Colombia hoy, jueves 24 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta &nbsp;&nbsp; El Comercio Perú",
-      "published": "2026-12-24T19:10:34+00:00"
-    },
-    {
-      "id": "81a7ea7f346ba063",
-      "title": "Más de 7,7 millones de pasajeros se movilizarán por aeropuertos en fin de año",
-      "link": "https://www.larepublica.co/economia/mas-de-7-7-millones-de-pasajeros-se-movilizaran-por-aeropuertos-en-fin-de-ano-4554281",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "De acuerdo con las estimaciones de la entidad, serán 7,7 millones de viajeros, de los cuales 4,74 millones utilizarán rutas nacionales",
-      "published": "2026-12-24T18:57:57+00:00"
-    },
-    {
-      "id": "2d7cc498d39d0fdf",
-      "title": "GTA VI lidera las ventas de videojuegos durante 2026 con 61,8 millones de copias",
-      "link": "https://www.larepublica.co/ocio/gta-vi-lidera-las-ventas-de-videojuegos-en-2026-con-61-8-millones-de-copias-4554271",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El listado elaborado por la firma de análisis Alinea Analytics también incluye títulos como EA FC 27, Forza Horizon 6 y dos propuestas independientes",
-      "published": "2026-12-24T18:53:11+00:00"
-    },
-    {
-      "id": "5316b16ffc5cdd29",
-      "title": "Subsidios monetarios y educativos: lo que deben saber los trabajadores afiliados a las cajas",
-      "link": "https://www.valoraanalitik.com/lo-que-deben-saber-los-trabajadores-afiliados-a-las-cajas-sobre-los-subsidios-que-ofrecen/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Estos beneficios tienen requisitos específicos de acceso y plazos de utilización que conviene conocer para no perder los recursos reconocidos.",
-      "published": "2026-12-24T18:30:00+00:00"
-    },
-    {
-      "id": "71ca2fa8d195cd3b",
-      "title": "Junta del Banco de la República habría evaluado subir la tasa de interés al 12,75%: finalmente el aumento fue del 25 puntos básicos",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZExSdlkwYnBWMUZwLWMwRU9CWjBWVFpHM3k4ZjlWdGpxZzhKVk9sZVpQcFJlZUdzMjlZM2hmdXRRUUl0T29QNEE1eWxoLTBSaE13Tllaem56Wm0ybUM2QUtDQVQ2SUdQTlpxejM3S3g5WW1nZThYY0w4bk9Fa1hfbFJHUWFRak03YlFBUVRiRjdpMEE0NmJ3RHdsVzVPRjlTNFZUWFRSNnZnN3dybGV5Rm5DMnlqYkhzWTRHc2drYW5Gem5ydWhLWTNXVU1hazZEUFE3ZUNhN1luZGZIZmJ1UlpSQWVnZmVnYlpWMEdENzBfZXc3UmdDNzdHempsTFBTazM40gGeAkFVX3lxTE5hM1VnU2lYQU1UaWFmeFotTHp1bVozd05jSlpqZ1E3RUhPVHZUNjVlOTByZ21iMVoxN2NNRjFlM0FCODlTUldjR1JvRl91WXEtbEJpOW5UaURZVmZSQzdzR1F3U0pzSW0wNnRqYVlOQnp5YS10NnllT1NwSDhZWTQtWUVSR3RZOVF5NGlwQ3Z6NlF3Z1QteEF0TWFZZ2l0VUJYU0ZXcVZwZzlMcHBLT29VVlpxVVAtQVlfQ1JScmRfTWNhbGFUMy1BR3VldGJrN1UyczRNcnhCeHFMY3VVczFzZzZuMGM1ZGM0eWhUMjR1LUVhSjJ0MGRUNnI5ZlVtRlRtZFY2akxqZ0o0eGpTUDdqZHI2OGJTcGk5eDJDdGc?oc=5",
-      "source": "Infobae",
-      "category": "Banco de la República",
-      "summary": "Junta del Banco de la República habría evaluado subir la tasa de interés al 12,75%: finalmente el aumento fue del 25 puntos básicos &nbsp;&nbsp; Infobae",
-      "published": "2026-12-24T18:12:00+00:00"
-    },
-    {
-      "id": "538c86b0ad4e22b8",
-      "title": "Cómo organizar los pagos del primer trimestre de 2027 sin afectar el bolsillo",
-      "link": "https://www.larepublica.co/finanzas/como-organizar-los-pagos-del-primer-trimestre-de-2027-sin-afectar-el-bolsillo-4554182",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La planeación del presupuesto debe contemplar los tres primeros meses y no únicamente los gastos de enero",
-      "published": "2026-12-24T18:08:06+00:00"
-    },
-    {
-      "id": "a3e398a8b69c4f99",
-      "title": "Mirtha Legrand, la diva que sentó a la mesa al poder argentino, se despide de la TV",
-      "link": "https://www.larepublica.co/globoeconomia/mirtha-legrand-la-diva-que-sento-a-la-mesa-al-poder-argentino-se-despide-de-la-tv-4554225",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La vida de Legrand abarca la mayor parte de la historia moderna de Argentina, e incluso dio la bienvenida a la televisión en color con un vestido rosa furioso",
-      "published": "2026-12-24T18:06:30+00:00"
     }
   ]
 }
