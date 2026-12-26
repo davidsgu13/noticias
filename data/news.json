@@ -1,7 +1,205 @@
 {
-  "last_updated_utc": "2026-12-26T16:03:01.117516+00:00",
+  "last_updated_utc": "2026-12-26T23:25:40.043105+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "7fe806d5deb6b111",
+      "title": "Black Friday impulsó el comercio en noviembre, pero el consumo siguió moderado",
+      "link": "https://www.larepublica.co/empresas/black-friday-impulso-el-comercio-en-noviembre-pero-el-consumo-siguio-moderado-4554744",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La Bitácora Económica de Fenalco mostró que 32% de los empresarios reportó mayores ventas frente al mismo mes de 2025",
+      "published": "2026-12-26T22:43:08+00:00"
+    },
+    {
+      "id": "8c2ba3b7b069f9ef",
+      "title": "Empresa antioqueña anuncia inversión millonaria para 2027: apunta a crecer 17 % en ventas",
+      "link": "https://www.valoraanalitik.com/empresa-antioquena-anuncia-inversion-millonaria-para-2027-apunta-a-crecer-17-en-ventas/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La empresa antioqueña busca ganar terreno en mercados internacionales y acelerar su transformación tecnológica.",
+      "published": "2026-12-26T22:00:00+00:00"
+    },
+    {
+      "id": "7d7994b0dc3360b0",
+      "title": "Empresas podrían aumentar hasta 25 % su productividad con rediseño de procesos mediante IA, según Bain",
+      "link": "https://www.valoraanalitik.com/empresas-podrian-aumentar-hasta-25-su-productividad-con-rediseno-de-procesos-mediante-ia-segun-bain/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Para convertir los proyectos piloto en resultados sostenibles, Bain propone un modelo de nueve elementos agrupados en tres frentes.",
+      "published": "2026-12-26T21:00:00+00:00"
+    },
+    {
+      "id": "2ed0a0ffccc4e250",
+      "title": "De la Espriella ordenó una reforma del Estado para reducir 40% el costo de la burocracia",
+      "link": "https://www.larepublica.co/economia/abelardo-de-la-espriella-ordena-reducir-40-el-costo-burocratico-del-estado-4554755",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El memorándum presidencial contempla fusionar ministerios, eliminar entidades descentralizadas, reducir hasta 70% el gasto en contratos y más",
+      "published": "2026-12-26T20:25:36+00:00"
+    },
+    {
+      "id": "3452d324e7ff4360",
+      "title": "De la Espriella anuncia reforma del Estado: fusionará ministerios y eliminará entidades",
+      "link": "https://www.valoraanalitik.com/de-la-espriella-reforma-estado-fusionara-ministerios-eliminara-entidades/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El plan busca reducir hasta 70 % el gasto en contratos de prestación de servicios y evalúa suprimir las CAR. Los decretos deben salir antes de junio de 2027.",
+      "published": "2026-12-26T20:05:39+00:00"
+    },
+    {
+      "id": "74d8a97a28b2d91a",
+      "title": "El Gobierno paraguayo ordena evacuar ciudad de 7.500 habitantes por El Niño",
+      "link": "https://www.larepublica.co/globoeconomia/el-gobierno-paraguayo-ordena-evacuar-ciudad-de-7-500-habitantes-por-el-nino-4554753",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El operativo, que en principio es voluntario, busca trasladar a toda la población en una ventana de 48 horas, según confirmó Manuel Rodríguez, comandante de las Fuerzas Militares",
+      "published": "2026-12-26T19:50:42+00:00"
+    },
+    {
+      "id": "91abb81fcc7fb5d1",
+      "title": "Vuelve la exención IVA para renovar vehículos de pequeños transportadores de carga y pasajeros",
+      "link": "https://www.eltiempo.com/economia/sectores/vuelve-la-exencion-iva-para-renovar-vehiculos-de-pequenos-transportadores-de-carga-y-pasajeros-3612016",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La medida regirá por cinco años a partir del 1.° de abril de 2027 y busca acelerar la renovación del parque automotor.",
+      "published": "2026-12-26T19:27:00+00:00"
+    },
+    {
+      "id": "3aff4c6dd2173a5b",
+      "title": "Inteligencia artificial, petróleo, deuda y guerra, riesgos para la economía global en 2027",
+      "link": "https://www.larepublica.co/globoeconomia/inteligencia-artificial-petroleo-deuda-y-guerra-riesgos-para-la-economia-global-en-2027-4554705",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Desde ciberataques impulsados por inteligencia artificial hasta conflictos en Taiwán: se están modelando escenarios que podrían trastocar los mercados y las economías en el próximo año",
+      "published": "2026-12-26T19:24:12+00:00"
+    },
+    {
+      "id": "5d5566b46d5a13e3",
+      "title": "Congreso chileno aprueba reajuste salarial con bono infantil y US$12 millones para TVN",
+      "link": "https://www.larepublica.co/globoeconomia/congreso-chileno-aprueba-reajuste-salarial-con-bono-infantil-y-us-12-millones-para-tvn-4554738",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Tras varias jornadas de intensas negociaciones entre Ejecutivo y parlamentarios, este martes Congreso despachó a ley proyecto de reajuste de sector público",
+      "published": "2026-12-26T19:00:25+00:00"
+    },
+    {
+      "id": "f5871c7f30bed143",
+      "title": "Proyecto de Valorización El Poblado, en Medellín, supera el 97 % de ejecución: así avanzan las últimas obras",
+      "link": "https://www.valoraanalitik.com/proyecto-de-valorizacion-el-poblado-en-medellin-supera-el-97-de-ejecucion-asi-avanzan-las-ultimas-obras/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El Poblado experimentó un crecimiento urbano que no estuvo acompañado por el desarrollo de su infraestructura vial.",
+      "published": "2026-12-26T19:00:00+00:00"
+    },
+    {
+      "id": "fa0f455226e18274",
+      "title": "El Banco de la República cierra el año con un alza en las tasas de interés hasta el 12,50",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmpYSWd1bFEzX3YzZ0VJR2c0OGpxZTZreWxjaDN5UU1ETHZXU0UzN28tMjdYSjhSNnJNQUhDRGpNN01QUTRycm1SNHJwM1hFazZwZUpsb0plWVcwVk85emlwTUdzVjZWdm1HNFFTNVZJX2xqVVZqbGQtVGlzTDJORkRId1VMZ1BtZV9TcU9ENGZfUGRnY1RGWndQZU9BRE45N01vTEZSOGFLeVZEOGNUVE5EbzJpVjRGTDdtQ3lGUQ?oc=5",
+      "source": "HSB Noticias",
+      "category": "Banco de la República",
+      "summary": "El Banco de la República cierra el año con un alza en las tasas de interés hasta el 12,50 &nbsp;&nbsp; HSB Noticias",
+      "published": "2026-12-26T18:57:05+00:00"
+    },
+    {
+      "id": "719e54f313faef63",
+      "title": "Brubank evalúa captar capital para ampliar créditos y explorar adquisiciones en Argentina",
+      "link": "https://www.larepublica.co/globoeconomia/brubank-evalua-captar-capital-para-ampliar-creditos-y-explorar-adquisiciones-en-argentina-4554739",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El banco digital proyecta duplicar su cartera de préstamos el próximo año y estima que su utilidad neta llegó a US$6 millones en 2026",
+      "published": "2026-12-26T18:43:47+00:00"
+    },
+    {
+      "id": "5929aaa7ac4cc42d",
+      "title": "Robotica e inteligencia artificial: las nuevas apuestas de la industria del bienestar",
+      "link": "https://www.valoraanalitik.com/las-nuevas-apuestas-de-la-industria-del-bienestar/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El sector explora solucions que integran ergonomía, automatización y personalización en espacios cotidianos como el dormitorio.",
+      "published": "2026-12-26T18:30:00+00:00"
+    },
+    {
+      "id": "e906c083957f4060",
+      "title": "Perú ahorraría cerca de US$101 millones en 2027 si no renueva 5.794 contratos",
+      "link": "https://www.larepublica.co/globoeconomia/peru-ahorraria-cerca-de-us-101-millones-en-2027-si-no-renueva-5-794-contratos-4554732",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Ese grupo equivale a cerca de 4% de los 144.651 contratos activos bajo este esquema, cuya nómina supera los 8.434 millones de soles, cerca de US$2.417 millones",
+      "published": "2026-12-26T18:22:05+00:00"
+    },
+    {
+      "id": "cb6cdbe0be941915",
+      "title": "Termoeléctricas aportaron casi 50% de toda la energía de Colombia después de Navidad",
+      "link": "https://www.larepublica.co/economia/termoelectricas-aportaron-casi-mitad-de-toda-la-luz-de-colombia-durante-navidad-4554714",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Según el más reciente informe ejecutivo del Sistema Interconectado Nacional publicado por el regulador del mercado, XM, el 25 de diciembre de este año necesitó 207,18 GWh de electricidad",
+      "published": "2026-12-26T18:04:47+00:00"
+    },
+    {
+      "id": "9a1a6fa4be877497",
+      "title": "Presidente De La Espriella tuvo conversación con Trump sobre seguridad y cooperación",
+      "link": "https://www.larepublica.co/economia/presidente-de-la-espriella-tuvo-conversacion-con-trump-sobre-seguridad-y-cooperacion-4554723",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En un mensaje por X, el jefe de Estado colombiano destacó que durante la llamada ambos líderes reafirmaron su voluntad de continuar fortaleciendo los históricos lazos",
+      "published": "2026-12-26T17:42:30+00:00"
+    },
+    {
+      "id": "1a867bd8550dd8ba",
+      "title": "De la Espriella habló con Trump en medio de la tensión entre Estados Unidos y Cuba: seguridad y comercio en la agenda",
+      "link": "https://www.valoraanalitik.com/llamada-de-la-espriella-trump-cuba-eeuu/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Seguridad, comercio y lucha contra el narcoterrorismo fueron los temas de la conversación telefónica.",
+      "published": "2026-12-26T17:18:37+00:00"
+    },
+    {
+      "id": "893f2ee6e5b81560",
+      "title": "La desaparición de nuestros niños: una realidad ante la que no podemos permanecer indiferentes",
+      "link": "https://www.larepublica.co/analisis/diana-carolina-torres-4545873/la-desaparicion-de-nuestros-ninos-una-realidad-ante-la-que-no-podemos-permanecer-indiferentes-4554719",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Según Medicina Legal, entre enero y septiembre de 2026 se registraron en Colombia 2.634 reportes de desaparición de niñas y adolescentes",
+      "published": "2026-12-26T17:07:58+00:00"
+    },
+    {
+      "id": "0c9cf895d783451a",
+      "title": "¿Quién financia la deuda de Colombia?",
+      "link": "https://www.larepublica.co/analisis/sergio-mutis-caballero-500033/quien-financia-la-deuda-de-colombia-4554716",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La participación de grandes gestores internacionales es parte de la dinámica normal de los mercados financieros. Colombia debe aprovechar ese interés",
+      "published": "2026-12-26T17:02:36+00:00"
+    },
+    {
+      "id": "96dc933fb243d488",
+      "title": "Recargo por trabajar dominicales o festivos en Colombia volverá a subir en 2027: Estas son las cuentas",
+      "link": "https://www.valoraanalitik.com/recargo-por-trabajar-dominicales-o-festivos-en-colombia-volvera-a-subir-en-2027-estas-son-las-cuentas/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La ley establece un mayor pago desde mediados del 2027 para los trabajadores que hagan horas extra ciertos días.",
+      "published": "2026-12-26T17:00:00+00:00"
+    },
+    {
+      "id": "59e2d228f716aeb0",
+      "title": "La banca renuncia al mandato de competitividad del Banco Central Europeo, BCE",
+      "link": "https://www.larepublica.co/globoeconomia/la-banca-renuncia-al-mandato-de-competitividad-del-banco-central-europeo-bce-4554708",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Las entidades bancarias buscan otras vías para que los supervisores tengan en cuenta la competitividad de su negocio",
+      "published": "2026-12-26T16:30:39+00:00"
+    },
+    {
+      "id": "a7de3dfeab5a10ef",
+      "title": "Ley de Rescate tendría efecto en la inflación de 2027: estos son los cálculos",
+      "link": "https://www.valoraanalitik.com/ley-rescate-reforma-inflacion-efectos/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Combustibles y electricidad explicarían cerca del 60 % del efecto, que se concentraría en enero, mayo y julio.",
+      "published": "2026-12-26T16:15:00+00:00"
+    },
     {
       "id": "424d4df1f7604142",
       "title": "Entrevista | Perfumes, maquillaje y venta digital: la estrategia de Avon para crecer en Colombia en 2027",
@@ -12,8 +210,8 @@
       "published": "2026-12-26T16:00:00+00:00"
     },
     {
-      "id": "0de05d6d596e06ea",
-      "title": "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación",
+      "id": "031828231a893e72",
+      "title": "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación del próximo año",
       "link": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
       "source": "La República",
       "category": "fuente directa",
@@ -136,15 +334,6 @@
       "category": "fuente directa",
       "summary": "Su duración promedio es de ocho a diez años. La exposición a la lluvia y otros agentes hace necesarios tratamientos al menos una vez al año.",
       "published": "2026-12-26T05:01:00+00:00"
-    },
-    {
-      "id": "c2c7cd990583d2be",
-      "title": "Precio del Dólar en Colombia hoy, viernes 25 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRFBpMkxzTjVaTGhpSXIxV0ZuQ3lSTFd0SktvSThKVTRRNGctVUlBTzVWMW1aQVpYUkl2UnVVQzNBMV95TDhwUDY3c2ItV056N1NUVHA5cFFneEt5VldBX1hIX0lRZE14T0FCc05fczBWMmttblItNE12UjNldnpJenVEeFZhNUliQURaZlJpSndVN3J4aUh1SXhscUFBd3luY24yb2V0dlVMNUw1azc2Q19QR3pMQ3U2dzhYSzNYTmVIWERRdlY5dC0xSEpwSW40LTF2dEo3RUtNX0NnT2RjY2c5RTR2QzIxNi1rMW1YY3hQZzQ2X2JJ?oc=5",
-      "source": "El Comercio Perú",
-      "category": "Dólar y TRM",
-      "summary": "Precio del Dólar en Colombia hoy, viernes 25 de diciembre 2026: TRM, tipo de cambio USD a COP, compra y venta &nbsp;&nbsp; El Comercio Perú",
-      "published": "2026-12-25T22:15:00+00:00"
     },
     {
       "id": "d05e6f23e316c219",
@@ -352,195 +541,6 @@
       "category": "fuente directa",
       "summary": "Grupo Argos estará a cargo de la construcción de cerca de 200 casas para los damnificados del terremoto de agosto. Las obras arrancarían en febrero de 2027",
       "published": "2026-12-25T16:37:56+00:00"
-    },
-    {
-      "id": "3035f40ac6036bb1",
-      "title": "Tumulto deja 19 personas muertas en Nigeria tras noticia falsa sobre reparto de comida",
-      "link": "https://www.larepublica.co/globoeconomia/tumulto-deja-19-personas-muertas-en-nigeria-tras-noticia-falsa-sobre-reparto-de-comida-4554544",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La policía indicó que los vecinos habían informado de que se había difundido la noticia de un reparto de arroz previsto",
-      "published": "2026-12-25T16:19:31+00:00"
-    },
-    {
-      "id": "17c17c21b651b2d1",
-      "title": "La tasa de interés baja pero el crédito empresarial puede seguir costoso",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdXlNNDkzOUIxakl1NXU0a3RZdk1ZTlg5NzZqQnBaU0pJY3RGM091Wk1vOHZiek1iN2FnYnpYMWVMYnQ3LUJCakc3dW5OR1JMN3VSTUtNOE4zazNpYlI4YU9BSzM5a29BVXJydzc3X2hUVkxTVmNHTTJFbk4yTXdoR2lUWjd4ZWdmSHhxdUxUNWF5NmgtQVdsZ2ZaM1Y5NnRCTGlr?oc=5",
-      "source": "BusinessCol.com",
-      "category": "Banco de la República",
-      "summary": "La tasa de interés baja pero el crédito empresarial puede seguir costoso &nbsp;&nbsp; BusinessCol.com",
-      "published": "2026-12-25T16:16:04+00:00"
-    },
-    {
-      "id": "6de382f02fb1f912",
-      "title": "Inflación en Colombia cerraría 2026 en 6,86 %, por encima de lo proyectado en noviembre",
-      "link": "https://www.valoraanalitik.com/inflacion-en-colombia-cerraria-2026-en-686-por-encima-de-lo-proyectado-en-noviembre/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Luego del repunte de la inflación de noviembre, los analistas ajustaron de nuevo sus proyecciones de fin de año al alza.",
-      "published": "2026-12-25T16:00:00+00:00"
-    },
-    {
-      "id": "7a648b547ef90b77",
-      "title": "Ban100 colocó más de $56.000 millones en titularización de cartera de libranza",
-      "link": "https://www.larepublica.co/finanzas/ban100-coloco-mas-de-56-000-millones-en-titularizacion-de-cartera-de-libranza-4554541",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La transacción forma parte de la estrategia de la entidad para diversificar sus fuentes de financiación y canalizar recursos del mercado de capitales",
-      "published": "2026-12-25T15:09:09+00:00"
-    },
-    {
-      "id": "ed287bc949453674",
-      "title": "Salario mínimo 2027: cuatro efectos clave que tendría el aumento sobre la economía, según experto",
-      "link": "https://www.valoraanalitik.com/salario-minimo-2027-cuatro-efectos-clave-que-tendria-el-aumento-sobre-la-economia-segun-experto/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El principal reto hacia 2027 será impulsar la productividad empresarial para absorber el aumento de los costos laborales sin trasladarlos a los precios finales.",
-      "published": "2026-12-25T15:00:00+00:00"
-    },
-    {
-      "id": "81078d86736d6135",
-      "title": "Eduardo Enrique Dávila Armenta",
-      "link": "https://www.larepublica.co/obituarios/eduardo-enrique-davila-armenta-n-1950-2026-4554537",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El empresario samario estuvo vinculado durante más de cuatro décadas a la dirigencia del equipo de fútbol de Santa Marta, cuya administración asumió en 1982",
-      "published": "2026-12-25T14:29:27+00:00"
-    },
-    {
-      "id": "1a841deb77d224ce",
-      "title": "Exministro venezolano de Industria e Hidrocarburos recibió casa por cárcel",
-      "link": "https://www.larepublica.co/globoeconomia/exministro-venezolano-de-industria-e-hidrocarburos-recibio-casa-por-carcel-4554535",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Tellechea está detenido desde octubre del 2024 por la presunta comisión de graves delitos contra los intereses de la nación",
-      "published": "2026-12-25T14:27:12+00:00"
-    },
-    {
-      "id": "161bcffc75160a42",
-      "title": "Balance de mercados globales en 2026",
-      "link": "https://www.larepublica.co/analisis/camilo-salah-2939294/balance-de-mercados-globales-en-2026-4554532",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El S&amp;P 500 acumula una valorización cercana a 7,8%, mientras el Nasdaq Composite registra un crecimiento de 7,7% y el Dow Jones de 4,3%",
-      "published": "2026-12-25T14:01:56+00:00"
-    },
-    {
-      "id": "3ab59b0977b09036",
-      "title": "Entrevista | Bata relanzará su marca North Star en 2027 y espera un crecimiento de doble dígito en Colombia",
-      "link": "https://www.valoraanalitik.com/entrevista-bata-colombia-crecimiento-2027/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Bata cumplió las aperturas previstas para 2026 y ve un gran potencial en las ciudades intermedias, dijo su gerente general, Gustavo Orozco.",
-      "published": "2026-12-25T14:00:00+00:00"
-    },
-    {
-      "id": "269437d4924eff0e",
-      "title": "China tiene previsto aumentar el gasto el próximo año para impulsar la economía",
-      "link": "https://www.larepublica.co/globoeconomia/china-tiene-previsto-aumentar-el-gasto-el-proximo-ano-para-impulsar-la-economia-4554529",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En el comunicado, el ministerio de Finanzas abogó por una política fiscal \"más proactiva y eficaz\"",
-      "published": "2026-12-25T13:49:30+00:00"
-    },
-    {
-      "id": "cdf45d58c72bcd5c",
-      "title": "Desde esta fecha la inflación en Colombia empezaría a ceder con fuerza, salvo que aumente importante riesgo",
-      "link": "https://www.valoraanalitik.com/desde-esta-fecha-la-inflacion-en-colombia-empezaria-a-ceder-con-fuerza-salvo-que-aumente-importante-riesgo/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Que la inflación en Colombia baje dependerá de que no se materialicen importantes escenarios de riesgo",
-      "published": "2026-12-25T13:00:00+00:00"
-    },
-    {
-      "id": "1ce5e1f3dd660d51",
-      "title": "Trump confirmó que Rubio mantiene conversaciones con Cuba en medio de tensiones",
-      "link": "https://www.larepublica.co/globoeconomia/trump-aseguro-que-cuba-esta-debilitada-y-confirmo-conversaciones-de-marco-rubio-con-la-isla-4554519",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "“Veremos qué pasa con Cuba”, dijo Trump cuando un periodista le preguntó si derrocar al Gobierno cubano era un objetivo",
-      "published": "2026-12-25T12:54:46+00:00"
-    },
-    {
-      "id": "b9981f9955165fc3",
-      "title": "El Papa León da la voz de alarma sobre la inteligencia artificial en su sermón de Navidad",
-      "link": "https://www.larepublica.co/globoeconomia/el-papa-leon-da-la-voz-de-alarma-sobre-la-inteligencia-artificial-en-su-sermon-de-navidad-4554516",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "En su intervención, León lamentó “la tendencia a someter la vida humana a los intereses económicos y a la búsqueda del poder”",
-      "published": "2026-12-25T12:46:27+00:00"
-    },
-    {
-      "id": "c1be6db0e41b6f90",
-      "title": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlplMEpIWTVvR0p6Ni13dktMZVBDX01ocEtLMjM2RTljMFdjVEZLR2llSXJyR2E2UlZEVExTRFN2ZEVwRGxkZnFIMm4wWHpTOW1qOElQRkNEM05mYThEQk9uYUY3ZVpYOW1GdGdWZGFHTUpDVFp0Unk1UmZKMlA2eGJOUDBuY0xyQmh2eF85YXFSNWFnbFVDTWZuLW5WYkFGbl9aUnc3U0o4VGJSczY5OVVZMXNtWTZQelRsNkROdXRXYVBiOWhMS0lMSzFFbkI2ZlRpSkdvbURRaTTSAe8BQVVfeXFMTUNhbF9IYTduXzQwNlpfb1k4U2ZPZDY5ekFPR0l4QUtwTjh5N2I4NlVCSHVaQlRyWDMxM0RYRm95UEhYR3VHcXdKTzhMRDFQdmhIa2Zac08wcmxSQnpGeTNTSkZUSHdFdUt1bTJRcnJPcGczb1dSSlRPVEo3MXktdzg2aGVaZm5TVjh4WGdnQUFEOGpEMUZhNS1CZ2NHSFlSVDl5RDRtRklLSUZ2TGlORW5TcFgtRVZBemNQRlZDbGlQNnhub0NaWnAtOVo4NXhQSk5tRnNpNXlJZy1Tdmd1RG1qVEdtaHVrUVhzdUJfemc?oc=5",
-      "source": "Bloomberg Línea",
-      "category": "Banco de la República",
-      "summary": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028 &nbsp;&nbsp; Bloomberg Línea",
-      "published": "2026-12-25T11:00:00+00:00"
-    },
-    {
-      "id": "63ffdddd01c48ba3",
-      "title": "Lotería de Boyacá Navidad Extramillonaria del 24 de diciembre: premio mayor de $26.000 millones y cómo jugar",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/loteria-de-boyaca-navidad-extramillonaria-del-24-de-diciembre-premio-mayor-de-26-000-millones-y-como-jugar-3611860",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Consulte el número ganador, la serie, los canales de transmisión, el valor del billete y los pasos para cobrar los premios de este extraordinario.",
-      "published": "2026-12-25T05:03:17+00:00"
-    },
-    {
-      "id": "35040d4f8c580793",
-      "title": "La Ley de Rescate tendría un impacto fiscal de $204 billones entre 2027 y 2030",
-      "link": "https://www.larepublica.co/economia/la-ley-de-rescate-tendria-un-impacto-fiscal-de-204-billones-entre-2027-y-2030-4554161",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Renglones como la reducción del Estado, mayores aportes a seguridad social y el IVA serían los que más aportarían a las arcas estatales",
-      "published": "2026-12-25T05:02:57+00:00"
-    },
-    {
-      "id": "130dbda91c8679e0",
-      "title": "Inversiones con beneficios tributarios para reducir el impuesto de renta",
-      "link": "https://www.larepublica.co/finanzas/las-inversiones-que-generan-beneficios-tributarios-4554108",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Entre ellos están los aportes realizados por los trabajadores a los seguros privados de pensiones y a los fondos de pensiones voluntarios y las sumas que personas naturales depositen en las cuentas de Ahorro para el Fomento a la Construc...",
-      "published": "2026-12-25T05:01:55+00:00"
-    },
-    {
-      "id": "8f732fb843231899",
-      "title": "Manzur se despidió desde Barichara",
-      "link": "https://www.larepublica.co/caja-fuerte/manzur-se-despidio-desde-barichara-4554394",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "",
-      "published": "2026-12-25T05:01:34+00:00"
-    },
-    {
-      "id": "53a64455d4ad5b44",
-      "title": "Lotería del Quindío del jueves 24 de diciembre de 2026: resultado, número ganador y premios del sorteo de hoy",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/loteria-del-quindio-del-jueves-24-de-diciembre-de-2026-resultado-numero-ganador-y-premios-del-sorteo-de-hoy-3611859",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La lotería entrega millonarios premios. Compare los números con su billete para ver si ganó.",
-      "published": "2026-12-25T05:01:31+00:00"
-    },
-    {
-      "id": "b839ef46ab56af32",
-      "title": "Los avances compactos, alertas de seguridad y textos generados redefinen la IA",
-      "link": "https://www.larepublica.co/internet-economy/los-avances-compactos-alertas-de-seguridad-y-textos-generados-redefinen-la-ia-4554355",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La seguridad en sistemas autónomos ocupó el segundo foco del encuentro que reunió 7.899 trabajos aceptados sobre 30.709 recibidos",
-      "published": "2026-12-25T05:01:31+00:00"
-    },
-    {
-      "id": "9901edafa5b27f0d",
-      "title": "Conozca los siete factores que pondrán a prueba la economía colombiana en 2027",
-      "link": "https://www.larepublica.co/economia/conozca-los-siete-factores-que-pondran-a-prueba-la-economia-colombiana-en-2027-4554151",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Banco de Bogotá proyecta un crecimiento de 1,5% para 2027 e identifica siete factores que incidirán en la economía, entre ellos el ajuste fiscal, El Niño, la inversión, las tasas de interés y el panorama electoral",
-      "published": "2026-12-25T05:01:10+00:00"
     }
   ]
 }
