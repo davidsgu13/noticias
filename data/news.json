@@ -1,7 +1,259 @@
 {
-  "last_updated_utc": "2026-12-26T23:25:40.043105+00:00",
+  "last_updated_utc": "2026-12-27T16:49:34.030012+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "d02ed091d7760436",
+      "title": "2027, el año de la clase media",
+      "link": "https://www.larepublica.co/analisis/edwin-palma-egea-3515824/2027-el-ano-de-la-clase-media-4554859",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En Colombia, el presidente De la Espriella sancionó el 24 de diciembre la Ley 2646 de 2026, una reforma tributaria disfrazada con el nombre de Ley de Rescate Económico",
+      "published": "2026-12-27T16:37:14+00:00"
+    },
+    {
+      "id": "64e3d565b2cd8b66",
+      "title": "Contratación pública en Colombia: 45 % de las licitaciones tuvo un solo oferente en 2026",
+      "link": "https://www.valoraanalitik.com/contratacion-publica-en-colombia-45-de-las-licitaciones-tuvo-un-solo-oferente-en-2026/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Estas son tres medidas para ampliar la participación empresarial y fortalecer la transparencia en el uso de los recursos públicos.",
+      "published": "2026-12-27T16:00:00+00:00"
+    },
+    {
+      "id": "c95a08501a219aa3",
+      "title": "Gobierno proyecta ahorrar $88.983 millones al año con el desmonte de MinIgualdad",
+      "link": "https://www.larepublica.co/economia/gobierno-proyecta-ahorrar-88-983-millones-al-ano-con-el-desmonte-de-minigualdad-4554848",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El balance se conoció un día después de que el presidente Abelardo de la Espriella anunciara su plan de austeridad",
+      "published": "2026-12-27T15:40:54+00:00"
+    },
+    {
+      "id": "4a3c1f6777a45ce7",
+      "title": "Exministro de Agricultura Rodolfo Zea Navarro, nuevo gerente general de la Sociedad Hidroituango",
+      "link": "https://www.valoraanalitik.com/exministro-agricultura-rodolfo-zea-nuevo-gerente-general-hidroituango/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Zea cuenta con más de 30 años de experiencia en dirección pública y financiera, estructuración de proyectos de infraestructura y gestión de recursos.",
+      "published": "2026-12-27T15:19:00+00:00"
+    },
+    {
+      "id": "61f9b264a18eea80",
+      "title": "Importaciones de acero del sudeste asiático se multiplicaron por 20 en Colombia: ANDI alerta por la industria",
+      "link": "https://www.valoraanalitik.com/importaciones-acero-sudeste-asiatico-andi/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El precio del gas para las siderúrgicas subió 121 % en promedio entre 2024 y 2026. El sector genera cerca de 50.000 empleos directos e indirectos.",
+      "published": "2026-12-27T14:53:43+00:00"
+    },
+    {
+      "id": "ead3276620a9d4d1",
+      "title": "'Si no llueve en abril, será difícil evitar un racionamiento': Andeg advierte que Colombia sigue al filo de la navaja",
+      "link": "https://www.eltiempo.com/economia/sectores/si-no-llueve-en-abril-sera-dificil-evitar-un-racionamiento-andeg-advierte-que-colombia-sigue-al-filo-de-la-navaja-3611553",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Aunque las térmicas han garantizado el servicio de energía, Andeg alerta por la caída en la disponibilidad de carbón y las decisiones de la Creg.",
+      "published": "2026-12-27T14:37:04+00:00"
+    },
+    {
+      "id": "de044a98e74fe8a5",
+      "title": "China concluye investigaciones sobre barreras comerciales con Estados Unidos",
+      "link": "https://www.larepublica.co/globoeconomia/china-concluye-investigaciones-sobre-barreras-comerciales-con-estados-unidos-4554842",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El Ministerio de Comercio dijo en un comunicado que llegó a conclusiones definitivas de conformidad con la ley y que las anunciará a su debido tiempo",
+      "published": "2026-12-27T14:29:48+00:00"
+    },
+    {
+      "id": "c79d0128a12ad7ee",
+      "title": "Lluvias ya dejan 17 muertos y obligan a suspender las operaciones de Petroecuador",
+      "link": "https://www.larepublica.co/globoeconomia/lluvias-ya-dejan-17-muertos-y-obligan-a-suspender-las-operaciones-de-petroecuador-4554680",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El Gobierno declaró a mediados de diciembre una emergencia nacional de 90 días por sus efectos, que han causado decenas de muertes y afectado a cientos de miles de personas",
+      "published": "2026-12-27T14:25:47+00:00"
+    },
+    {
+      "id": "63b2a20de2bf2f5a",
+      "title": "El exministro Rodolfo Enrique Zea fue nombrado como el nuevo gerente de Hidroituango",
+      "link": "https://www.larepublica.co/empresas/el-exministro-rodolfo-enrique-zea-navarro-es-el-nuevo-gerente-de-hidroituango-4554827",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La compañía también reconoció que Zea recibe varios retos en su administración, que incluyen garantizar la sostenibilidad financiera de la sociedad, afianzar el gobierno corporativo, velar por los intereses de sus accionistas",
+      "published": "2026-12-27T14:11:40+00:00"
+    },
+    {
+      "id": "c52d2ac3fa13cb02",
+      "title": "Qué son y cómo funcionan las 33 CAR que el Gobierno de De la Espriella busca eliminar",
+      "link": "https://www.larepublica.co/economia/que-son-y-como-funcionan-las-33-car-que-el-gobierno-de-de-la-espriella-busca-eliminar-4554822",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Las autoridades ambientales regionales tienen autonomía administrativa y financiera; además reciben recursos del impuesto predial",
+      "published": "2026-12-27T14:06:13+00:00"
+    },
+    {
+      "id": "4c62473946327706",
+      "title": "Serbia elige presidente en elecciones ensombrecidas por explosión en fábrica de municiones",
+      "link": "https://www.larepublica.co/globoeconomia/serbia-elige-presidente-en-elecciones-ensombrecidas-por-letal-explosion-en-fabrica-de-municiones-4554828",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Las urnas cerrarán a las 20:00 hora local, 19:00 GMT, y se espera que los primeros resultados preliminares se den a conocer después de las 21:00 horas",
+      "published": "2026-12-27T13:59:50+00:00"
+    },
+    {
+      "id": "ea863e87de763f74",
+      "title": "‘Hay que equilibrar la cancha para la producción nacional de calzado’: William Parrado, presidente de Acicam",
+      "link": "https://www.eltiempo.com/economia/empresas/hay-que-equilibrar-la-cancha-para-la-produccion-nacional-de-calzado-william-parrado-presidente-de-acicam-3612090",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Gremio pide que los incluyan en beneficios del acuerdo con EE. UU. y alerta sobre el contrabando, las plataformas extranjeras y los costos laborales.",
+      "published": "2026-12-27T11:35:36+00:00"
+    },
+    {
+      "id": "8a1edc555c00e322",
+      "title": "Estos son los alimentos en Colombia que más subirían de precio el año entrante",
+      "link": "https://www.valoraanalitik.com/estos-son-los-alimentos-en-colombia-que-mas-subirian-de-precio-el-ano-entrante/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "El precio de los alimentos en Colombia para el 2027 estará condicionado por la fuerte ola de calor",
+      "published": "2026-12-27T11:30:00+00:00"
+    },
+    {
+      "id": "476583850e4b0f65",
+      "title": "Después de los impuestos de la reforma tributaria, la difícil tarea de poner a dieta al Estado colombiano",
+      "link": "https://www.eltiempo.com/economia/sectores/despues-de-los-impuestos-de-la-reforma-tributaria-la-dificil-tarea-de-poner-a-dieta-al-estado-colombiano-3612021",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Expertos plantean revisar ministerios, subsidios y fondos que administran millonarios recursos.",
+      "published": "2026-12-27T11:30:00+00:00"
+    },
+    {
+      "id": "63baad14fc7c9dae",
+      "title": "Baloto y Baloto Revancha: conozca aquí los resultados del último sorteo del sábado 26 de diciembre",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/baloto-y-baloto-revancha-conozca-aqui-los-resultados-del-ultimo-sorteo-del-sabado-26-de-diciembre-3612080",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Usted podría ser uno de los felices ganadores de la noche. Consulte abajo los números premiados.",
+      "published": "2026-12-27T10:56:58+00:00"
+    },
+    {
+      "id": "2ee1ed1e7747ee3c",
+      "title": "Lotería de Boyacá y del Cauca: conozca los números ganadores del sábado 26 de diciembre de 2026",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/loteria-de-boyaca-y-del-cauca-conozca-los-numeros-ganadores-del-sabado-26-de-diciembre-de-3612079",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Esta noche se conocieron los resultados de las loterías más destacadas del país. Consulte aquí si fue uno de los afortunados del fin de semana.",
+      "published": "2026-12-27T10:51:18+00:00"
+    },
+    {
+      "id": "f528d1dda916e5d6",
+      "title": "La inteligencia artificial puede sumarle 5,1 % al PIB de América Latina: el papel que puede tener en incremento de salarios y de la economía regional",
+      "link": "https://www.eltiempo.com/economia/la-inteligencia-artificial-puede-sumarle-5-1-al-pib-de-america-latina-el-papel-que-puede-tener-en-incremento-de-salarios-y-de-la-economia-regional-3611296",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Las estimaciones del BID para 13 países incluyen a Colombia, que quedaría por encima del promedio, y muestran qué pasaría con los salarios.",
+      "published": "2026-12-27T10:01:00+00:00"
+    },
+    {
+      "id": "edc1f43876de6eec",
+      "title": "Colombia se ubicó entre los 50 destinos más atractivos del mundo para los nómadas digitales",
+      "link": "https://www.larepublica.co/globoeconomia/colombia-esta-entre-los-50-paises-mas-atractivos-para-nomadas-digitales-en-el-mundo-4554612",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El país con mejor desempeño dentro de Sudamérica es Uruguay, con buenas calificaciones en calidad de vida, optimización fiscal y trámites para ciudadanía y movilidad",
+      "published": "2026-12-27T05:02:51+00:00"
+    },
+    {
+      "id": "60c7cf07e22a9dc7",
+      "title": "Los dos países más poblados del mundo también lideran en ejercicio",
+      "link": "https://www.larepublica.co/ocio/los-dos-paises-mas-poblados-del-mundo-tambien-lideran-el-ranking-de-ejercicio-frecuente-4554703",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Según análisis globales de la OMS, 31% de la población adulta mundial, no cumple con los niveles recomendados de actividad física, al menos 150 minutos semanales de actividad aeróbica moderada o 75 minutos vigorosa",
+      "published": "2026-12-27T05:02:01+00:00"
+    },
+    {
+      "id": "84a00dc5dd7fd62a",
+      "title": "Vehículos camperizados llevan el lujo con modelos que superan US$1 millón",
+      "link": "https://www.larepublica.co/ocio/vehiculos-camperizados-llevan-el-lujo-al-extremo-con-modelos-que-superan-us-1-millon-4554789",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Autobuses transformados en viviendas con cerveza de barril, gigantescos todoterrenos capaces de atravesar terrenos extremos",
+      "published": "2026-12-27T05:01:58+00:00"
+    },
+    {
+      "id": "0b6234b97af890d0",
+      "title": "Bad Bunny, Shakira y Karol G lideraron las giras latinas más rentables de 2026",
+      "link": "https://www.larepublica.co/ocio/bad-bunny-shakira-y-karol-g-lideraron-las-giras-latinas-mas-rentables-de-2026-4554768",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El primer lugar lo ocupó Bad Bunny, cuyo nombre de pila es Benito Antonio Martínez Ocasio. El artista puertorriqueño, nacido en 1994, construyó un imperio en la industria de la música urbana",
+      "published": "2026-12-27T05:01:48+00:00"
+    },
+    {
+      "id": "00600ad95dcdae83",
+      "title": "Esto es lo que le costaría llenar el morral con la lista básica de útiles",
+      "link": "https://www.larepublica.co/consumo/esto-es-lo-que-le-costaria-llenar-el-morral-con-la-lista-basica-de-utiles-escolares-en-2027-4554771",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El mayor peso en la factura recae sobre los cuadernos cosidos de 100 hojas, pues las 12 unidades típicas del listado concentran más de la mitad de todo el gasto",
+      "published": "2026-12-27T05:01:46+00:00"
+    },
+    {
+      "id": "087c541505e10c81",
+      "title": "Japón, Reino Unido e Irlanda lideran el ranking mundial de consumo frecuente de alcohol",
+      "link": "https://www.larepublica.co/globoeconomia/japon-reino-unido-e-irlanda-lideran-el-ranking-mundial-de-consumo-frecuente-de-alcohol-4554585",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Según la Organización Mundial de la Salud, en el mundo se mueve un consumo de 5,5 litros de alcohol puro por persona al año, que entre los más bebedores puede ascender a 27 gramos de alcohol puro diarios",
+      "published": "2026-12-27T05:01:35+00:00"
+    },
+    {
+      "id": "f95d27ed2f5b79e0",
+      "title": "En el mundo, 37,8% de los internautas pide domicilios una vez al mes",
+      "link": "https://www.larepublica.co/globoeconomia/en-el-mundo-37-8-de-los-internautas-pide-comida-a-domicilio-al-menos-una-vez-al-mes-4554786",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El indicador mide la proporción de internautas mayores de 16 años que utiliza plataformas digitales para solicitar domicilios al menos una vez al mes",
+      "published": "2026-12-27T05:01:27+00:00"
+    },
+    {
+      "id": "479b89300b855d4f",
+      "title": "Conozca cuáles son los países que lideran el consumo mundial de café",
+      "link": "https://www.larepublica.co/globoeconomia/conozca-cuales-son-los-paises-que-lideran-el-consumo-mundial-de-cafe-4554782",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El mercado estadounidense encabeza la demanda global con 25,5 millones de costales en el periodo 2025/26, según cifras del Usda",
+      "published": "2026-12-27T05:01:23+00:00"
+    },
+    {
+      "id": "03332e86a8a4a6a6",
+      "title": "Estos son los cinco países en los que puede vacacionar con US$20 diarios",
+      "link": "https://www.larepublica.co/ocio/estos-son-los-cinco-paises-en-los-que-puede-vacacionar-con-us-20-diarios-o-menos-4554775",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En el primer puesto aparece Laos, un rincón tranquilo del Sudeste Asiático que enamora a los viajeros por sus templos dorados en Luang Prabang",
+      "published": "2026-12-27T05:01:22+00:00"
+    },
+    {
+      "id": "aec545ffc9a93b2d",
+      "title": "La seguridad energética es un propósito de país",
+      "link": "https://www.eltiempo.com/economia/sectores/la-seguridad-energetica-es-un-proposito-de-pais-3611901",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Mientras el Gobierno se anticipa y toma decisiones ante El Niño, el llamado es a que los colombianos contribuyan ahorrando energía desde sus casas.",
+      "published": "2026-12-27T05:01:00+00:00"
+    },
+    {
+      "id": "bab516a44e503918",
+      "title": "Retos y más retos en el ámbito económico para 2027 / Análisis de Ricardo Ávila",
+      "link": "https://www.eltiempo.com/economia/retos-y-mas-retos-en-el-ambito-economico-para-2027-analisis-de-ricardo-avila-3611502",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "Aunque las expectativas sobre 2027 en el plano internacional tienden a ser más favorables, Colombia se enfrenta a un año de muchas complejidades.",
+      "published": "2026-12-27T04:25:00+00:00"
+    },
     {
       "id": "7fe806d5deb6b111",
       "title": "Black Friday impulsó el comercio en noviembre, pero el consumo siguió moderado",
@@ -111,8 +363,8 @@
       "published": "2026-12-26T18:43:47+00:00"
     },
     {
-      "id": "5929aaa7ac4cc42d",
-      "title": "Robotica e inteligencia artificial: las nuevas apuestas de la industria del bienestar",
+      "id": "e25330ea6162efc9",
+      "title": "Robótica e inteligencia artificial: las nuevas apuestas de la industria del bienestar",
       "link": "https://www.valoraanalitik.com/las-nuevas-apuestas-de-la-industria-del-bienestar/",
       "source": "Valora Analitik",
       "category": "fuente directa",
@@ -136,6 +388,15 @@
       "category": "fuente directa",
       "summary": "Según el más reciente informe ejecutivo del Sistema Interconectado Nacional publicado por el regulador del mercado, XM, el 25 de diciembre de este año necesitó 207,18 GWh de electricidad",
       "published": "2026-12-26T18:04:47+00:00"
+    },
+    {
+      "id": "5e386df5cc04c7b7",
+      "title": "Llamada entre presidentes De la Espriella y Trump de fin de año: “Es un excelente momento” bilateral",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNS1ljQTlWZXZ5NHRaNG1lTm4yUV9sUmJWVWRsOFdiQ2xJV1hXSEFIWlBQUHg0bDZtbWVjN3VaOTlLUi1RUXBQaUN4bDBaYnhPelU5MGxTZDhjTlNaTkVCb2hrVk5LaDFIMDZkQkdjV2tyZW9adHkwTTUzcVRPQ0k0NG00TDczMWpqTlR6LWhtdGVhcXprY040czFpZTR3YURSbHVBUThsM0NxOWJYRzU1bmQtU0NxUmZPM0h2QXp3TFdvQXBaT1F3bjF0Y0JaX1oweEdjaU5vYUVNQdIB9AFBVV95cUxNc1B3YnZudWd1Um9XZUxYdkpDRHpMQ3FjS01pcjlhdmkyNm92cUREQkJDRHFURjQ1QkRMdFhMQ0JmZkEyckNxeVJvUnVSVnZwX0JVcVhMYVM2R2N3aGlHZ2ludWtzQWJ5M05JaGR3QUtRVnF2T2szZ1duWmlPdW5PalBNelAzU2lhdUJCaGprSHF6QXVhRWE1cG5rbnptRHMzLUxpT2pKQVF0NjNtaFVJNGdLQ1BHWDhmU1czRWw2SUphSlZEWDlvQl9YOU51TVFhZFM1WWlzcW1JOUswR0g5X3NqMDJiNWY3RjZJZUs3Ulkza21x?oc=5",
+      "source": "Infobae",
+      "category": "Mercado y bolsa (BVC)",
+      "summary": "Llamada entre presidentes De la Espriella y Trump de fin de año: “Es un excelente momento” bilateral &nbsp;&nbsp; Infobae",
+      "published": "2026-12-26T17:54:08+00:00"
     },
     {
       "id": "9a1a6fa4be877497",
@@ -210,6 +471,15 @@
       "published": "2026-12-26T16:00:00+00:00"
     },
     {
+      "id": "71a99dd29546da30",
+      "title": "Capitalización bursátil de Enka de Colombia S. A.: BVC:ENKA",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1raHg4akQtbjZvbWpFNGVoWksyQk5jVV9QNDQ0VGQzUjRYbWhHbnAyUEVwY2oya3FTWUVTcnFHYXVuUXRMcjc3OTBfWGtEUW5Cc19scHpubE45SG96NFdvamhTMHdyUVZkaFB0bHhOSUg3eFpx?oc=5",
+      "source": "TradingView",
+      "category": "Mercado y bolsa (BVC)",
+      "summary": "Capitalización bursátil de Enka de Colombia S. A.: BVC:ENKA &nbsp;&nbsp; TradingView",
+      "published": "2026-12-26T15:53:24+00:00"
+    },
+    {
       "id": "031828231a893e72",
       "title": "Ley de Rescate Económico podría sumar hasta 0,70 puntos a la inflación del próximo año",
       "link": "https://www.larepublica.co/economia/ley-de-rescate-economico-podria-sumar-hasta-0-70-puntos-a-la-inflacion-de-2027-4554679",
@@ -271,276 +541,6 @@
       "category": "fuente directa",
       "summary": "La prohibición abarcará tanto el patrocinio como la publicidad física, impidiendo a las firmas sin licencia mostrar sus marcas en las equipaciones",
       "published": "2026-12-26T13:53:16+00:00"
-    },
-    {
-      "id": "8c161e64698ce805",
-      "title": "EE.UU. restringió por 24 horas el tráfico aéreo hacia Miami en medio de tensiones con Cuba",
-      "link": "https://www.larepublica.co/globoeconomia/estados-unidos-restringio-por-24-horas-el-trafico-aereo-hacia-miami-en-medio-de-tensiones-con-cuba-4554663",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La medida de la Administración Federal de Aviación obliga a modificar las rutas de algunos vuelos internacionales y coincide con el despliegue de aeronaves militares en Floridaa",
-      "published": "2026-12-26T13:42:42+00:00"
-    },
-    {
-      "id": "6f5dd7219cca33e3",
-      "title": "Esta es una guía de películas de Clint Eastwood que están disponibles hoy en streaming",
-      "link": "https://www.larepublica.co/ocio/las-peliculas-de-clint-eastwood-que-puede-ver-hoy-streaming-4554654",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Esta semana murió el legendario actor y director estadounidense dejando un inmenso legado de películas inolvidables y cuatro premios Oscar. Varios de estos títulos se pueden encontrar y disfrutar en plataformas de streaming",
-      "published": "2026-12-26T13:41:03+00:00"
-    },
-    {
-      "id": "3fd78c3f983badd8",
-      "title": "Que piedra",
-      "link": "https://www.larepublica.co/analisis/ramiro-santa-513971/que-piedra-4554655",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Pocas veces nos detenemos a pensar en el precio que pagamos por estas reacciones, tanto en nuestra salud como en nuestra tranquilidad",
-      "published": "2026-12-26T13:36:28+00:00"
-    },
-    {
-      "id": "ec7b83ac2e26a72e",
-      "title": "China amenaza con represalias si EE.UU. promulga su ley de control de exportaciones",
-      "link": "https://www.larepublica.co/globoeconomia/china-amenaza-con-represalias-si-eeuu-promulga-su-ley-de-control-de-exportaciones-4554651",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El comunicado se emitió en respuesta a una pregunta sobre las declaraciones del presidente estadounidense, Donald Trump",
-      "published": "2026-12-26T13:28:03+00:00"
-    },
-    {
-      "id": "5402e960bf601001",
-      "title": "Colombia enfrentaría una reducción más lenta de la inflación en 2027 por nuevos riesgos económicos",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRkIydTlkcTN1T29fODNCSzQyNlVMYkNVaklqNVFuZkZGYzJEMGJ4LV9qTGdSc05nMXpwYWdwN25QYUFucUVDcE13SnI4WXRPQUROSWp5a3Y4LTI5dEJZSjFVUVI1bzlyd1FwUi1kVDlrR1RIaTBTd1cwRFJJbnctSXByTmVOdnRGQmtSOThEY0F0VG1LY2kxYdIBmAFBVV95cUxOV3dQZDNkQ2QyM3NSNzhRVHVSRUpMSEFzejE0SktKdTl0aXBmbVJ2a3Q2R0ZlaTVHZVoyVzdvbk1lOWxmN2psUG00WnRNazY1M2NnaWtFajJGd3pObGhKUklJUDJJQVYxMEI5TXhyMEw1Yk84M1JTYktWQzFmSlZYbjRsY0tnM3J5X0prVE5Ccms2ZEdHS2xhag?oc=5",
-      "source": "La FM",
-      "category": "Banco de la República",
-      "summary": "Colombia enfrentaría una reducción más lenta de la inflación en 2027 por nuevos riesgos económicos &nbsp;&nbsp; La FM",
-      "published": "2026-12-26T11:43:08+00:00"
-    },
-    {
-      "id": "87209c37dc31e372",
-      "title": "2026: un año que puso a prueba a la construcción y a las copropiedades",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/2026-un-ano-que-puso-a-prueba-a-la-construccion-y-a-las-copropiedades-3611967",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La abogada Nora Pabón Gómez responde dudas e inquietudes de los lectores sobre temas de propiedad horizontal.",
-      "published": "2026-12-26T11:25:15+00:00"
-    },
-    {
-      "id": "5f37e3cbd57701cb",
-      "title": "Las claves para cuidar y proteger la pintura de su carro",
-      "link": "https://www.eltiempo.com/economia/sectores/las-claves-para-cuidar-y-proteger-la-pintura-de-su-carro-3611923",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Su duración promedio es de ocho a diez años. La exposición a la lluvia y otros agentes hace necesarios tratamientos al menos una vez al año.",
-      "published": "2026-12-26T05:01:00+00:00"
-    },
-    {
-      "id": "d05e6f23e316c219",
-      "title": "XM busca con urgencia más energía para evitar un racionamiento durante la etapa crítica de El Niño",
-      "link": "https://www.eltiempo.com/economia/sectores/xm-lanza-llamado-urgente-para-sumar-mas-energia-y-evitar-un-racionamiento-durante-etapa-critica-de-el-nino-3611932",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La entidad aseguró que cada megavatio que entra al sistema eléctrico cuenta para fortalecer la seguridad energética del país.",
-      "published": "2026-12-25T22:13:13+00:00"
-    },
-    {
-      "id": "04a81675d0c0db8c",
-      "title": "Nuevos impuestos comenzarán a regir desde enero de 2027 y este será su calendario",
-      "link": "https://www.larepublica.co/economia/nuevos-impuestos-comenzaran-a-regir-desde-enero-de-2027-y-este-sera-su-calendario-4554628",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La Ley 2646 de 2026 fue sancionada el 24 de diciembre y establece fechas distintas para la entrada en vigor de sus medidas",
-      "published": "2026-12-25T22:10:37+00:00"
-    },
-    {
-      "id": "34cf4977e15e6713",
-      "title": "Scania invierte más de $20.000 millones en Colombia con entrega de 12 buses doble piso a Coomotor",
-      "link": "https://www.valoraanalitik.com/scania-invierte-mas-de-20-000-millones-en-colombia-con-entrega-de-12-buses-doble-piso-a-coomotor/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La integración técnica del proyecto se realizó con los equipos de ingeniería de Scania y Marcopolo en Brasil.",
-      "published": "2026-12-25T22:00:00+00:00"
-    },
-    {
-      "id": "3c140564643fc2c6",
-      "title": "Banco Caja Social y Colmena fueron víctimas de ciberataque: 'El incidente incluyó acceso no autorizado a bases que contenían algunos datos'",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/banco-caja-social-y-colmena-fueron-victimas-de-ciberataque-el-incidente-incluyo-acceso-no-autorizado-a-bases-que-contenian-algunos-datos-3611911",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La entidad aclaró que ni la operación, credenciales ni claves de los usuarios resultaron comprometidos.",
-      "published": "2026-12-25T21:03:15+00:00"
-    },
-    {
-      "id": "36429163ee898ad7",
-      "title": "CAF y Findeter firman crédito por US$ 50 millones para impulsar proyectos estratégicos en las regiones de Colombia",
-      "link": "https://www.eltiempo.com/economia/sectores/caf-y-findeter-firman-credito-por-us-50-millones-para-impulsar-proyectos-estrategicos-en-las-regiones-de-colombia-3611917",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Los recursos se destinarán a iniciativas de acción climática y sectores como salud, energía, educación y vivienda de interés social.",
-      "published": "2026-12-25T21:03:13+00:00"
-    },
-    {
-      "id": "fdbe8bf75cde60ce",
-      "title": "Ikea alerta por filtración de datos de clientes tras ciberataque a proveedor externo",
-      "link": "https://www.larepublica.co/globoeconomia/ikea-alerta-por-filtracion-de-datos-de-clientes-tras-ciberataque-a-proveedor-externo-4554614",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La información comprometida podría incluir nombres, correos electrónicos y detalles de compras realizadas en 2024 o años anteriores",
-      "published": "2026-12-25T21:01:07+00:00"
-    },
-    {
-      "id": "76b9d87b84733a78",
-      "title": "Luis Díaz fortalece su proyecto social en La Guajira con una cancha que beneficiará a más de 2.000 personas",
-      "link": "https://www.valoraanalitik.com/luis-diaz-fortalece-su-proyecto-social-en-la-guajira-con-una-cancha-que-beneficiara-a-mas-de-2-000-personas/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "PepsiCo entregó oficialmente una cancha de fútbol a la Fundación Luis Díaz en Barrancas, como parte de su programa Estadios del Barrio.",
-      "published": "2026-12-25T21:00:00+00:00"
-    },
-    {
-      "id": "d84cf8d674b16faf",
-      "title": "Altos costos de endeudamiento e inflación encabezan los riesgos económicos para 2027",
-      "link": "https://www.larepublica.co/globoeconomia/altos-costos-de-endeudamiento-e-inflacion-encabezan-los-riesgos-economicos-para-2027-4554586",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Los conflictos internacionales, la volatilidad energética y los efectos del fenómeno de El Niño también figuran entre las principales amenazas",
-      "published": "2026-12-25T20:18:09+00:00"
-    },
-    {
-      "id": "6991d57e93bb2af5",
-      "title": "Cuba activa preparativos militares en Guantánamo por aumento de tensión con EE.UU.",
-      "link": "https://www.larepublica.co/globoeconomia/cuba-activa-preparativos-militares-en-guantanamo-por-aumento-de-tension-con-ee-uu-4554613",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La incertidumbre se ha intensificado tras los recientes anuncios de Estados Unidos sobre el envío de infantes de marina a la base de Guantánamo",
-      "published": "2026-12-25T20:13:51+00:00"
-    },
-    {
-      "id": "d69c0c9e6bd978e8",
-      "title": "Empresa colombiana de casi 90 años llegó a una de las pasarelas más importantes de París: así será su plan de expansión para 2027",
-      "link": "https://www.valoraanalitik.com/empresa-colombiana-de-casi-90-anos-llego-a-una-de-las-pasarelas-mas-importantes-de-paris-plan-de-expansion-para-2027/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La tradicional empresa de calzado prepara nuevos movimientos para crecer en Colombia, generar empleo y llevar su experiencia a otros escenarios.",
-      "published": "2026-12-25T20:00:00+00:00"
-    },
-    {
-      "id": "b38a5528fa72ea80",
-      "title": "Perú aprueba medidas económicas para enfrentar El Niño hasta diciembre de 2027",
-      "link": "https://www.larepublica.co/globoeconomia/peru-aprueba-medidas-economicas-para-enfrentar-el-nino-hasta-diciembre-de-2027-4554608",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El Decreto autoriza el despliegue de equipos del Ejército, bonos de alquiler para damnificados y medidas excepcionales para los servicios de agua",
-      "published": "2026-12-25T19:33:59+00:00"
-    },
-    {
-      "id": "496419e48375133f",
-      "title": "Incendio forestal en Sopó está casi controlado; gobernador de Cundinamarca declara calamidad pública por El Niño",
-      "link": "https://www.valoraanalitik.com/incendio-forestal-en-sopo-esta-casi-controlado-gobernador-de-cundinamarca-declara-calamidad-publica-por-el-nino/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "En lo corrido de 2026 van 962 incendios forestales en 93 municipios, con más de 3.500 hectáreas afectadas.",
-      "published": "2026-12-25T19:30:00+00:00"
-    },
-    {
-      "id": "6bb49ec52db96ce2",
-      "title": "Gobierno destinará $295.202 millones para mejorar afectaciones por el terremoto",
-      "link": "https://www.larepublica.co/economia/gobierno-destinara-295-202-millones-para-mejorar-viviendas-afectadas-por-el-terremoto-de-agosto-4554607",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "A través de la Resolución 1075 del 24 de diciembre de 2026, el Fondo Nacional de Vivienda, Fonvivienda, estableció los recursos disponibles",
-      "published": "2026-12-25T19:23:32+00:00"
-    },
-    {
-      "id": "b4788ae508c6d823",
-      "title": "El río Paraguay alcanza nivel histórico en Asunción e intensas lluvias dejan 28 fallecidos",
-      "link": "https://www.larepublica.co/globoeconomia/el-rio-paraguay-alcanza-nivel-historico-en-asuncion-e-intensas-lluvias-dejan-28-fallecidos-4554595",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "",
-      "published": "2026-12-25T19:13:54+00:00"
-    },
-    {
-      "id": "758011b6e38b374d",
-      "title": "Nivel de los embalses de Chingaza cayó más de seis puntos porcentuales en 15 días",
-      "link": "https://www.larepublica.co/economia/nivel-de-los-embalses-de-chingaza-cayo-mas-de-seis-puntos-porcentuales-en-15-dias-4554569",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Siete de los ocho embalses monitoreados por la CAR registraron una tendencia descendente. Tominé y Chuza presentan los menores niveles de almacenamiento, con 56,12% y 59,85%, respectivamente",
-      "published": "2026-12-25T19:07:16+00:00"
-    },
-    {
-      "id": "7dfaeaff563261b3",
-      "title": "Bogotá se vuelve más exigente para aprobar construcción de edificios de gran altura",
-      "link": "https://www.valoraanalitik.com/bogota-se-vuelve-mas-exigente-para-aprobar-construccion-de-edificios-de-gran-altura/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La Secretaría Distrital de Planeación actualizó un anexo del Plan de Ordenamiento Territorial (POT) en pro de una mejor integración arquitectónica.",
-      "published": "2026-12-25T19:00:00+00:00"
-    },
-    {
-      "id": "ced256f32bba80cb",
-      "title": "Assist Card negocia alianzas con el sector financiero y el retail para acelerar expansión",
-      "link": "https://www.larepublica.co/globoeconomia/assist-card-negocia-alianzas-con-el-sector-financiero-y-el-retail-para-acelerar-expansion-4554581",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La compañía, que prevé cerrar 2026 con un crecimiento en torno a 20% respecto del ejercicio anterior y asegura concentrar 60% del mercado local",
-      "published": "2026-12-25T18:51:35+00:00"
-    },
-    {
-      "id": "e981a7357d452802",
-      "title": "Exministro de Bolsonaro enfrenta acusación por presunto fraude con criptomonedas",
-      "link": "https://www.larepublica.co/globoeconomia/exministro-de-bolsonaro-enfrenta-acusacion-por-presunto-fraude-con-criptomonedas-4554576",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La Policía Federal dijo en un comunicado el miércoles que había acusado formalmente a 15 personas de ofrecer valores de manera irregular",
-      "published": "2026-12-25T18:23:11+00:00"
-    },
-    {
-      "id": "2411819ebc6f50b8",
-      "title": "Tras hackeo, Banco Caja Social y Colmena Seguros revelan acciones para proteger información de clientes",
-      "link": "https://www.valoraanalitik.com/tras-hackeo-banco-caja-social-y-colmena-seguros-revelan-acciones-para-proteger-informacion-de-clientes/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Un acceso no autorizado a bases de datos de clientes activó los protocolos de seguridad y contingencia de las entidades.",
-      "published": "2026-12-25T18:04:43+00:00"
-    },
-    {
-      "id": "439fca50b16ad40c",
-      "title": "Banco Caja Social y Colmena Seguros reportaron un incidente de ciberseguridad",
-      "link": "https://www.larepublica.co/finanzas/banco-caja-social-y-colmena-seguros-reportaron-un-incidente-de-ciberseguridad-4554549",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "A pesar de la situación, la organización confirmó que las claves, credenciales de los usuarios y la operación habitual de las entidades no sufrieron alteraciones",
-      "published": "2026-12-25T17:57:07+00:00"
-    },
-    {
-      "id": "aa305c71df85ae7a",
-      "title": "GEB destacó que tribunal reconoció incumplimientos de Guatemala pese a fallo adverso",
-      "link": "https://www.larepublica.co/empresas/geb-destaco-que-tribunal-reconocio-incumplimientos-de-guatemala-pese-a-fallo-adverso-4554558",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Grupo Energía Bogotá y su filial Trecsa evalúan las acciones legales que podrían emprender tras conocer el fallo del tribunal internacional de arbitraje",
-      "published": "2026-12-25T17:11:28+00:00"
-    },
-    {
-      "id": "cd72b5234cbf30cd",
-      "title": "Cacharrería Mundial busca llegar a 12.000 ferreterías en Colombia para 2028",
-      "link": "https://www.valoraanalitik.com/el-plan-de-expansion-de-cacharreria-mundial-para-2028/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La compañía proyecta ampliar su presencia con un modelo de atención que integra la gestión comercial con herramientas de IA.",
-      "published": "2026-12-25T17:00:00+00:00"
-    },
-    {
-      "id": "462f83d00fa4f82e",
-      "title": "Hidroituango aportará $20.000 millones para reconstruir viviendas afectadas por sismo",
-      "link": "https://www.larepublica.co/empresas/hidroituango-financiara-un-tercio-de-un-proyecto-de-vivienda-rural-por-60-000-millones-4554548",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Grupo Argos estará a cargo de la construcción de cerca de 200 casas para los damnificados del terremoto de agosto. Las obras arrancarían en febrero de 2027",
-      "published": "2026-12-25T16:37:56+00:00"
     }
   ]
 }
