@@ -1,7 +1,304 @@
 {
-  "last_updated_utc": "2027-01-01T01:14:06.028372+00:00",
+  "last_updated_utc": "2027-01-01T17:57:43.653431+00:00",
   "count": 60,
   "items": [
+    {
+      "id": "6a9fe6a13eb93fcb",
+      "title": "México inicia 2027 con una reducción de dos horas en la jornada laboral",
+      "link": "https://www.larepublica.co/globoeconomia/mexico-inicia-2027-con-una-reduccion-de-dos-horas-en-la-jornada-laboral-4557645",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El país aplicará una reducción anual de dos horas hasra 2030 hasta llegar a una meta de 40 horas semanales",
+      "published": "2027-01-01T17:39:21+00:00"
+    },
+    {
+      "id": "a83101f03764ea23",
+      "title": "Colpensiones recibirá billonaria tranferencia para mesadas de quienes vienen de las AFP",
+      "link": "https://www.larepublica.co/economia/colpensiones-recibira-billonaria-tranferencia-para-mesadas-de-quienes-vienen-de-las-afp-4557635",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Colpensiones deberá informar cuáles de los trasladados ya cobran pensión para que los fondos transfieran los recursos",
+      "published": "2027-01-01T17:27:25+00:00"
+    },
+    {
+      "id": "f7b5a26f70ff35a1",
+      "title": "María del Rosario ‘la Nena’ Arrázola",
+      "link": "https://www.larepublica.co/obituarios/maria-del-rosario-la-nena-arrazola-n-1966-2027-4557638",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En Noticias RCN se desempeñó como periodista de investigaciones y realizó cubrimientos desde el Caguán y Santa Fe de Ralito",
+      "published": "2027-01-01T17:20:01+00:00"
+    },
+    {
+      "id": "87f04fb00dc41adc",
+      "title": "Colombia matriculó 358.795 vehículos nuevos en 2026 y superó el récord histórico que mantenía desde 2011",
+      "link": "https://www.eltiempo.com/economia/sectores/colombia-matriculo-358-795-vehiculos-nuevos-en-2026-y-supero-el-record-historico-que-mantenia-desde-3613131",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "El registro anual creció 41,1 por ciento y superó en cerca de 25.000 unidades el récord logrado en 2011. colombiano",
+      "published": "2027-01-01T17:17:41+00:00"
+    },
+    {
+      "id": "e0d7d11e287a7e09",
+      "title": "Milei abrió el año electoral con una promesa económica y elogios a Rosenblat",
+      "link": "https://www.larepublica.co/globoeconomia/milei-abrio-el-ano-electoral-con-una-promesa-economica-y-elogios-a-rosenblat-4557634",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El mandatario hizo un balance de sus tres años de gestión, trazó sus expectativas para las elecciones de octubre y dejó una serie de definiciones que excedieron el plano económico",
+      "published": "2027-01-01T17:07:07+00:00"
+    },
+    {
+      "id": "5189271c08160e4c",
+      "title": "En 2026 Colombia alcanzó la venta más alta de carros nuevos en su historia",
+      "link": "https://www.valoraanalitik.com/colombia-alcanzo-record-historico-en-venta-de-carros-nuevos-se-matricularon-358-795-vehiculos/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "La venta de carros nuevos en Colombia creció un 41,1 % durante 2026, con 358.795 matrículas que marcaron un nuevo récord para el sector automotor.",
+      "published": "2027-01-01T16:53:00+00:00"
+    },
+    {
+      "id": "475a623a66ff5969",
+      "title": "Las tarifas eléctricas bajarán 4,6% en promedio desde este año en Chile",
+      "link": "https://www.larepublica.co/globoeconomia/las-tarifas-electricas-bajaran-4-6-en-promedio-desde-este-ano-en-chile-4557622",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "La incorporación de los costos de transmisión al cálculo tarifario elevó de 4,4% a 4,6% la disminución promedio proyectada a nivel nacional para los clientes residenciales",
+      "published": "2027-01-01T16:47:50+00:00"
+    },
+    {
+      "id": "2f6149356dc45f5e",
+      "title": "Trump descarta ataques inminentes contra Irán en medio de nuevas tensiones",
+      "link": "https://www.larepublica.co/globoeconomia/trump-descarta-ataques-inminentes-contra-iran-en-medio-de-nuevas-tensiones-en-oriente-medio-4557621",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El mandatario aseguró que no hay operaciones militares previstas por ahora, mientras crece la preocupación por una nueva escalada del conflicto en la región",
+      "published": "2027-01-01T16:45:35+00:00"
+    },
+    {
+      "id": "62c6b2fea291b283",
+      "title": "Nuevo CERT ampliaría los productos beneficiados y facilitaría el acceso de las pymes exportadoras",
+      "link": "https://www.eltiempo.com/economia/sectores/nuevo-cert-ampliaria-los-productos-beneficiados-y-facilitaria-el-acceso-de-las-pymes-exportadoras-3613125",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La propuesta contempla cinco años de vigencia, nuevos productos agroindustriales y beneficios para más empresas exportadoras.",
+      "published": "2027-01-01T16:41:13+00:00"
+    },
+    {
+      "id": "96b2e99a64aeea7a",
+      "title": "Tesla resiste el empuje de BYD y retiene el trono del coche eléctrico en España",
+      "link": "https://www.larepublica.co/globoeconomia/tesla-resiste-el-empuje-de-byd-y-retiene-el-trono-del-coche-electrico-en-espana-4557619",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Tesla está a punto de registrar unas ventas récord de 22.000 coches en España en 2026, lo que supone un fuerte crecimiento de más de 30% respecto al año pasado",
+      "published": "2027-01-01T16:40:06+00:00"
+    },
+    {
+      "id": "0bb6950054555255",
+      "title": "¿En qué acciones invertir en 2027 en Colombia?",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVZRaDJveEJxd2FTSS03MmNyRGZWczQzemVVZXQ0WWR4WXZxbGNyOGFWOHgzbGNfaTBIOXU2bHdST0l3c0E1ck1BYnBVVWlZQkJHLUZ2Q05mczFjLXZPUDVDN2ZWeEVEbktFZEpTRG13VmhQN2g0NV9hd1ZKcnotR1pKZ0kwQdIBmgFBVV95cUxNNVpvcC1yWlZHaFRzSXZpVFptLWI5UGxRdmtNekQzUkJnbFpzcDlsRjAwSmE3MXNvaWlBSHgzbHRBaUdmNXd4U2k4b0J0dnlscktXS2xaeGNjU3dGMkN2Sk41VGNZVmYwVUp5aDNhdTg5cm9hUG1ZUlplTmF4YXN1Y20yLXJIdHdDTFkzQ2xOZmU0alJ4N1JoTDd3?oc=5",
+      "source": "Caracol Radio",
+      "category": "Mercado y bolsa (BVC)",
+      "summary": "¿En qué acciones invertir en 2027 en Colombia? &nbsp;&nbsp; Caracol Radio",
+      "published": "2027-01-01T16:40:00+00:00"
+    },
+    {
+      "id": "a9479f5081597f12",
+      "title": "Perú cerro el año 2026 con inflación de 7,46%, la más alta desde el 2022",
+      "link": "https://www.larepublica.co/globoeconomia/peru-cerro-el-ano-2026-con-inflacion-de-7-46-la-mas-alta-desde-el-2022-4557617",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El resultado anualizado es muy superior al rango meta del banco central, de entre 1% y 3%, como esperaban las autoridades locales y los agentes del mercado",
+      "published": "2027-01-01T16:33:48+00:00"
+    },
+    {
+      "id": "2eb27b259ef24dc2",
+      "title": "Rodríguez no se refirió a las elecciones ni a Cuba en su discurso de fin de año",
+      "link": "https://www.larepublica.co/globoeconomia/rodriguez-no-se-refirio-a-las-elecciones-ni-a-cuba-en-su-discurso-de-fin-de-ano-4557614",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "En su mensaje para cierre de 2026, la presidenta encargada prefirió poner el foco en crecimiento económico e inversión",
+      "published": "2027-01-01T16:26:30+00:00"
+    },
+    {
+      "id": "7fded244bce45a7c",
+      "title": "El nuevo FELIM reemplaza al IAMAS y cambia las reglas para incentivar la producción automotriz en Colombia",
+      "link": "https://www.eltiempo.com/economia/sectores/el-nuevo-felim-reemplaza-al-iamas-y-cambia-las-reglas-para-incentivar-la-produccion-automotriz-en-colombia-3613121",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "El nuevo instrumento irá hasta 2031 y dará mayor peso a la producción nacional en la asignación de los cupos.",
+      "published": "2027-01-01T16:17:42+00:00"
+    },
+    {
+      "id": "179af0d663e09670",
+      "title": "El 55 % de las microempresas en Colombia acepta billeteras digitales, pero el comercio electrónico sigue rezagado",
+      "link": "https://www.valoraanalitik.com/el-55-de-las-microempresas-en-colombia-acepta-billeteras-digitales-pero-el-comercio-electronico-sigue-rezagado/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Para Kuvasz Solutions, cerrar esta brecha requiere conectar las plataformas de comercio electrónico con los sistemas de procesamiento.",
+      "published": "2027-01-01T16:00:00+00:00"
+    },
+    {
+      "id": "7b80702ddbbc94b1",
+      "title": "La venta de carros nuevos alcanzó récord histórico en 2026 con 358.795 unidades",
+      "link": "https://www.larepublica.co/empresas/la-venta-de-carros-nuevos-alcanzo-record-historico-en-2026-con-358-795-unidades-4557592",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Solo para diciembre se matricularon 45.956 vehículos, cifra que se tradujo en un crecimiento de 52,5% frente al mismo mes de 2025",
+      "published": "2027-01-01T15:07:49+00:00"
+    },
+    {
+      "id": "9f4c2db358bc715d",
+      "title": "Precio de la gasolina en Colombia sube $1.770 desde hoy: así queda el galón por ciudades",
+      "link": "https://www.valoraanalitik.com/precio-de-la-gasolina-en-colombia-sube-1-770-desde-hoy-asi-queda-el-galon-por-ciudades/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Desde este 1 de enero de 2027, el precio de la gasolina aumenta un 10,8 % y el del ACPM un 2,8 %, principalmente por los cambios tributarios.",
+      "published": "2027-01-01T14:58:00+00:00"
+    },
+    {
+      "id": "b108aadde7800524",
+      "title": "Precio del Dólar en Colombia hoy, viernes 01 de enero 2027: TRM, tipo de cambio USD a COP, compra y venta",
+      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQd0ROM3BzOFN4UGxLRjhURWF4eERIU215Q05GNkNRZ3NCZWc4WnoxZjlXbmctakkyZktlZEtQNVRpOVZJaFdoVlBmWHk0ZnRUR1JGY29YUDJ3NFYwVlFlQ1NCTmhOV2dreWx1SlJxTVUxT08wQ3hzU1cwcnFHYmNlZnRsWS1jblNOX09pVjE0dzJMSDBKQ2owc0JwblpDbHZOTHdzNWlmcV9tam5NT0JhNTFoVzJJQ2xDbHN5N2FSamxtRGNJUW1XUklvOWF2VTdONFpqSmRieFRHMXRWVWMyUDB6Nl92MkpLclAwUEFR?oc=5",
+      "source": "El Comercio Perú",
+      "category": "Dólar y TRM",
+      "summary": "Precio del Dólar en Colombia hoy, viernes 01 de enero 2027: TRM, tipo de cambio USD a COP, compra y venta &nbsp;&nbsp; El Comercio Perú",
+      "published": "2027-01-01T14:15:00+00:00"
+    },
+    {
+      "id": "2a5986df5017c044",
+      "title": "Entrevista | Así compite Getty Images con las imágenes gratuitas y las generadas con inteligencia artificial",
+      "link": "https://www.valoraanalitik.com/entrevista-getty-images-inteligencia-artificial/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Melanie Vélez Ham, investigadora visual de la compañía, habla del contenido licenciado, los riesgos legales para las marcas y los planes en Latinoamérica.",
+      "published": "2027-01-01T14:00:00+00:00"
+    },
+    {
+      "id": "d9584a24926adaed",
+      "title": "Colpensiones recibirá billonarios ahorros para garantizar mesadas en Colombia con nueva reforma tributaria",
+      "link": "https://www.valoraanalitik.com/colpensiones-recibira-billonarios-ahorros-para-garantizar-mesadas-en-colombia-con-nueva-reforma-tributaria/",
+      "source": "Valora Analitik",
+      "category": "fuente directa",
+      "summary": "Colpensiones cambiará radicalmente con la entrada en vigor de la reforma pensional durante el próximo año",
+      "published": "2027-01-01T13:00:00+00:00"
+    },
+    {
+      "id": "77cefd168fbaa273",
+      "title": "¿Gana entre $5 y $6,7 millones? Así cambiarán los descuentos de nómina y los impuestos que pagará en 2027",
+      "link": "https://www.eltiempo.com/economia/finanzas-personales/gana-entre-5-y-6-7-millones-asi-cambiaran-los-descuentos-de-nomina-y-los-impuestos-que-pagara-en-3613065",
+      "source": "El Tiempo - Economía",
+      "category": "fuente directa",
+      "summary": "La reforma tributaria modifica los aportes a salud, retención en la fuente y topes para declarar renta. Los cálculos por salario y el trabajador.",
+      "published": "2027-01-01T12:38:18+00:00"
+    },
+    {
+      "id": "d17d305edcbb5dbd",
+      "title": "Los mejores fondos de renta fija para 2027",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1QzYnR5OUNmWkhXb0o4U2FkeGoxaW5QQXphNXM3RnFqNEt3ZXBfOV9lV1puemxjTGNBWDhRcFd5bl9UM28yS2NHQ2RycjFYT1pPZThTOFBXcm11OWZTR2dPTFI4aWdWTGVJRURaenczVjVINEtHVUFxMnFrTUp5c0hEM2kxQVJKempqVk9CS0p3Zw?oc=5",
+      "source": "Rankia",
+      "category": "Deuda y renta fija",
+      "summary": "Los mejores fondos de renta fija para 2027 &nbsp;&nbsp; Rankia",
+      "published": "2027-01-01T10:14:50+00:00"
+    },
+    {
+      "id": "313a56ff49be4e37",
+      "title": "Petrobras, Itaú y Grupo México, las latinas mejor valoradas en Wall Street en 2026",
+      "link": "https://www.larepublica.co/globoeconomia/petrobras-itau-y-grupo-mexico-las-latinas-mejor-valoradas-en-wall-street-en-2026-4557361",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Encabezaron clasificación regional por capitalización bursátil, con US$107.000, US$79.600 y US$78.300 millones cada una",
+      "published": "2027-01-01T07:11:35+00:00"
+    },
+    {
+      "id": "670394b141f525cc",
+      "title": "11 glaciares de Colombia podrían desaparecer por el fenómeno de El Niño: recomendaciones de la Defensora para protegerlos",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTFE5TTNZcG1qNDd6QTVMVzZJNFo2UDUybG9LXzNnTTNUdjhvTV9aS3B3ZklqYkliZURRUXQ2bGpfa1dDWEp1WWIteko2dU1hd3UwX0dMX1FxT1pRZGdzMjl2OWtiR01pN3NZZDFHTmxtUHBmWDlBbHJkaGdGTTFxbE1CeUlXN3J4LXJGdEdyRkJmellQbXJfLXJ2Qmx1c3k1WHFkNUlxYW4yR2QtUEpsaXdfVUp4TThuMXpuZ0hrQnhoVjFZblpkX1g3WGttRklTLUktS09WeFNTaGZEN1lDOXZnakpjQVZPMHJnOVo3elIyRkdvUUhlQtIBkwJBVV95cUxNVHNWcDdtckxBS01HOWdQVUJqS1g0RF9wd1c3RmRmQzB4U0JMZXphZ0Y3VndzRmdZa2IyTmNXMUZDOTV2cmpoUjU0RzhyVF9GcHQzaDZlTDFjWXRvZkdKNFVHaU80T1dRRFNITVByRmxCeEs4akNnZkpoZmE2VnF1T0tYaFhLNFF3VmhXQjhlZHRJRl90MGR3Rmthb3VaUnpJT05aM2Q4ZFpTUi1BNnJzMmgySEtkZnV0a19UVWxJZTBfcjdGUEZKMWJkOGdDNExyUmNLUGptNDhTaW9URG9yTXUzVEwwSlRJVS13dFdlbFc4LUtPSmlDUHJPZkdFa194UFhZYXY3Y2ljamI5TlpkOXZjMA?oc=5",
+      "source": "Infobae",
+      "category": "Mercado y bolsa (BVC)",
+      "summary": "11 glaciares de Colombia podrían desaparecer por el fenómeno de El Niño: recomendaciones de la Defensora para protegerlos &nbsp;&nbsp; Infobae",
+      "published": "2027-01-01T06:08:00+00:00"
+    },
+    {
+      "id": "a15e8740f1cb2459",
+      "title": "Elon Musk encabezó la lista de ganancias de Bloomberg en todo el 2026 de los multimillonarios",
+      "link": "https://www.larepublica.co/globoeconomia/elon-musk-lidero-las-ganancias-de-los-multimillonarios-de-bloomberg-en-2026-4557421",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Hubo pérdidas notables: Warren Buffett, leyenda de las inversiones y octavo más rico del mundo falleció en diciembre",
+      "published": "2027-01-01T05:03:23+00:00"
+    },
+    {
+      "id": "7b41ecf8b7e49e51",
+      "title": "Tailandia iluminó el cielo para recibir 2027",
+      "link": "https://www.larepublica.co/caja-fuerte/tailandia-ilumino-el-cielo-para-recibir-2027-4557425",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "",
+      "published": "2027-01-01T05:03:07+00:00"
+    },
+    {
+      "id": "5fc0daed4a829bcf",
+      "title": "Desde Movistar hasta Presto, las movidas empresariales más grandes del balance 2026",
+      "link": "https://www.larepublica.co/empresas/desde-movistar-hasta-presto-las-movidas-empresariales-mas-grandes-de-2026-4557339",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El 2026 estuvo marcado por grandes transacciones empresariales en las que compañías como Millicom y el Grupo Nutresa se destacaron por la adquisición de nuevas empresas",
+      "published": "2027-01-01T05:01:53+00:00"
+    },
+    {
+      "id": "5d335253b05d5fe7",
+      "title": "El año arranca con alza en las tarifas del Soat, entre 3,45% y 6,30% según categoría",
+      "link": "https://www.larepublica.co/finanzas/el-ano-arranca-con-el-aumento-en-las-tarifas-del-soat-4557220",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El ajuste responde a la actualización de la Unidad de Valor Tributario, UVT, y al comportamiento de la siniestralidad del seguro",
+      "published": "2027-01-01T05:01:47+00:00"
+    },
+    {
+      "id": "3cc75dd5d98ef7c4",
+      "title": "Robots humanoides afinan su desembarco en el mercado doméstico para este año 2027",
+      "link": "https://www.larepublica.co/internet-economy/robots-humanoides-preparan-su-salto-al-mercado-domestico-para-el-proximo-ano-4555864",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "El 2027 podría marcar el inicio de sus primeras pruebas con consumidores, aunque su llegada masiva todavía está lejos",
+      "published": "2027-01-01T05:01:36+00:00"
+    },
+    {
+      "id": "6478b19c143dd9c9",
+      "title": "Apps y widgets que podría requerir para volver a la rutina después de vacaciones",
+      "link": "https://www.larepublica.co/internet-economy/apps-y-widgets-que-podria-requerir-para-volver-a-la-rutina-despues-de-vacaciones-4556982",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Estas son algunas herramientas y widgets prácticos para organizar pendientes, gestionar el tiempo y retomar la concentración tras el descanso",
+      "published": "2027-01-01T05:01:32+00:00"
+    },
+    {
+      "id": "3cf23a98325ed3bd",
+      "title": "Tope de los arriendos podría llegar hasta casi 7% el próximo año debido a la inflación",
+      "link": "https://www.larepublica.co/economia/tope-de-los-arriendos-podria-llegar-hasta-casi-7-el-proximo-ano-por-inflacion-4557356",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "De confirmarse la proyección de 6,9%, un arriendo de $2 millones pasaría a $2.138.000 mensuales. En 2026, el límite de incremento fue de 5,1%, equivalente a $102.000 para ese mismo canon",
+      "published": "2027-01-01T05:01:12+00:00"
+    },
+    {
+      "id": "bf57532aa1f01259",
+      "title": "“Aspiramos a ventas de hasta $150.000 millones anuales en los próximos cinco años”",
+      "link": "https://www.larepublica.co/empresas/entrevista-con-federico-gomez-dangond-fundador-y-gerente-general-de-sumas-construcciones-4557321",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Federico Gómez Dangond, gerente general de Sumas Construcciones, anunció un portafolio de 890 viviendas por $600.000 millones",
+      "published": "2027-01-01T05:01:06+00:00"
+    },
+    {
+      "id": "38679e1cc3a817cb",
+      "title": "Analistas prevén menor crecimiento económico, 5,2% de inflación y tasas altas",
+      "link": "https://www.larepublica.co/economia/analistas-preven-menor-crecimiento-economico-inflacion-de-5-2-y-tasas-altas-para-2027-4557270",
+      "source": "La República",
+      "category": "fuente directa",
+      "summary": "Anif estima que el PIB crecerá 1,6%, frente al 2% que proyectan Cibest y los analistas financieros. El déficit fiscal seguirá en 7,9%",
+      "published": "2027-01-01T05:00:06+00:00"
+    },
     {
       "id": "d3fae15353478afa",
       "title": "Estados Unidos elevó los aranceles a los automóviles canadienses a 35%",
@@ -10,6 +307,15 @@
       "category": "fuente directa",
       "summary": "La Casa Blanca señaló que la medida se adoptó como reacción a \"las acciones emprendidas por Canadá que socavan la seguridad nacional de la industria automovilística estadounidense\".",
       "published": "2027-01-01T00:28:02+00:00"
+    },
+    {
+      "id": "0f0256bfc276f36f",
+      "title": "El peso colombiano fue la única moneda de América Latina que se fortaleció frente al dólar en 2026: así cerró y lo que viene para 2027",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNa2Z6TFFORVdKd19MRWlfU2lxYkhDR21EMWs0NUVMRHdJbHZ0bkF1OThLU0h4UU8wd1IyVUNsbng1dmZPZ2YzdFYzSUwxSXoxTngtV0xFT1FlWWlTXzZqczVYaWFZREY1LTd5aWJTbDJxU2Z5eW5qaDRZRFgtUENvNm5DX05ncTFFU1NtOUpwVTJHNVpDdm5kMkhTa2NIZzU2MWtNeldPTERtUVhCd2hkWFRuWVhneXRWbjBTVVBUX2QzZ2YxQmg4YmJPSHp2NHJ2ZTRlQ3d2MW5MVkRINERIVU5ubzY3TEJYdWRrQ0dZMlR3Wk5jSlUtYXhfXzcwdmlUZ2VwM1FmbkpVam8zQTJSSHZyZ3BiVVBpNmx3UzFpOU1UVkph0gGkAkFVX3lxTE1rZnpMUU5FV0p3X0xFaV9TaXFiSENHbUQxazQ1RUxEd0lsdnRuQXU5OEtTSHhRTzB3UjJVQ2xueDV2Zk9nZjN0VjNJTDFJejFOeC1XTEVPUWVZaVNfNmpzNVhpYVlERjUtN3lpYlNsMnFTZnl5bmpoNFlEWC1QQ282bkNfTmdxMUVTU205SnBVMkc1WkN2bmQySFNrY0hnNTYxa016V09MRG1RWEJ3aGRYVG5ZWGd5dFZuMFNVUFRfZDNnZjFCaDhiYk9IenY0cnZlNGVDd3YxbkxWREg0REhVTm5vNjdMQlh1ZGtDR1kyVHdaTmNKVS1heF9fNzB2aVRnZXAzUWZuSlVqbzNBMlJIdnJncGJVUGk2bHdTMWk5TVRWSmE?oc=5",
+      "source": "Infobae",
+      "category": "Dólar y TRM",
+      "summary": "El peso colombiano fue la única moneda de América Latina que se fortaleció frente al dólar en 2026: así cerró y lo que viene para 2027 &nbsp;&nbsp; Infobae",
+      "published": "2027-01-01T00:27:00+00:00"
     },
     {
       "id": "7f0729d84ff2275c",
@@ -57,15 +363,6 @@
       "published": "2026-12-31T23:24:21+00:00"
     },
     {
-      "id": "77cefd168fbaa273",
-      "title": "¿Gana entre $5 y $6,7 millones? Así cambiarán los descuentos de nómina y los impuestos que pagará en 2027",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/gana-entre-5-y-6-7-millones-asi-cambiaran-los-descuentos-de-nomina-y-los-impuestos-que-pagara-en-3613065",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La reforma tributaria modifica los aportes a salud, retención en la fuente y topes para declarar renta. Los cálculos por salario y el trabajador.",
-      "published": "2026-12-31T23:21:20+00:00"
-    },
-    {
       "id": "8fe6776c548a153d",
       "title": "Salario mínimo 2027 en Colombia: qué sube, qué no y todo lo que debe saber tras el aumento del 10,10 % que comienza a regir este viernes 1.º de enero",
       "link": "https://www.eltiempo.com/economia/finanzas-personales/salario-minimo-2027-en-colombia-que-sube-que-no-y-todo-lo-que-debe-saber-tras-el-aumento-del-10-10-que-comienza-a-regir-este-viernes-1-o-de-enero-3613062",
@@ -91,15 +388,6 @@
       "category": "Mercado y bolsa (BVC)",
       "summary": "\"Cuba merece su libertad\": canciller Bula ratifica postura tras acciones de Estados Unidos &nbsp;&nbsp; El Espectador",
       "published": "2026-12-31T22:24:19+00:00"
-    },
-    {
-      "id": "c82f0b3b0714b530",
-      "title": "Precio del Dólar en Colombia hoy, jueves 31 de diciembre 2026: valor de la TRM, tipo de cambio USD a COP y cómo cerró la compra/venta",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNlpSVm9BRGVYNFNzaHQ2aC1KcEhOb0hQc0ZDWjhfTElwUG5rZEVzRi11d0tGWUFaNENoQ1UwVzNIa2FjaEpGRFJTa3ozVWExa09SMFlESjVOWjk2SkFhZlJYM0F6cWR6ai1JSHBfOGNLR1ItVlZoaHVCcDN6U2pTYjNLT21DcjQ1a1kzMWxIMURzdWRabnI5WnRwdGlQZDVWakpwN21zTHVPeWlmQS1ZcTdQZFNYUGZNNjlHc2pGM3VvZlF4S0xxMVpkT2VzRG96UnhBZmhRT0ZBdFhJNEtjTHpuVmVMYVh5Sl9hOEhaNm1iZw?oc=5",
-      "source": "El Comercio Perú",
-      "category": "Dólar y TRM",
-      "summary": "Precio del Dólar en Colombia hoy, jueves 31 de diciembre 2026: valor de la TRM, tipo de cambio USD a COP y cómo cerró la compra/venta &nbsp;&nbsp; El Comercio Perú",
-      "published": "2026-12-31T22:15:00+00:00"
     },
     {
       "id": "91c84628d471a738",
@@ -253,294 +541,6 @@
       "category": "fuente directa",
       "summary": "El Ministerio de Educación firmó el 22 de diciembre una declaración de intención con el Banco Mundial y la Unidad de Alimentación Escolar",
       "published": "2026-12-31T18:29:39+00:00"
-    },
-    {
-      "id": "63fd4ac0ef491c66",
-      "title": "FDN financiará cinco proyectos solares de Erco Energía con hasta $300.000 millones",
-      "link": "https://www.larepublica.co/finanzas/fdn-financiara-cinco-proyectos-solares-de-erco-energia-con-hasta-300-000-millones-4557297",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El mecanismo permite reunir varios proyectos en una sola estructura financiera, con un cupo global de crédito y una fuente de pago consolidada",
-      "published": "2026-12-31T18:23:07+00:00"
-    },
-    {
-      "id": "e2d8313cacd97124",
-      "title": "Las aerolíneas que estrenarán rutas y reforzarán sus vuelos internacionales en 2027",
-      "link": "https://www.larepublica.co/empresas/las-aerolineas-que-estrenaran-rutas-y-reforzaran-sus-vuelos-internacionales-en-2027-4557083",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Latam tendrá 115 frecuencias semanales en siete de sus conexiones internacionales durante enero, mientras que Frontier Airlines llegará a 15 desde marzo y Aerolíneas Argentinas estrenará su ruta a Cartagena",
-      "published": "2026-12-31T18:10:48+00:00"
-    },
-    {
-      "id": "d9bf1be6f475e777",
-      "title": "Movilidad en Bogotá este 31 de diciembre, se reporta congestión en las salidas",
-      "link": "https://www.larepublica.co/economia/movilidad-en-bogota-este-31-de-diciembre-se-reporta-congestion-en-las-salidas-de-la-ciudad-4557287",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La salida de viajeros por el puente de Año Nuevo genera congestión en corredores como Bogotá - Girardot y Bogotá - Villavicencio",
-      "published": "2026-12-31T18:09:13+00:00"
-    },
-    {
-      "id": "cd7aae44bff4508b",
-      "title": "Tesla resiste empuje de BYD y retiene el trono del coche eléctrico en España",
-      "link": "https://www.larepublica.co/globoeconomia/tesla-resiste-empuje-de-byd-y-retiene-el-trono-del-coche-electrico-en-espana-4557310",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Actividad comercial en tiendas de Tesla –más de 20 en España– ha sido frenética en los dos últimos meses del año",
-      "published": "2026-12-31T18:02:57+00:00"
-    },
-    {
-      "id": "d9e296ae8e51ae9f",
-      "title": "Las nuevas tarifas del Soat para 2027 entrarán en vigencia desde el próximo 1 de enero",
-      "link": "https://www.larepublica.co/finanzas/las-nuevas-tarifas-del-soat-que-entran-en-vigencia-desde-el-1-de-enero-de-2027-4557118",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El ajuste responde a la actualización de la Unidad de Valor Tributario, UVT, y al comportamiento de la siniestralidad del seguro",
-      "published": "2026-12-31T18:01:40+00:00"
-    },
-    {
-      "id": "00d0d1c0fc903602",
-      "title": "Gobierno avanza en discusión para cambiar fórmula del diésel y reducir precio gradualmente",
-      "link": "https://www.valoraanalitik.com/gobierno-avanza-en-discusion-para-cambiar-formula-del-diesel-y-reducir-precio-gradualmente/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "El 10 de diciembre se instaló una mesa con participación de Transporte, Hacienda y Minas y Energía, Ecopetrol y representantes del sector.",
-      "published": "2026-12-31T18:00:00+00:00"
-    },
-    {
-      "id": "8f0c97ccfc6b0be4",
-      "title": "Trump sacude mercados de metales con arancel de 15% al cobre refinado",
-      "link": "https://www.larepublica.co/globoeconomia/trump-sacude-mercados-de-metales-con-arancel-de-15-al-cobre-refinado-4557226",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Futuros del cobre en la Comex subieron hasta 18% y contratos de Bolsa de Metales de Londres ganaron 9%",
-      "published": "2026-12-31T17:49:59+00:00"
-    },
-    {
-      "id": "d1e19362736976e7",
-      "title": "Conozca los seis destilados de lujo para brindar y despedir 2026 con exclusividad",
-      "link": "https://www.larepublica.co/ocio/conozca-los-seis-destilados-de-lujo-para-brindar-y-despedir-2026-con-exclusividad-4557068",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La exclusividad ya no depende solo de la maduración o la producción limitada, sino también de la personalidad de cada uno",
-      "published": "2026-12-31T17:42:48+00:00"
-    },
-    {
-      "id": "0f9a45d725fa43cc",
-      "title": "Nintendo Switch 2 lideró las ventas mundiales de consolas de juego en 2026",
-      "link": "https://www.larepublica.co/ocio/nintendo-switch-2-lidero-las-ventas-de-consolas-de-videojuegos-en-2026-4557267",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Nintendo Switch 2 encabezó el mercado con 11,7 millones de unidades vendidas, seguida por PlayStation 5",
-      "published": "2026-12-31T17:40:57+00:00"
-    },
-    {
-      "id": "36d978b3daee5054",
-      "title": "Uruguay ofrece a migrantes residencia mientras vecinos soportan fronteras",
-      "link": "https://www.larepublica.co/globoeconomia/uruguay-ofrece-a-migrantes-residencia-mientras-vecinos-soportan-fronteras-4557271",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La postura de brazos abiertos de Uruguay ha generado debates con respecto a la política de inmigración",
-      "published": "2026-12-31T17:38:25+00:00"
-    },
-    {
-      "id": "f7dcfc08d3390eee",
-      "title": "Chile muestra preocupación por nuevos aranceles al cobre refinado de EE.UU.",
-      "link": "https://www.larepublica.co/globoeconomia/chile-muestra-preocupacion-por-nuevos-aranceles-al-cobre-refinado-de-ee-uu-4557263",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Advirtieron que restricciones alterarían flujos comerciales, integración de cadenas de valor y cooperación económica",
-      "published": "2026-12-31T17:30:42+00:00"
-    },
-    {
-      "id": "225b3f02977de324",
-      "title": "Farex regresa a Cartagena con artesanías, moda y gastronomía",
-      "link": "https://www.larepublica.co/ocio/farex-regresa-a-cartagena-con-artesanias-moda-y-gastronomia-en-su-edicion-27-4557231",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La feria reunirá artesanos, diseñadores y emprendedores de distintas regiones del país del 3 al 11 de enero",
-      "published": "2026-12-31T17:27:14+00:00"
-    },
-    {
-      "id": "09439e3d4030368e",
-      "title": "Avalancha de nieve deja saldo inicial de 65 muertos en la Cachemira india",
-      "link": "https://www.larepublica.co/globoeconomia/avalancha-de-nieve-deja-saldo-inicial-de-65-muertos-en-la-cachemira-india-4557256",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Fuertes nevadas desde 26 de diciembre han bloqueado carreteras, interrumpido suministro eléctrico y comunicaciones",
-      "published": "2026-12-31T17:22:49+00:00"
-    },
-    {
-      "id": "cd499f3aa4564d35",
-      "title": "Tasa de usura cerró 2026 en 29,27%, pero iniciará 2027 con caída de 87 puntos básicos",
-      "link": "https://www.larepublica.co/finanzas/tasa-de-usura-cerro-2026-en-29-27-pero-iniciara-2027-con-caida-de-87-puntos-basicos-4557225",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La tasa de usura cumple un papel central dentro del sistema financiero, pues actúa como el límite legal máximo de intereses remuneratorios y moratorios",
-      "published": "2026-12-31T17:15:41+00:00"
-    },
-    {
-      "id": "c66b0d656df7a9ad",
-      "title": "Dólar cierra 2026 con caída de 7,73% tras un año marcados por la geopolítica y la FED",
-      "link": "https://www.larepublica.co/finanzas/dolar-cierra-2026-con-caida-de-7-73-tras-un-ano-marcados-por-la-geopolitica-y-la-fed-4557167",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El arranque de 2026 estuvo dominado por la tensión internacional y el nerviosismo político local, pero el dólar terminó acomodándose por debajo de los $3.500",
-      "published": "2026-12-31T17:12:17+00:00"
-    },
-    {
-      "id": "eb4c43729a62f320",
-      "title": "Andi respaldó el aumento de 12,1% de la UPC para 2027, en medio de los retos del sistema",
-      "link": "https://www.larepublica.co/economia/andi-respaldo-el-aumento-de-12-1-de-la-upc-para-2027-4557216",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El gremio señaló que el ajuste está dentro del rango que había proyectado y advirtió que la siniestralidad del sistema llegaría a 103,6% en 2026",
-      "published": "2026-12-31T17:11:16+00:00"
-    },
-    {
-      "id": "6b5a7fdffcf19082",
-      "title": "OMS señala que una persona del hogar de paciente con Mers en China dio positivo",
-      "link": "https://www.larepublica.co/globoeconomia/oms-dice-que-persona-del-hogar-de-paciente-con-mers-en-china-dio-positivo-4557236",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Se necesitan más investigaciones para determinar si es una infección más y evaluar posibilidad de transmisión humana",
-      "published": "2026-12-31T17:01:06+00:00"
-    },
-    {
-      "id": "db876ad67a6eb37e",
-      "title": "Ministerio de Salud fijó el incremento de la UPC para 2027 e introdujo cambios metodológicos clave",
-      "link": "https://www.valoraanalitik.com/ministerio-de-salud-fijo-el-incremento-de-la-upc-para-2027-e-introdujo-cambios-metodologicos-clave/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "La Andi reveló estimaciones que apuntaban a un incremento entre el 11,3 % y el 13,3 %, tomando como referencia una siniestralidad del 101,8 %.",
-      "published": "2026-12-31T17:00:00+00:00"
-    },
-    {
-      "id": "5d2353dd997d2cd0",
-      "title": "¿Cuáles son sus derechos si un policía o agente de tránsito lo detiene? Esto es lo que debe saber durante un control vial",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/cuales-son-sus-derechos-si-un-policia-o-agente-de-transito-lo-detiene-esto-es-lo-que-debe-saber-durante-un-control-vial-3613025",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Los conductores pueden solicitar la identificación del funcionario, conocer el motivo del procedimiento y grabar la situación.",
-      "published": "2026-12-31T16:54:19+00:00"
-    },
-    {
-      "id": "172dba338bbee0f1",
-      "title": "Brent salta más de 6% al cierre de 2026 tras año marcado por la volatilidad geopolítica",
-      "link": "https://www.larepublica.co/finanzas/brent-salta-mas-de-6-al-cierre-de-2026-tras-ano-marcado-por-la-volatilidad-geopolitica-4557201",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "El brent pasó de un piso de US$60,36 en enero a cerrar 2026 en US$89,40, tras un año marcado por la tensión en Oriente Medio",
-      "published": "2026-12-31T16:49:51+00:00"
-    },
-    {
-      "id": "ad8acd8b28939cbd",
-      "title": "Bitcoin se recupera a US$50.000 por señales de consenso sobre plan cuántico",
-      "link": "https://www.larepublica.co/globoeconomia/bitcoin-se-recupera-a-us-50-000-por-senales-de-consenso-sobre-plan-cuantico-4557222",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Dado que el bitcoin carece de una autoridad central, una mejora en su seguridad requiere un amplio consenso",
-      "published": "2026-12-31T16:49:28+00:00"
-    },
-    {
-      "id": "d17d305edcbb5dbd",
-      "title": "Los mejores fondos de renta fija para 2027",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1QzYnR5OUNmWkhXb0o4U2FkeGoxaW5QQXphNXM3RnFqNEt3ZXBfOV9lV1puemxjTGNBWDhRcFd5bl9UM28yS2NHQ2RycjFYT1pPZThTOFBXcm11OWZTR2dPTFI4aWdWTGVJRURaenczVjVINEtHVUFxMnFrTUp5c0hEM2kxQVJKempqVk9CS0p3Zw?oc=5",
-      "source": "Rankia",
-      "category": "Deuda y renta fija",
-      "summary": "Los mejores fondos de renta fija para 2027 &nbsp;&nbsp; Rankia",
-      "published": "2026-12-31T16:48:39+00:00"
-    },
-    {
-      "id": "baeb23d4d85cd432",
-      "title": "Teatro Colsubsidio tendrá más de 65 espectáculos en su programación de 2027",
-      "link": "https://www.larepublica.co/ocio/teatro-colsubsidio-tendra-mas-de-65-espectaculos-en-su-programacion-cultural-de-2027-4557212",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "La agenda incluye más de 65 espectáculos de música, teatro y danza para todos los públicos",
-      "published": "2026-12-31T16:47:53+00:00"
-    },
-    {
-      "id": "2160426e85206832",
-      "title": "Bolsa de Colombia cerró 2026 entre las más rentables de Sudamérica: el dólar fue clave en su desempeño",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQX0V4T2x4VUc5WTRPUXZMd0dQMkFIVlVDZllRTm50S29EdF8tQXhOWnJ2dXAyZ2RST3hubDN1ZGF4R3oySmlQaFVCYTlYeHdQUDBaRTNheTJ5dUhScEctRVV2QjRFcXpvMXcwaGRITW1rcDI4YVg3YjRJZm93cFVoSkVvanU3dGFKS0Mzd0hFTS0xX0N4cEhQR29wWlhQd2lpYXBOaU15bUUzSmJVWGRyeXNVLTlzMmtQUl9nVTNUb2Y0eHRpcnBSa2VsN2t1dmozbzBfRE5sU0pKbVdBeDlXcnh6ek5BMlHSAewBQVVfeXFMUEFud0JWLUpoUm5iSXdKZGp5cldJaGVBeWZLZGZOQ2RhUDdpQmgzUnd2TURmNXcwZEVHWlhNeTB2dmdSckUzd2puay1tVnRGajBWWkl3aVdsNjBlaHlnNzI4eVNzU1UtUDZxNzJ3MHFESGdLNUh6cThHcjlQQ3ZWSXVzUDhhUmxsbmFOd282T3NyTUZ0QlE4M0s1aEViVWc4cWhyLUZOeFdwS2w5NFpvLWMyVTdpTWUzUG5FZUp6M1lKTEd5Y0VkMm85VjdNRW96RlB6Z3Nsa0JsZEhWQzZrWXlqUnI2bmxGMk02R3Y?oc=5",
-      "source": "Portafolio.co",
-      "category": "Mercado y bolsa (BVC)",
-      "summary": "Bolsa de Colombia cerró 2026 entre las más rentables de Sudamérica: el dólar fue clave en su desempeño &nbsp;&nbsp; Portafolio.co",
-      "published": "2026-12-31T16:41:41+00:00"
-    },
-    {
-      "id": "43eddeaba11864a6",
-      "title": "Dólar termina el 2026 con fuerte alza en Colombia: este es el valor de la TRM en la apertura de las opéraciones este jueves 31 de diciembre",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa2hfekJGczI5OXZxYkFoVms1Q1BGYXd5d1loaFk5cG0zekwzeGR4aVExazNVejNsZkMycTRLamJPS2JVQnEzUldlVFNTNGMwWUpMcWR6eGVKaWlNdklJbFA3Q296b3pLUHJJejNnSE94R21fZkxPQVl4dlJuM2FsZ05YSmQ5d2hIX2hqeEFheEoxaTlMcVBqd3NIajNXYm5pWTNFZG9xSnRDUjUwRVHSAcgBQVVfeXFMTjhWZWtQd05pWDFYVG1JamVlZ3VjRmpNVWFlSDNHamlhVE5oLVJzOW9WMW5QZ3RoeC1mZENaZ0t1V0s4NFYyZ29fNDRDdHBnVGk2NUpTRTJvWUVZYWRhZVE3bGszVXRTVDh2VkNjbjNaMmNvVDd0Q2o4S3ExTkZFVW5iNGRWSUJHaEc5YTBEeko0NFhDUmZBcmo2UVJEekRwRHpOVlYtczJYWU9xRldKblkzOFJKLS00ZVc1dDJwdWRMaVZSQlBIOHo?oc=5",
-      "source": "Infobae",
-      "category": "Dólar y TRM",
-      "summary": "Dólar termina el 2026 con fuerte alza en Colombia: este es el valor de la TRM en la apertura de las opéraciones este jueves 31 de diciembre &nbsp;&nbsp; Infobae",
-      "published": "2026-12-31T16:37:08+00:00"
-    },
-    {
-      "id": "fda66e387f78b8ba",
-      "title": "Así subirán los avalúos catastrales en Colombia desde el 1 de enero de 2027",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/asi-subiran-los-avaluos-catastrales-en-colombia-desde-el-1-de-enero-de-3613007",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "El reajuste del 3 % no cobija a todos los inmuebles y podría tener efectos en las obligaciones tributarias de sus propietarios.",
-      "published": "2026-12-31T16:17:13+00:00"
-    },
-    {
-      "id": "c10390c091efd131",
-      "title": "El desempleo en Colombia subió a 8,2 % en noviembre: hubo 261.000 ocupados menos frente a 2025",
-      "link": "https://www.eltiempo.com/economia/sectores/el-desempleo-en-colombia-subio-a-8-2-en-noviembre-hubo-261-000-ocupados-menos-frente-a-3612995",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "La desocupación aumentó 1,2 puntos porcentuales en un año. Agricultura, alojamiento y comunicaciones registraron caídas en el empleo.",
-      "published": "2026-12-31T16:05:34+00:00"
-    },
-    {
-      "id": "67255c1c42303fd5",
-      "title": "Pagos de salud, Sena e ICBF en Colombia: así cambiarán las liquidaciones en la 'Pila' desde enero de 2027; conozca quiénes tendrán que aportar más",
-      "link": "https://www.eltiempo.com/economia/finanzas-personales/pagos-de-salud-sena-e-icbf-en-colombia-asi-cambiaran-las-liquidaciones-en-la-pila-a-partir-de-enero-de-2027-conozca-quienes-tendran-que-aportar-mas-3612941",
-      "source": "El Tiempo - Economía",
-      "category": "fuente directa",
-      "summary": "Ajustes también implicarán nuevas reglas para calcular las obligaciones de empleadores. Es importante identificar quiénes están sujetos a la norma.",
-      "published": "2026-12-31T16:01:23+00:00"
-    },
-    {
-      "id": "2ddbb34c9171ecb2",
-      "title": "Breakfast Live reforzó comunidad con más de 690.000 fans en el 2026; estas serán sus apuestas para 2027",
-      "link": "https://www.valoraanalitik.com/breakfast-live-reforzo-comunidad-con-mas-de-690-000-fans-en-el-2026-estas-seran-sus-apuestas-para-2027/",
-      "source": "Valora Analitik",
-      "category": "fuente directa",
-      "summary": "Breakfast Live registró un crecimiento del 46 % en el número de asistentes y se posicionó como la 72 del mundo en el ranking de Pollstar 2026.",
-      "published": "2026-12-31T16:00:00+00:00"
-    },
-    {
-      "id": "45ec7326dc574c49",
-      "title": "Bolsa de Valores de Colombia lidera en la región y sube 13,81 % en 2026",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UbzNjOXBvVHFieUVwemhxTy10VVFzVWVsLVlmczhDYl9ULWpRbGxjTDVPc0VkWkJ4T2NRYkpKbFktY09XUjVvZTM0OWpTSng0NEJqRGRFRUZaNDh1c2JxVFpINjJoZ3RraWFXS2tZQVIxMDhHRGFjMklR?oc=5",
-      "source": "ABC Economía",
-      "category": "Mercado y bolsa (BVC)",
-      "summary": "Bolsa de Valores de Colombia lidera en la región y sube 13,81 % en 2026 &nbsp;&nbsp; ABC Economía",
-      "published": "2026-12-31T15:51:01+00:00"
-    },
-    {
-      "id": "fe922cbff58d1fc3",
-      "title": "Desempleo se ubicó en 8,2% para noviembre, aumentó 1,1 puntos en la comparación anual",
-      "link": "https://www.larepublica.co/economia/desempleo-se-ubico-en-8-2-para-noviembre-aumento-1-1-puntos-anuales-4557185",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Quibdó (22,3%), Cartagena (13,0%) y Tunja (12,1%) fueron las ciudades que registraron la tasa más alta de desempleo",
-      "published": "2026-12-31T15:25:01+00:00"
-    },
-    {
-      "id": "79c93e56d6fca341",
-      "title": "Roma y California",
-      "link": "https://www.larepublica.co/analisis/ugo-posada-4038512/roma-y-california-4557184",
-      "source": "La República",
-      "category": "fuente directa",
-      "summary": "Una reflexión sobre cómo las presiones sociales y el avance tecnológico desafían la autenticidad, la autonomía individual y el pensamiento crítico",
-      "published": "2026-12-31T15:08:59+00:00"
     }
   ]
 }
